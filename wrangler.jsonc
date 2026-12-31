@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gari-ai-bridge",
+  "main": "scratch/gari_ai_bridge_worker.js",
+  "compatibility_date": "2024-05-12",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "GARI_BRIDGE_D1",
+      "database_name": "gari-bridge-db",
+      "database_id": "71eafa86-04ac-4b2f-817d-997ac31afac9"
+    }
+  ],
+  "vars": {
+    "NODE_ENV": "production"
+  }
+}

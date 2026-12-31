@@ -1,0 +1,23 @@
+{
+  "idle_worker_rss_mb": 339.51953125,
+  "idle_tree_rss_mb": {
+    "worker_rss_mb": 339.52,
+    "children_rss_mb": 0.0,
+    "cloudflared_rss_mb": 0.0,
+    "total_gari_rss_mb": 339.52
+  },
+  "engine_init_rss_mb": 346.515625,
+  "single_model_loaded_rss_mb": 732.2890625,
+  "post_inference_rss_mb": 571.3046875,
+  "post_gradcam_rss_mb": 634.71484375,
+  "drift_over_20_inferences_mb": 0.5546875,
+  "post_eviction_rss_mb": 524.5859375,
+  "memory_recovered_mb": 207.703125,
+  "admission_guard_threshold_mb": 2600.0,
+  "hard_system_budget_mb": 3000.0,
+  "budget_margin_under_admission_guard_mb": 1965.28515625,
+  "budget_margin_under_3gb_ceiling_mb": 2365.28515625,
+  "operating_system_enforcement": "HARD CAP NOT IMPLEMENTED",
+  "enforcement_type": "Application-level admission guard & active LRU eviction",
+  "tree_children": []
+}

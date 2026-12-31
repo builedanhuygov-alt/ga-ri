@@ -1,0 +1,1033 @@
+.\api_server.py:2791 | with gari_database.get_connection() as conn:
+.\api_server.py:2888 | with gari_database.get_connection() as conn:
+.\api_server.py:2975 | with gari_database.get_connection() as conn:
+.\api_server.py:3255 | with gari_database.get_connection() as conn:
+.\api_server.py:3295 | with gari_database.get_connection() as conn:
+.\api_server.py:3360 | with gari_plans.get_db_connection() as conn:
+.\api_server.py:3416 | with gari_plans.get_db_connection() as conn:
+.\api_server.py:4461 | with gari_b2b.get_db_connection() as conn:
+.\api_server.py:4544 | with gari_database.get_connection() as conn:
+.\api_server.py:6605 | with gari_revenue.get_db_connection() as conn:
+.\api_server.py:6705 | with gari_vouchers.get_db_connection() as conn:
+.\api_server.py:6991 | with gari_database.get_connection() as conn:
+.\api_server.py:7112 | with gari_database.get_connection() as conn:
+.\api_server.py:7167 | with gari_database.get_connection() as conn:
+.\api_server.py:7287 | with gari_database.get_connection() as conn:
+.\api_server.py:7463 | with gari_database.get_connection() as conn:
+.\api_server.py:7490 | with gari_database.get_connection() as conn:
+.\api_server.py:7549 | with gari_database.get_connection() as conn:
+.\api_server.py:7622 | with gari_database.get_connection() as conn:
+.\api_server.py:7668 | with gari_database.get_connection() as conn:
+.\api_server.py:7706 | with gari_database.get_connection() as conn:
+.\api_server.py:7743 | with gari_database.get_connection() as conn:
+.\api_server.py:7767 | with gari_database.get_connection() as conn:
+.\api_server.py:7887 | with gari_database.get_connection() as conn:
+.\api_server.py:7908 | with gari_database.get_connection() as conn:
+.\api_server.py:8066 | with gari_database.get_connection() as conn:
+.\api_server.py:8171 | with gari_database.get_connection() as conn:
+.\api_server.py:8505 | with gari_database.get_connection() as conn:
+.\bootstrap_host.py:28 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\bootstrap_host.py:57 | if not DB_PATH.exists():
+.\bootstrap_host.py:58 | print(f"[-] Lỗi: Không tìm thấy cơ sở dữ liệu tại {DB_PATH}")
+.\bootstrap_host.py:61 | conn = sqlite3.connect(str(DB_PATH))
+.\gari_agent_orchestrator.py:30 | from gari_database import get_connection
+.\gari_agent_orchestrator.py:167 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:238 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:265 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:389 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:772 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:806 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:844 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:901 | with get_connection() as conn:
+.\gari_agent_orchestrator.py:931 | with get_connection() as conn:
+.\gari_assistant.py:47 | with gari_database.get_connection() as conn:
+.\gari_assistant.py:601 | with gari_database.get_connection() as conn:
+.\gari_assistant.py:639 | with gari_database.get_connection() as conn:
+.\gari_auth.py:222 | with gari_database.get_connection() as conn:
+.\gari_auth.py:271 | with gari_database.get_connection() as conn:
+.\gari_auth.py:305 | with gari_database.get_connection() as conn:
+.\gari_auth.py:370 | with gari_database.get_connection() as conn:
+.\gari_auth.py:396 | with gari_database.get_connection() as conn:
+.\gari_auth.py:493 | with gari_database.get_connection() as conn:
+.\gari_auth.py:680 | with gari_database.get_connection() as conn:
+.\gari_auth.py:715 | with gari_database.get_connection() as conn:
+.\gari_auth.py:724 | with gari_database.get_connection() as conn:
+.\gari_auth.py:760 | with gari_database.get_connection() as conn:
+.\gari_auth.py:901 | with gari_database.get_connection() as conn:
+.\gari_auth.py:918 | with gari_database.get_connection() as conn:
+.\gari_auth.py:971 | with gari_database.get_connection() as conn:
+.\gari_auth.py:1027 | with gari_database.get_connection() as conn:
+.\gari_auth.py:1126 | with gari_database.get_connection() as conn:
+.\gari_auth.py:1321 | with gari_database.get_connection() as conn:
+.\gari_b2b.py:25 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_b2b.py:379 | def get_db_connection() -> sqlite3.Connection:
+.\gari_b2b.py:380 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\gari_b2b.py:395 | with get_db_connection() as conn:
+.\gari_b2b.py:781 | with get_db_connection() as conn:
+.\gari_b2b.py:851 | with get_db_connection() as conn:
+.\gari_b2b.py:881 | with get_db_connection() as conn:
+.\gari_b2b.py:931 | with get_db_connection() as conn:
+.\gari_b2b.py:973 | with get_db_connection() as conn:
+.\gari_b2b.py:1037 | with get_db_connection() as conn:
+.\gari_b2b.py:1060 | with get_db_connection() as conn:
+.\gari_b2b.py:1117 | with get_db_connection() as conn:
+.\gari_b2b.py:1158 | with get_db_connection() as conn:
+.\gari_b2b.py:1199 | with get_db_connection() as conn:
+.\gari_b2b.py:1237 | with get_db_connection() as conn:
+.\gari_b2b.py:1285 | with get_db_connection() as conn:
+.\gari_b2b.py:1457 | with get_db_connection() as conn:
+.\gari_b2b.py:1528 | with get_db_connection() as conn:
+.\gari_b2b.py:1600 | with get_db_connection() as conn:
+.\gari_b2b.py:1629 | with get_db_connection() as conn:
+.\gari_b2b.py:1664 | with get_db_connection() as conn:
+.\gari_b2b.py:1734 | with get_db_connection() as conn:
+.\gari_b2b.py:1766 | with get_db_connection() as conn:
+.\gari_b2b.py:1818 | with get_db_connection() as conn:
+.\gari_b2b.py:1870 | with get_db_connection() as conn:
+.\gari_b2b.py:1936 | with get_db_connection() as conn:
+.\gari_b2b.py:1962 | with get_db_connection() as conn:
+.\gari_b2b.py:1986 | with get_db_connection() as conn:
+.\gari_b2b.py:2053 | with get_db_connection() as conn:
+.\gari_b2b.py:2114 | with get_db_connection() as conn:
+.\gari_b2b.py:2192 | with get_db_connection() as conn:
+.\gari_b2b.py:2276 | with get_db_connection() as conn:
+.\gari_b2b.py:2299 | with get_db_connection() as conn:
+.\gari_b2b.py:2315 | with get_db_connection() as conn:
+.\gari_b2b.py:2340 | with get_db_connection() as conn:
+.\gari_b2b.py:2363 | with get_db_connection() as conn:
+.\gari_b2b.py:2380 | with get_db_connection() as conn:
+.\gari_billing_adapter.py:31 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_billing_adapter.py:43 | def get_db_connection() -> sqlite3.Connection:
+.\gari_billing_adapter.py:44 | conn = sqlite3.connect(str(DB_PATH), timeout=20.0)
+.\gari_billing_adapter.py:190 | with get_db_connection() as conn:
+.\gari_billing_adapter.py:221 | with get_db_connection() as conn:
+.\gari_billing_adapter.py:259 | with get_db_connection() as conn:
+.\gari_billing_adapter.py:300 | with get_db_connection() as conn:
+.\gari_billing_adapter.py:331 | with get_db_connection() as conn:
+.\gari_billing_adapter.py:360 | with get_db_connection() as conn:
+.\gari_community.py:22 | from gari_database import get_connection
+.\gari_community.py:69 | with get_connection() as c:
+.\gari_community.py:114 | with get_connection() as conn:
+.\gari_community.py:177 | with get_connection() as conn:
+.\gari_community.py:251 | with get_connection() as conn:
+.\gari_community.py:342 | with get_connection() as conn:
+.\gari_community.py:386 | with get_connection() as conn:
+.\gari_community.py:422 | with get_connection() as conn:
+.\gari_community.py:470 | with get_connection() as conn:
+.\gari_community.py:547 | with get_connection() as conn:
+.\gari_community.py:590 | with get_connection() as conn:
+.\gari_community.py:641 | with get_connection() as conn:
+.\gari_community.py:686 | with get_connection() as conn:
+.\gari_community.py:745 | with get_connection() as conn:
+.\gari_community.py:847 | with get_connection() as conn:
+.\gari_community.py:896 | with get_connection() as conn:
+.\gari_community.py:959 | with get_connection() as conn:
+.\gari_config.py:38 | DATABASE_PATH = DATABASE_DIR / "disease_detector.db"
+.\gari_config.py:168 | "database_file": str(DATABASE_PATH.name),
+.\gari_copilot.py:300 | with gari_database.get_connection() as conn:
+.\gari_database.py:22 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_database.py:23 | DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+.\gari_database.py:28 | def get_connection() -> sqlite3.Connection:
+.\gari_database.py:29 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\gari_database.py:46 | with get_connection() as conn:
+.\gari_database.py:63 | with get_connection() as src_conn:
+.\gari_database.py:64 | with sqlite3.connect(str(dest_path)) as dest_conn:
+.\gari_database.py:73 | with get_connection() as conn:
+.\gari_database.py:525 | with get_connection() as conn:
+.\gari_database.py:773 | with get_connection() as conn:
+.\gari_database.py:797 | with get_connection() as conn:
+.\gari_database.py:832 | with get_connection() as conn:
+.\gari_database.py:856 | with get_connection() as conn:
+.\gari_database.py:896 | with get_connection() as conn:
+.\gari_database.py:921 | with get_connection() as conn:
+.\gari_database.py:1283 | with get_connection() as conn:
+.\gari_database.py:1319 | with get_connection() as conn:
+.\gari_database.py:1350 | with get_connection() as conn:
+.\gari_database.py:1397 | with get_connection() as conn:
+.\gari_database.py:1436 | with get_connection() as conn:
+.\gari_database.py:1464 | with get_connection() as conn:
+.\gari_database.py:1500 | with get_connection() as conn:
+.\gari_database.py:1591 | active_conn = get_connection()
+.\gari_database.py:1695 | with get_connection() as conn:
+.\gari_database.py:1729 | with get_connection() as conn:
+.\gari_database.py:1772 | with get_connection() as conn:
+.\gari_database.py:1845 | with get_connection() as conn:
+.\gari_database.py:1906 | with get_connection() as conn:
+.\gari_database.py:1939 | with get_connection() as conn:
+.\gari_database.py:2045 | with get_connection() as conn:
+.\gari_database.py:2056 | with get_connection() as conn:
+.\gari_database.py:2065 | with get_connection() as conn:
+.\gari_database.py:2073 | with get_connection() as conn:
+.\gari_database.py:2090 | with get_connection() as conn:
+.\gari_database.py:2100 | with get_connection() as conn:
+.\gari_database.py:2130 | with get_connection() as conn:
+.\gari_database.py:2151 | with get_connection() as conn:
+.\gari_database.py:2162 | with get_connection() as conn:
+.\gari_database.py:2311 | with get_connection() as conn:
+.\gari_database.py:2339 | with get_connection() as conn:
+.\gari_database.py:2369 | with get_connection() as conn:
+.\gari_database.py:2423 | with get_connection() as conn:
+.\gari_database.py:2468 | with get_connection() as conn:
+.\gari_database.py:2504 | with get_connection() as conn:
+.\gari_database.py:2531 | with get_connection() as conn:
+.\gari_database.py:2577 | with get_connection() as conn:
+.\gari_database.py:2601 | with get_connection() as conn:
+.\gari_database.py:2625 | with get_connection() as conn:
+.\gari_database.py:2804 | with get_connection() as conn:
+.\gari_database.py:2852 | with get_connection() as conn:
+.\gari_database.py:2894 | with get_connection() as conn:
+.\gari_database.py:2939 | with get_connection() as conn:
+.\gari_database.py:2958 | with get_connection() as conn:
+.\gari_database.py:2982 | with get_connection() as conn:
+.\gari_database.py:2997 | with get_connection() as conn:
+.\gari_database.py:3013 | with get_connection() as conn:
+.\gari_database.py:3095 | with get_connection() as conn:
+.\gari_database.py:3135 | with get_connection() as conn:
+.\gari_database.py:3160 | with get_connection() as conn:
+.\gari_database.py:3179 | with get_connection() as conn:
+.\gari_database.py:3260 | with get_connection() as conn:
+.\gari_database.py:3282 | with get_connection() as conn:
+.\gari_database.py:3301 | with get_connection() as conn:
+.\gari_database.py:3325 | with get_connection() as conn:
+.\gari_database.py:3333 | with get_connection() as conn:
+.\gari_database.py:3367 | with get_connection() as conn:
+.\gari_database.py:3405 | with get_connection() as conn:
+.\gari_database.py:3423 | with get_connection() as conn:
+.\gari_database.py:3460 | with get_connection() as conn:
+.\gari_database.py:3473 | with get_connection() as conn:
+.\gari_database.py:3480 | with get_connection() as conn:
+.\gari_database.py:3488 | with get_connection() as conn:
+.\gari_digital_twin.py:23 | from gari_database import get_connection
+.\gari_digital_twin.py:46 | with get_connection() as conn:
+.\gari_entitlements.py:29 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_entitlements.py:52 | def get_db_connection() -> sqlite3.Connection:
+.\gari_entitlements.py:53 | conn = sqlite3.connect(str(DB_PATH), timeout=20.0)
+.\gari_entitlements.py:81 | with get_db_connection() as conn:
+.\gari_entitlements.py:242 | with get_db_connection() as conn:
+.\gari_entitlements.py:270 | with get_db_connection() as conn:
+.\gari_entitlements.py:362 | with get_db_connection() as conn:
+.\gari_entitlements.py:481 | with get_db_connection() as conn:
+.\gari_entitlements.py:564 | with get_db_connection() as conn:
+.\gari_entitlements.py:824 | with get_db_connection() as conn:
+.\gari_entitlements.py:883 | with get_db_connection() as conn:
+.\gari_entitlements.py:916 | with get_db_connection() as conn:
+.\gari_experts.py:17 | from gari_database import get_connection
+.\gari_experts.py:50 | with get_connection() as c:
+.\gari_experts.py:64 | with get_connection() as conn:
+.\gari_experts.py:103 | with get_connection() as conn:
+.\gari_experts.py:154 | with get_connection() as conn:
+.\gari_experts.py:257 | with get_connection() as conn:
+.\gari_experts.py:276 | with get_connection() as conn:
+.\gari_experts.py:341 | with get_connection() as conn:
+.\gari_experts.py:404 | with get_connection() as conn:
+.\gari_experts.py:432 | with get_connection() as conn:
+.\gari_experts.py:453 | with get_connection() as conn:
+.\gari_experts.py:510 | with get_connection() as conn:
+.\gari_experts.py:566 | with get_connection() as conn:
+.\gari_experts.py:622 | with get_connection() as conn:
+.\gari_experts.py:703 | with get_connection() as conn:
+.\gari_experts.py:760 | with get_connection() as conn:
+.\gari_farm_3d.py:17 | from gari_database import get_connection
+.\gari_farm_3d.py:128 | with get_connection() as conn:
+.\gari_farm_3d.py:364 | with get_connection() as conn:
+.\gari_farm_management.py:93 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:123 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:180 | with gari_database.get_connection() as conn_chk:
+.\gari_farm_management.py:219 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:284 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:345 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:364 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:380 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:391 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:500 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:534 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:565 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:597 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:625 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:663 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:678 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:709 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:724 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:792 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:871 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:886 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:937 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:955 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:982 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1035 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1068 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1087 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1134 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1196 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1259 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1280 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1338 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1366 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1374 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1426 | with gari_database.get_connection() as conn:
+.\gari_farm_management.py:1462 | with gari_database.get_connection() as conn:
+.\gari_farm_map.py:18 | from gari_database import get_connection
+.\gari_farm_map.py:243 | with get_connection() as conn:
+.\gari_farm_map.py:372 | with get_connection() as conn:
+.\gari_farm_map.py:423 | with get_connection() as conn:
+.\gari_farm_map.py:472 | with get_connection() as conn:
+.\gari_farm_map.py:527 | with get_connection() as conn:
+.\gari_firebase.py:24 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\gari_firebase.py:129 | with sqlite3.connect(str(DB_PATH), timeout=20.0) as conn:
+.\gari_gis_service.py:16 | from gari_database import get_connection
+.\gari_gis_service.py:34 | with get_connection() as conn:
+.\gari_gis_service.py:57 | with get_connection() as conn:
+.\gari_gis_service.py:105 | with get_connection() as conn:
+.\gari_gis_service.py:227 | with get_connection() as conn:
+.\gari_host_service.py:53 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:86 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:138 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:187 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:225 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:328 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:364 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:410 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:500 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:613 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:649 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:692 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:777 | with gari_database.get_connection() as conn:
+.\gari_host_service.py:858 | with gari_database.get_connection() as conn:
+.\gari_idempotency.py:29 | DEFAULT_DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_idempotency.py:44 | def get_db_connection(db_path: Optional[str] = None) -> sqlite3.Connection:
+.\gari_idempotency.py:45 | target_path = str(db_path or DEFAULT_DB_PATH)
+.\gari_idempotency.py:46 | conn = sqlite3.connect(target_path, timeout=20.0)
+.\gari_idempotency.py:54 | with get_db_connection(db_path) as conn:
+.\gari_idempotency.py:148 | with get_db_connection(db_path) as conn:
+.\gari_idempotency.py:254 | with get_db_connection(db_path) as conn:
+.\gari_idempotency.py:359 | with get_db_connection(db_path) as conn:
+.\gari_idempotency.py:384 | with get_db_connection(db_path) as conn:
+.\gari_idempotency.py:411 | with get_db_connection(db_path) as conn:
+.\gari_intelligence_reports.py:23 | from gari_database import get_connection
+.\gari_intelligence_reports.py:45 | with get_connection() as conn:
+.\gari_intelligence_reports.py:129 | with get_connection() as conn:
+.\gari_intelligence_reports.py:188 | with get_connection() as conn:
+.\gari_moderation.py:344 | with gari_database.get_connection() as conn:
+.\gari_moderation.py:460 | with gari_database.get_connection() as conn:
+.\gari_moderation.py:480 | with gari_database.get_connection() as conn:
+.\gari_moderation.py:548 | with gari_database.get_connection() as conn:
+.\gari_moderation.py:713 | with gari_database.get_connection() as conn:
+.\gari_moderation.py:776 | with gari_database.get_connection() as conn:
+.\gari_moderation.py:822 | with gari_database.get_connection() as conn:
+.\gari_payment.py:55 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_payment.py:141 | def get_db_connection() -> sqlite3.Connection:
+.\gari_payment.py:143 | conn = sqlite3.connect(str(DB_PATH), timeout=20.0)
+.\gari_payment.py:215 | with get_db_connection() as conn:
+.\gari_payment.py:312 | with get_db_connection() as conn:
+.\gari_payment.py:418 | with get_db_connection() as conn:
+.\gari_payment.py:509 | with get_db_connection() as conn:
+.\gari_payment.py:684 | with get_db_connection() as conn:
+.\gari_payment.py:745 | with get_db_connection() as conn:
+.\gari_payment.py:775 | with get_db_connection() as conn:
+.\gari_plans.py:24 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_plans.py:237 | def get_db_connection() -> sqlite3.Connection:
+.\gari_plans.py:238 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\gari_plans.py:246 | with get_db_connection() as conn:
+.\gari_plans.py:342 | with get_db_connection() as conn:
+.\gari_plans.py:394 | with get_db_connection() as conn:
+.\gari_plans.py:557 | with get_db_connection() as conn:
+.\gari_plans.py:701 | with get_db_connection() as conn:
+.\gari_plans.py:754 | with get_db_connection() as conn:
+.\gari_plans.py:819 | with get_db_connection() as conn:
+.\gari_plans.py:845 | with get_db_connection() as conn:
+.\gari_privacy.py:21 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_privacy.py:34 | def get_db_connection() -> sqlite3.Connection:
+.\gari_privacy.py:35 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\gari_privacy.py:43 | with get_db_connection() as conn:
+.\gari_privacy.py:110 | with get_db_connection() as conn:
+.\gari_privacy.py:134 | with get_db_connection() as conn:
+.\gari_privacy.py:195 | with get_db_connection() as conn:
+.\gari_privacy.py:281 | with get_db_connection() as conn:
+.\gari_privacy.py:306 | with get_db_connection() as conn:
+.\gari_privacy.py:381 | with get_db_connection() as conn:
+.\gari_quota.py:44 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_quota.py:48 | def get_db_connection() -> sqlite3.Connection:
+.\gari_quota.py:49 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\gari_quota.py:57 | with get_db_connection() as conn:
+.\gari_quota.py:160 | with get_db_connection() as conn:
+.\gari_quota.py:190 | with get_db_connection() as conn:
+.\gari_quota.py:400 | with get_db_connection() as conn:
+.\gari_quota.py:440 | with get_db_connection() as conn:
+.\gari_revenue.py:42 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_revenue.py:112 | def get_db_connection() -> sqlite3.Connection:
+.\gari_revenue.py:113 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\gari_revenue.py:132 | with get_db_connection() as conn:
+.\gari_revenue.py:322 | with get_db_connection() as conn:
+.\gari_revenue.py:363 | with get_db_connection() as conn:
+.\gari_revenue.py:378 | with get_db_connection() as conn:
+.\gari_revenue.py:446 | with get_db_connection() as conn:
+.\gari_revenue.py:543 | with get_db_connection() as conn:
+.\gari_revenue.py:637 | with get_db_connection() as conn:
+.\gari_revenue.py:671 | with get_db_connection() as conn:
+.\gari_revenue.py:714 | with get_db_connection() as conn:
+.\gari_revenue.py:742 | with get_db_connection() as conn:
+.\gari_revenue.py:784 | with get_db_connection() as conn:
+.\gari_revenue.py:811 | with get_db_connection() as conn:
+.\gari_revenue.py:852 | with get_db_connection() as conn:
+.\gari_revenue.py:921 | with get_db_connection() as conn:
+.\gari_revenue.py:958 | with get_db_connection() as conn:
+.\gari_revenue.py:972 | with get_db_connection() as conn:
+.\gari_risk_engine.py:22 | from gari_database import get_connection
+.\gari_risk_engine.py:68 | with get_connection() as conn:
+.\gari_risk_engine.py:96 | with get_connection() as conn:
+.\gari_risk_engine.py:124 | with get_connection() as conn:
+.\gari_satellite_service.py:21 | from gari_database import get_connection
+.\gari_satellite_service.py:141 | with get_connection() as conn:
+.\gari_satellite_service.py:173 | with get_connection() as conn:
+.\gari_satellite_service.py:239 | with get_connection() as conn:
+.\gari_satellite_service.py:305 | with get_connection() as conn:
+.\gari_smart_alerts.py:22 | from gari_database import get_connection
+.\gari_smart_alerts.py:59 | with get_connection() as conn:
+.\gari_smart_alerts.py:126 | with get_connection() as conn:
+.\gari_smart_alerts.py:219 | with get_connection() as conn:
+.\gari_smart_alerts.py:268 | with get_connection() as conn:
+.\gari_smart_calendar.py:866 | with gari_database.get_connection() as conn:
+.\gari_tasks.py:13 | from gari_database import get_connection
+.\gari_tasks.py:53 | with get_connection() as c:
+.\gari_tasks.py:67 | with get_connection() as conn:
+.\gari_tasks.py:85 | with get_connection() as conn:
+.\gari_tasks.py:217 | with get_connection() as conn:
+.\gari_tasks.py:311 | with get_connection() as conn:
+.\gari_tasks.py:353 | with get_connection() as conn:
+.\gari_tasks.py:480 | with get_connection() as conn:
+.\gari_tasks.py:512 | with get_connection() as conn:
+.\gari_tasks.py:580 | with get_connection() as conn:
+.\gari_tasks.py:606 | with get_connection() as conn:
+.\gari_tasks.py:640 | with get_connection() as conn:
+.\gari_tasks.py:797 | with get_connection() as conn:
+.\gari_vouchers.py:32 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\gari_vouchers.py:79 | def get_db_connection() -> sqlite3.Connection:
+.\gari_vouchers.py:81 | conn = sqlite3.connect(str(DB_PATH), timeout=20.0)
+.\gari_vouchers.py:215 | with get_db_connection() as conn:
+.\gari_vouchers.py:292 | with get_db_connection() as conn:
+.\gari_vouchers.py:501 | with get_db_connection() as conn:
+.\gari_vouchers.py:563 | with get_db_connection() as conn:
+.\gari_vouchers.py:614 | with get_db_connection() as conn:
+.\gari_vouchers.py:653 | with get_db_connection() as conn:
+.\gari_weather_service.py:19 | from gari_database import get_connection
+.\gari_weather_service.py:64 | with get_connection() as conn:
+.\gari_weather_service.py:84 | with get_connection() as conn:
+.\gari_weather_service.py:214 | with get_connection() as conn:
+.\gari_weather_service.py:267 | with get_connection() as conn:
+.\init_db.py:8 | DB_PATH = "database/disease_detector.db"
+.\init_db.py:18 | if os.path.exists(DB_PATH):
+.\init_db.py:20 | print(f"Database already exists at {DB_PATH}. Pass force_drop=True or --force-drop to re-create.")
+.\init_db.py:22 | os.remove(DB_PATH)
+.\init_db.py:26 | conn = sqlite3.connect(DB_PATH)
+.\init_db.py:44 | print("Database initialized successfully at " + DB_PATH)
+.\migrations_module_11_subscriptions.py:21 | DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+.\migrations_module_11_subscriptions.py:25 | path = db_path or DB_PATH
+.\migrations_module_11_subscriptions.py:26 | conn = sqlite3.connect(str(path), timeout=20.0)
+.\auth-server\app\config.py:28 | AUTH_DB_PATH: str = Field(default="")
+.\auth-server\app\config.py:87 | if not self.AUTH_DB_PATH:
+.\auth-server\app\config.py:92 | return f"sqlite:///{Path(self.AUTH_DB_PATH).resolve().as_posix()}"
+.\auth-server\scripts\backup_db.py:26 | src_conn = sqlite3.connect(str(source_path))
+.\auth-server\scripts\backup_db.py:27 | dest_conn = sqlite3.connect(str(raw_backup_path))
+.\auth-server\scripts\backup_db.py:36 | check_conn = sqlite3.connect(str(raw_backup_path))
+.\auth-server\scripts\backup_db.py:58 | db_file = os.getenv("AUTH_DB_PATH", "./data/gari_auth.db")
+.\auth-server\scripts\restore_db.py:30 | conn = sqlite3.connect(str(temp_restored))
+.\auth-server\tests\conftest.py:17 | os.environ["AUTH_DB_PATH"] = str(test_db_path)
+.\auth-server\tests\conftest.py:21 | settings.AUTH_DB_PATH = str(test_db_path)
+.\auth-server\tests\test_backup_restore.py:20 | conn = sqlite3.connect(str(source_db))
+.\auth-server\tests\test_backup_restore.py:40 | res_conn = sqlite3.connect(str(restored_db))
+.\auth-server\tests\test_backup_restore.py:58 | conn1 = sqlite3.connect(str(db_path))
+.\auth-server\tests\test_backup_restore.py:67 | conn2 = sqlite3.connect(str(db_path))
+.\database\clean_demo_data.py:5 | Removes confirmed test fixtures and demo clutter from disease_detector.db.
+.\database\clean_demo_data.py:28 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\database\clean_demo_data.py:122 | "database_file": str(DB_PATH.name),
+.\database\clean_demo_data.py:242 | with sqlite3.connect(str(DB_PATH)) as conn:
+.\database\clean_demo_data.py:252 | with sqlite3.connect(str(DB_PATH)) as conn:
+.\database\clean_demo_data.py:256 | with sqlite3.connect(str(DB_PATH)) as conn:
+.\database\create_pre_cutover_backup.py:18 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\database\create_pre_cutover_backup.py:26 | print(f"[*] Creating WAL-consistent atomic backup of {DB_PATH.name}...")
+.\database\create_pre_cutover_backup.py:39 | with sqlite3.connect(str(backup_file)) as conn:
+.\database\migrations_account_types.py:21 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_account_types.py:52 | if not DB_PATH.exists():
+.\database\migrations_account_types.py:61 | with sqlite3.connect(str(DB_PATH)) as src:
+.\database\migrations_account_types.py:62 | with sqlite3.connect(str(backup_file)) as dst:
+.\database\migrations_account_types.py:72 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_bank_qr.py:24 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_bank_qr.py:31 | if not DB_PATH.exists():
+.\database\migrations_bank_qr.py:40 | with sqlite3.connect(str(DB_PATH)) as src:
+.\database\migrations_bank_qr.py:41 | with sqlite3.connect(str(backup_file)) as dst:
+.\database\migrations_bank_qr.py:51 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_calendar_geospatial.py:13 | SQLITE_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\database\migrations_calendar_geospatial.py:16 | conn_sqlite = sqlite3.connect(str(SQLITE_PATH))
+.\database\migrations_cultivation_and_risk.py:10 | DB_PATH = Path(__file__).resolve().parent / "disease_detector.db"
+.\database\migrations_cultivation_and_risk.py:13 | print(f"Connecting to database at: {DB_PATH}")
+.\database\migrations_cultivation_and_risk.py:14 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_expert_network.py:6 | def migrate(db_path='database/disease_detector.db'):
+.\database\migrations_expert_network.py:7 | conn = sqlite3.connect(db_path)
+.\database\migrations_farm_org_isolation.py:19 | DB_PATH = Path("database/disease_detector.db")
+.\database\migrations_farm_org_isolation.py:24 | if not DB_PATH.exists():
+.\database\migrations_farm_org_isolation.py:25 | print(f"[!] Database file not found at {DB_PATH}")
+.\database\migrations_farm_org_isolation.py:31 | shutil.copy2(DB_PATH, backup_file)
+.\database\migrations_farm_org_isolation.py:34 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_firebase.py:20 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\database\migrations_firebase.py:25 | with sqlite3.connect(str(DB_PATH)) as conn:
+.\database\migrations_host_admin.py:22 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_host_admin.py:29 | if not DB_PATH.exists():
+.\database\migrations_host_admin.py:38 | with sqlite3.connect(str(DB_PATH)) as src:
+.\database\migrations_host_admin.py:39 | with sqlite3.connect(str(backup_file)) as dst:
+.\database\migrations_host_admin.py:49 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_moderation.py:20 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_moderation.py:27 | if not DB_PATH.exists():
+.\database\migrations_moderation.py:36 | with sqlite3.connect(str(DB_PATH)) as src:
+.\database\migrations_moderation.py:37 | with sqlite3.connect(str(backup_file)) as dst:
+.\database\migrations_moderation.py:47 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_module_04_farm_hierarchy.py:26 | DB_PATH = Path("database/disease_detector.db")
+.\database\migrations_module_04_farm_hierarchy.py:31 | if not DB_PATH.exists():
+.\database\migrations_module_04_farm_hierarchy.py:32 | print(f"[!] Database file not found at {DB_PATH}")
+.\database\migrations_module_04_farm_hierarchy.py:38 | shutil.copy2(DB_PATH, backup_file)
+.\database\migrations_module_04_farm_hierarchy.py:41 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_module_05_organization_team.py:15 | DB_PATH = Path(__file__).resolve().parent / "disease_detector.db"
+.\database\migrations_module_05_organization_team.py:19 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_module_06_tasks_calendar.py:13 | DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "database", "disease_detector.db")
+.\database\migrations_module_06_tasks_calendar.py:16 | print(f"Connecting to database: {DB_PATH}")
+.\database\migrations_module_06_tasks_calendar.py:17 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_module_07_expert_network.py:12 | DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "database", "disease_detector.db")
+.\database\migrations_module_07_expert_network.py:15 | print(f"Connecting to database: {DB_PATH}")
+.\database\migrations_module_07_expert_network.py:16 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_module_08_community_knowledge.py:17 | DB_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "database", "disease_detector.db")
+.\database\migrations_module_08_community_knowledge.py:169 | print(f"Applying Module 08 migration to: {DB_PATH}")
+.\database\migrations_module_08_community_knowledge.py:170 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_module_09_farm_map.py:12 | DB_PATH = Path(__file__).resolve().parent / "disease_detector.db"
+.\database\migrations_module_09_farm_map.py:16 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_module_09_farm_map.py:20 | print(f"Connecting to database at {DB_PATH} for Module 09 migration...")
+.\database\migrations_payments.py:21 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_payments.py:28 | if not DB_PATH.exists():
+.\database\migrations_payments.py:37 | with sqlite3.connect(str(DB_PATH)) as src:
+.\database\migrations_payments.py:38 | with sqlite3.connect(str(backup_file)) as dst:
+.\database\migrations_payments.py:48 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_sprint2.py:41 | DEFAULT_DB_PATH = ROOT / "database" / "disease_detector.db"
+.\database\migrations_sprint2.py:96 | conn = sqlite3.connect(str(db_path), timeout=30.0)
+.\database\migrations_sprint2.py:224 | parser.add_argument("--db-path", default=str(DEFAULT_DB_PATH), help="Path to the SQLite database.")
+.\database\migrations_supabase_bridge.py:10 | DB_PATH = Path(__file__).resolve().parent.parent / "database" / "disease_detector.db"
+.\database\migrations_supabase_bridge.py:13 | conn = sqlite3.connect(DB_PATH)
+.\database\migrations_v2.py:19 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_v2.py:26 | if not DB_PATH.exists():
+.\database\migrations_v2.py:32 | shutil.copy2(DB_PATH, backup_file)
+.\database\migrations_v2.py:41 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations_vouchers.py:24 | DB_PATH = DB_DIR / "disease_detector.db"
+.\database\migrations_vouchers.py:31 | if not DB_PATH.exists():
+.\database\migrations_vouchers.py:40 | with sqlite3.connect(str(DB_PATH)) as src:
+.\database\migrations_vouchers.py:41 | with sqlite3.connect(str(backup_file)) as dst:
+.\database\migrations_vouchers.py:51 | conn = sqlite3.connect(str(DB_PATH))
+.\database\seed_dev.py:34 | with gari_database.get_connection() as conn:
+.\database\seed_dev.py:54 | with gari_database.get_connection() as conn:
+.\database\seed_plots_and_timeline.py:6 | DB_PATH = Path(__file__).resolve().parent / "disease_detector.db"
+.\database\seed_plots_and_timeline.py:9 | conn = sqlite3.connect(str(DB_PATH))
+.\database\migrations\migration_v2026_02_sprint6_2.py:177 | conn = sqlite3.connect(db_path, timeout=5.0)
+.\database\migrations\migration_v2026_02_sprint6_2.py:223 | conn = sqlite3.connect(db_path, timeout=5.0)
+.\database\migrations\migration_v2026_02_sprint6_2.py:267 | conn = sqlite3.connect(db_path, timeout=5.0)
+.\deploy\oracle\backup_sqlite.py:47 | conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+.\deploy\oracle\backup_sqlite.py:71 | src_conn = sqlite3.connect(f"file:{src_db}?mode=ro", uri=True, timeout=10.0)
+.\deploy\oracle\backup_sqlite.py:72 | dest_conn = sqlite3.connect(str(dest_path))
+.\deploy\oracle\backup_sqlite.py:161 | parser.add_argument("--db-path", default="database/disease_detector.db", help="Path to live SQLite DB")
+.\deploy\oracle\restore_sqlite.py:33 | conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+.\deploy\oracle\restore_sqlite.py:98 | parser.add_argument("--target-db", default="database/disease_detector.db", help="Target SQLite DB path")
+.\scratch\append_expert_db_helpers.py:14 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:54 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:76 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:95 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:176 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:198 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:217 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:241 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:275 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:313 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:331 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:368 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:381 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:388 | with get_connection() as conn:
+.\scratch\append_expert_db_helpers.py:396 | with get_connection() as conn:
+.\scratch\apply_phase_3_5h_3_2_patches.py:10 | old_save_def = 'def save_diagnosis(data: Dict[str, Any], user_id: Optional[int] = None) -> Dict[str, Any]:\n    with get_connection() as conn:\n        cursor = conn.cursor()'
+.\scratch\apply_phase_3_5h_3_2_patches.py:21 | active_conn = get_connection()
+.\scratch\audit_all_connections.py:18 | 'sqlite3.connect', 'DB_PATH', 'DEFAULT_DB_PATH',
+.\scratch\audit_all_connections.py:19 | 'DATABASE_PATH', 'disease_detector.db', 'get_connection',
+.\scratch\audit_all_connections.py:20 | 'get_db_connection'
+.\scratch\audit_app_stability.py:201 | "authoritative_db": str(gari_quota.DB_PATH),
+.\scratch\audit_database_state.py:6 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\audit_db_schema.py:3 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\audit_db_tables.py:5 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\audit_e00_baseline.py:46 | sqlite_path = ROOT_DIR / "database" / "disease_detector.db"
+.\scratch\audit_e00_baseline.py:49 | conn = sqlite3.connect(str(sqlite_path))
+.\scratch\audit_legacy_reconciliation_data.py:28 | sqlite_path = 'database/disease_detector.db'
+.\scratch\audit_legacy_reconciliation_data.py:29 | conn_sqlite = sqlite3.connect(f"file:{os.path.abspath(sqlite_path)}?mode=ro", uri=True)
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:76 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:123 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:138 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:145 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:156 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:162 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:275 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:293 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_3_5h_2_1_deep_failures.py:298 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\audit_phase_a.py:23 | p = Path("database/disease_detector.db")
+.\scratch\audit_phase_a.py:25 | conn = sqlite3.connect(str(p))
+.\scratch\capture_full_product_showcase.py:32 | with gari_database.get_connection() as conn:
+.\scratch\check_admins.py:18 | conn = sqlite3.connect("leaf_diseases.db")
+.\scratch\check_current_farms_tasks.py:5 | with gari_database.get_connection() as conn:
+.\scratch\check_db.py:5 | conn = sqlite3.connect("database/disease_detector.db")
+.\scratch\check_db_phase_3_5h_7.py:3 | db_path = 'database/disease_detector.db'
+.\scratch\check_db_phase_3_5h_7.py:4 | backup_path = 'database/disease_detector.db.backup_pre_3_5h_3_2'
+.\scratch\check_db_phase_3_5h_7.py:14 | conn = sqlite3.connect(db_path)
+.\scratch\check_db_tables.py:3 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\check_farm_columns.py:5 | with gari_database.get_connection() as conn:
+.\scratch\check_payment_tables.py:7 | with gari_database.get_connection() as conn:
+.\scratch\check_plots_data.py:6 | DB_PATH = Path('database/disease_detector.db')
+.\scratch\check_plots_data.py:7 | conn = sqlite3.connect(str(DB_PATH))
+.\scratch\check_records.py:6 | conn = sqlite3.connect("database/disease_detector.db")
+.\scratch\check_sqlite_baseline.py:4 | db_path = "database/disease_detector.db"
+.\scratch\check_sqlite_baseline.py:5 | conn = sqlite3.connect(db_path)
+.\scratch\check_task_columns.py:5 | with gari_database.get_connection() as conn:
+.\scratch\debug_playwright_predict.py:27 | with gari_database.get_connection() as conn:
+.\scratch\debug_staging_triage.py:3 | conn = sqlite3.connect("database/staging_disease_detector.db")
+.\scratch\execute_phase5_acceptance.py:17 | DB_PATH = Path("scratch/phase5_auth.db").resolve()
+.\scratch\execute_phase5_acceptance.py:18 | DB_PATH.unlink(missing_ok=True)
+.\scratch\execute_phase5_acceptance.py:24 | env["AUTH_DB_PATH"] = str(DB_PATH)
+.\scratch\execute_phase5_acceptance.py:195 | DB_PATH.unlink(missing_ok=True)
+.\scratch\execute_pre_migration_backup.py:11 | PROD_DB = os.path.abspath("database/disease_detector.db")
+.\scratch\execute_pre_migration_backup.py:14 | STAGING_DB = os.path.abspath("database/staging_disease_detector.db")
+.\scratch\execute_pre_migration_backup.py:32 | src_conn = sqlite3.connect(PROD_DB)
+.\scratch\execute_pre_migration_backup.py:51 | dst_conn = sqlite3.connect(BACKUP_DB)
+.\scratch\execute_pre_migration_backup.py:65 | bak_conn = sqlite3.connect(BACKUP_DB)
+.\scratch\execute_pre_migration_backup.py:114 | b_conn = sqlite3.connect(BACKUP_DB)
+.\scratch\execute_pre_migration_backup.py:115 | stg_conn = sqlite3.connect(STAGING_DB)
+.\scratch\fix_assistant_chat_fallback.py:10 | with gari_database.get_connection() as conn:
+.\scratch\fix_case_workflow.py:7 | with get_connection() as conn:
+.\scratch\full_product_ux_audit.py:36 | with gari_database.get_connection() as conn:
+.\scratch\inspect_account_compat.py:4 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\inspect_boxes.py:9 | with gari_database.get_connection() as conn:
+.\scratch\inspect_card_details.py:9 | with gari_database.get_connection() as conn:
+.\scratch\inspect_current_data_architecture.py:5 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\inspect_expert_tables.py:5 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\inspect_gari_database.py:12 | matches_db = list(re.finditer(r'DB_PATH|database_path|sqlite3\.connect', text))
+.\scratch\inspect_host_me.py:11 | with gari_database.get_connection() as conn:
+.\scratch\inspect_page_structures.py:22 | with gari_database.get_connection() as conn:
+.\scratch\inspect_risk_page.py:12 | with gari_database.get_connection() as conn:
+.\scratch\list_tables_prod.py:3 | conn = sqlite3.connect("database/disease_detector.db")
+.\scratch\migrate_users.py:4 | db_path = Path("database/disease_detector.db")
+.\scratch\migrate_users.py:5 | conn = sqlite3.connect(str(db_path))
+.\scratch\patch_api_server_expansion.py:111 | with gari_database.get_connection() as conn:
+.\scratch\patch_api_server_expansion.py:139 | with gari_database.get_connection() as conn:
+.\scratch\patch_api_server_expansion.py:241 | with gari_database.get_connection() as conn:
+.\scratch\patch_calendar_endpoints.py:44 | with gari_database.get_connection() as conn:
+.\scratch\patch_calendar_endpoints.py:141 | with gari_database.get_connection() as conn:
+.\scratch\patch_module_03_api.py:110 | with gari_database.get_connection() as conn:
+.\scratch\promote_admin.py:25 | conn_sql = sqlite3.connect("leaf_diseases.db")
+.\scratch\read_only_db_check.py:4 | uri = 'file:database/disease_detector.db?mode=ro'
+.\scratch\read_only_db_check.py:5 | conn = sqlite3.connect(uri, uri=True)
+.\scratch\read_only_db_check.py:30 | db_size = os.path.getsize('database/disease_detector.db')
+.\scratch\read_only_db_check.py:31 | wal_size = os.path.getsize('database/disease_detector.db-wal') if os.path.exists('database/disease_detector.db-wal') else 0
+.\scratch\read_only_db_check.py:32 | shm_size = os.path.getsize('database/disease_detector.db-shm') if os.path.exists('database/disease_detector.db-shm') else 0
+.\scratch\run_phase_3_5h_3_1_audit.py:27 | AUDIT_DB_PATH = os.path.join(ROOT_DIR, "database", "disease_detector_audit.db")
+.\scratch\run_phase_3_5h_3_1_audit.py:30 | for f in [AUDIT_DB_PATH, AUDIT_DB_PATH + "-wal", AUDIT_DB_PATH + "-shm"]:
+.\scratch\run_phase_3_5h_3_1_audit.py:36 | gari_idempotency.init_idempotency_database(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:37 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:83 | "atom_user_1:key:p1", "atom_user_1", user_id=1, request_hash="h1", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:87 | response_data={"res": "ok"}, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:90 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:113 | "atom_user_2:key:p2", "atom_user_2", user_id=2, request_hash="h2", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:116 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:123 | with gari_idempotency.get_db_connection(AUDIT_DB_PATH) as c_crash:
+.\scratch\run_phase_3_5h_3_1_audit.py:130 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:142 | "atom_user_3:key:p3", "atom_user_3", user_id=3, request_hash="h3", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:146 | response_data={"prediction": "Tomato Late Blight"}, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:149 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:154 | "atom_user_3:key:p3", "atom_user_3", user_id=3, request_hash="h3", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:157 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:169 | "atom_same:key:c1", "atom_same", user_id=4, request_hash="h_same", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:175 | response_data={"worker": worker_id}, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:187 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:201 | key, "atom_diff", user_id=5, request_hash=h, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:207 | response_data={"diff_worker": worker_id}, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:215 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:236 | f_key, "fence_user", user_id=10, request_hash="h_fence", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:239 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:245 | f_key, "fence_user", user_id=10, request_hash="h_fence", db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:250 | response_data={"winner": "Worker B"}, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:257 | response_data={"winner": "Worker A (late)"}, db_path=AUDIT_DB_PATH
+.\scratch\run_phase_3_5h_3_1_audit.py:262 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:297 | _, _, t1 = gari_idempotency.begin_or_get_idempotency(multi_key, "multi_fence", user_id=11, request_hash="h_m", db_path=AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:299 | conn = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:304 | _, _, next_tok = gari_idempotency.begin_or_get_idempotency(multi_key, "multi_fence", user_id=11, request_hash="h_m", db_path=AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:349 | gari_idempotency.begin_or_get_idempotency(p_key, "hash_user", user_id=12, request_hash=h_base, db_path=AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:350 | mismatch_action, _, _ = gari_idempotency.begin_or_get_idempotency(p_key, "hash_user", user_id=12, request_hash=h_diff_img, db_path=AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:409 | res_traversal1 = client.get("/uploads/..%2f..%2fdatabase%2fdisease_detector.db")
+.\scratch\run_phase_3_5h_3_1_audit.py:437 | conn_active = sqlite3.connect(os.path.join(ROOT_DIR, "database", "disease_detector.db"))
+.\scratch\run_phase_3_5h_3_1_audit.py:450 | conn_audit = sqlite3.connect(AUDIT_DB_PATH)
+.\scratch\run_phase_3_5h_3_1_audit.py:464 | for f in [AUDIT_DB_PATH, AUDIT_DB_PATH + "-wal", AUDIT_DB_PATH + "-shm"]:
+.\scratch\subproc_kill_probe.py:2 | conn = sqlite3.connect(r'D:\leaf-diseases-detector-main\database\disease_detector_phase4_audit.db', timeout=10.0)
+.\scratch\test_assistant_and_unified_predict.py:52 | with gari_database.get_connection() as conn:
+.\scratch\test_assistant_and_unified_predict.py:92 | with gari_database.get_connection() as conn:
+.\scratch\test_assistant_and_unified_predict.py:145 | with gari_database.get_connection() as conn:
+.\scratch\test_diagnose_output.py:10 | with gari_database.get_connection() as conn:
+.\scratch\test_e2e_platform_expansion.py:25 | with gari_database.get_connection() as conn:
+.\scratch\test_fixed_staging.py:5 | STAGING_DB = os.path.abspath("database/staging_disease_detector.db")
+.\scratch\test_fixed_staging.py:8 | src = sqlite3.connect(BACKUP_DB)
+.\scratch\test_fixed_staging.py:9 | dst = sqlite3.connect(STAGING_DB)
+.\scratch\test_fixed_staging.py:18 | conn = sqlite3.connect(STAGING_DB)
+.\scratch\test_local_diagnose.py:11 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\test_phase3_1_verification.py:188 | with gari_database.get_connection() as conn:
+.\scratch\test_phase3_2_verification.py:212 | with gari_database.get_connection() as conn:
+.\scratch\test_phase3_3_1_verification.py:89 | conn_init = sqlite3.connect(DB_FILE)
+.\scratch\test_phase3_3_1_verification.py:114 | conn = sqlite3.connect(db_path, timeout=5)
+.\scratch\test_phase3_3_1_verification.py:230 | conn_raw = sqlite3.connect(DB_FILE)
+.\scratch\test_phase3_3_1_verification.py:244 | conn_chk = sqlite3.connect(DB_FILE)
+.\scratch\test_phase3_3_2_audit.py:43 | conn_mem = sqlite3.connect(":memory:")
+.\scratch\test_phase3_3_2_audit.py:138 | conn_db = sqlite3.connect(DB_FILE)
+.\scratch\test_phase3_3_2_audit.py:161 | conn = sqlite3.connect(db_path, timeout=5)
+.\scratch\test_phase3_3_d1_verification.py:78 | conn_init = sqlite3.connect(DB_FILE)
+.\scratch\test_phase3_3_d1_verification.py:125 | conn = sqlite3.connect(db_path, timeout=5)
+.\scratch\test_phase3_3_d1_verification.py:264 | conn_chk = sqlite3.connect(DB_FILE)
+.\scratch\test_phase3_4_readiness_audit.py:47 | conn = sqlite3.connect(":memory:")
+.\scratch\test_phase3_auth_suite.py:16 | os.environ["AUTH_DB_PATH"] = str(test_db_path)
+.\scratch\test_phase3_auth_suite.py:24 | settings.AUTH_DB_PATH = str(test_db_path)
+.\scratch\test_phase_3_5h_2_matrix.py:287 | with gari_idempotency.get_db_connection() as conn:
+.\scratch\test_phase_3_5h_2_matrix.py:320 | fresh_conn = sqlite3.connect(str(gari_config.DATABASE_PATH))
+.\scratch\test_phase_3_5h_3_2_acceptance.py:15 | TEST_DB_PATH = os.path.join(ROOT_DIR, "database", "disease_detector_test.db")
+.\scratch\test_phase_3_5h_3_2_acceptance.py:16 | ACTIVE_DB_PATH = os.path.join(ROOT_DIR, "database", "disease_detector.db")
+.\scratch\test_phase_3_5h_3_2_acceptance.py:35 | p = TEST_DB_PATH + ext
+.\scratch\test_phase_3_5h_3_2_acceptance.py:43 | gari_idempotency.init_idempotency_database(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:46 | active_conn = sqlite3.connect(ACTIVE_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:50 | test_conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:60 | print(f"Initialized isolated test database: {TEST_DB_PATH}")
+.\scratch\test_phase_3_5h_3_2_acceptance.py:87 | f_key, client_id, user_id=user_id, request_hash="h_race", db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:91 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:98 | f_key, client_id, user_id=user_id, request_hash="h_race", db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:123 | db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:150 | db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:156 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:202 | gari_idempotency.begin_or_get_idempotency(c_key, c_client, user_id=c_user, request_hash="h_crash", db_path=TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:207 | with gari_idempotency.get_db_connection(TEST_DB_PATH) as c_conn:
+.\scratch\test_phase_3_5h_3_2_acceptance.py:215 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:233 | _, _, r_tok = gari_idempotency.begin_or_get_idempotency(r_key, r_client, user_id=r_user, request_hash="h_retry", db_path=TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:239 | response_data=r_res, diagnosis_data=r_diag, deduct_quota=True, db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:242 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:250 | r_key, r_client, user_id=r_user, request_hash="h_retry", db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:253 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:278 | same_key, same_client, user_id=904, request_hash="h_same_conc", db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:286 | response_data=r_pay, diagnosis_data=d_pay, deduct_quota=True, db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:296 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:318 | k, diff_client, user_id=905, request_hash=f"h_diff_{wid}", db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:326 | response_data=r_pay, diagnosis_data=d_pay, deduct_quota=True, db_path=TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_2_acceptance.py:334 | conn = sqlite3.connect(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_2_acceptance.py:387 | conn_active = sqlite3.connect(ACTIVE_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:32 | ACTIVE_DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\scratch\test_phase_3_5h_3_acceptance.py:33 | TEST_DB_PATH = ROOT_DIR / "database" / "disease_detector_test.db"
+.\scratch\test_phase_3_5h_3_acceptance.py:36 | shutil.copyfile(str(ACTIVE_DB_PATH), str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:46 | gari_idempotency.DEFAULT_DB_PATH = TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_acceptance.py:47 | gari_idempotency.init_idempotency_database(str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:50 | gari_quota.DB_PATH = TEST_DB_PATH
+.\scratch\test_phase_3_5h_3_acceptance.py:84 | conn_active = sqlite3.connect(str(ACTIVE_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:264 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:270 | key_16, client_u16, user_id=test_u16, request_hash="h16", db_path=str(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:275 | key_16, token, client_u16, test_u16, False, payload_16, db_path=str(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:279 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:298 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:304 | key_17, client_u17, user_id=test_u17, request_hash="h17", db_path=str(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:308 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:312 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:318 | key_17, client_u17, user_id=test_u17, request_hash="h17", db_path=str(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:322 | key_17, retry_tok, client_u17, test_u17, False, {"done": True}, db_path=str(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:325 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:341 | key_18, "user_18", user_id=18, request_hash="h18", db_path=str(TEST_DB_PATH)
+.\scratch\test_phase_3_5h_3_acceptance.py:343 | rec18 = gari_idempotency.get_idempotency_record(key_18, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:352 | _, _, tok19_a = gari_idempotency.begin_or_get_idempotency(key_19, "user_19", user_id=19, request_hash="h19", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:353 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:357 | act19_b, _, tok19_b = gari_idempotency.begin_or_get_idempotency(key_19, "user_19", user_id=19, request_hash="h19", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:358 | rec19 = gari_idempotency.get_idempotency_record(key_19, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:368 | _, _, tok_a = gari_idempotency.begin_or_get_idempotency(key_20, "user_20", user_id=20, request_hash="h20", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:371 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:377 | act_b, _, tok_b = gari_idempotency.begin_or_get_idempotency(key_20, "user_20", user_id=20, request_hash="h20", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:381 | ok_b = gari_idempotency.complete_idempotency(key_20, tok_b, payload_b, quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:385 | ok_a = gari_idempotency.complete_idempotency(key_20, tok_a, payload_a, quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:388 | rec20 = gari_idempotency.get_idempotency_record(key_20, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:403 | _, _, tok21 = gari_idempotency.begin_or_get_idempotency(key_21, "user_21", user_id=21, request_hash=hash_21, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:404 | gari_idempotency.complete_idempotency(key_21, tok21, {"prediction": "Early Blight"}, quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:406 | act21, data21, _ = gari_idempotency.begin_or_get_idempotency(key_21, "user_21", user_id=21, request_hash=hash_21, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:418 | _, _, tok22 = gari_idempotency.begin_or_get_idempotency(key_22, "user_22", user_id=22, request_hash=hash_corn, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:419 | gari_idempotency.complete_idempotency(key_22, tok22, {"crop": "corn"}, quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:422 | act22, _, _ = gari_idempotency.begin_or_get_idempotency(key_22, "user_22", user_id=22, request_hash=hash_rice, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:434 | _, _, tok23 = gari_idempotency.begin_or_get_idempotency(key_23, "user_23", user_id=23, request_hash=hash_crop_a, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:435 | gari_idempotency.complete_idempotency(key_23, tok23, {"crop": "tomato"}, quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:437 | act23, _, _ = gari_idempotency.begin_or_get_idempotency(key_23, "user_23", user_id=23, request_hash=hash_crop_b, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:472 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:481 | _, _, t25 = gari_idempotency.begin_or_get_idempotency(key_25, client_u25, user_id=test_u25, request_hash=h_a, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:482 | gari_idempotency.complete_idempotency(key_25, t25, {"done": True}, quota_deducted=True, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:485 | gari_idempotency.begin_or_get_idempotency(key_25, client_u25, user_id=test_u25, request_hash=h_b, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:488 | with gari_idempotency.get_db_connection(str(TEST_DB_PATH)) as conn:
+.\scratch\test_phase_3_5h_3_acceptance.py:499 | _, _, t26 = gari_idempotency.begin_or_get_idempotency(key_26, "user_26", user_id=26, request_hash="h26", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:501 | gari_idempotency.fail_idempotency(key_26, fencing_token=t26, error_message="Model OOM", quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:503 | rec26 = gari_idempotency.get_idempotency_record(key_26, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:512 | _, _, t27 = gari_idempotency.begin_or_get_idempotency(key_27, "user_27", user_id=27, request_hash="h27", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:514 | gari_idempotency.fail_idempotency(key_27, fencing_token=t27, error_message="History DB write error", quota_deducted=True, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:516 | rec27 = gari_idempotency.get_idempotency_record(key_27, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:533 | _, _, t_a = gari_idempotency.begin_or_get_idempotency(k_a, "user_2801", user_id=2801, request_hash="h", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:534 | gari_idempotency.complete_idempotency(k_a, t_a, {"secret": "private_user_a"}, quota_deducted=False, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:536 | act_b, data_b, _ = gari_idempotency.begin_or_get_idempotency(k_b, "user_2802", user_id=2802, request_hash="h", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:556 | act, _, _ = gari_idempotency.begin_or_get_idempotency(key_30, "user_30", user_id=30, request_hash="h", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:574 | _, _, t31 = gari_idempotency.begin_or_get_idempotency(key_31, "user_31", user_id=31, request_hash="h31", db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:575 | gari_idempotency.complete_idempotency(key_31, t31, {"restarted": True, "model": "convnext"}, quota_deducted=True, db_path=str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:578 | fresh_conn = sqlite3.connect(str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:588 | # Test 32: F-05 Zero pollution on active database (disease_detector.db)
+.\scratch\test_phase_3_5h_3_acceptance.py:590 | conn_active_post = sqlite3.connect(str(ACTIVE_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:594 | record(32, "F-05 Zero Pollution on Active DB (disease_detector.db)", passed,
+.\scratch\test_phase_3_5h_3_acceptance.py:599 | record(32, "F-05 Zero Pollution on Active DB (disease_detector.db)", False, "Zero pollution", str(e), "Exception")
+.\scratch\test_phase_3_5h_3_acceptance.py:603 | conn_t = sqlite3.connect(str(TEST_DB_PATH))
+.\scratch\test_phase_3_5h_3_acceptance.py:607 | conn_a = sqlite3.connect(str(ACTIVE_DB_PATH))
+.\scratch\test_phase_3_5h_4_audit.py:16 | ACTIVE_DB_PATH = os.path.join(ROOT_DIR, "database", "disease_detector.db")
+.\scratch\test_phase_3_5h_4_audit.py:27 | gari_database.DATABASE_PATH = AUDIT_TEST_DB
+.\scratch\test_phase_3_5h_4_audit.py:28 | gari_idempotency.DEFAULT_DB_PATH = Path(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:29 | gari_quota.DB_PATH = Path(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:44 | active_conn = sqlite3.connect(ACTIVE_DB_PATH)
+.\scratch\test_phase_3_5h_4_audit.py:48 | test_conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:141 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:164 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:187 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:209 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:234 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:262 | with gari_idempotency.get_db_connection(AUDIT_TEST_DB) as c_crash:
+.\scratch\test_phase_3_5h_4_audit.py:270 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:287 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:301 | conn = sqlite3.connect(r'{AUDIT_TEST_DB}', timeout=10.0)
+.\scratch\test_phase_3_5h_4_audit.py:315 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:326 | conn_fresh = gari_idempotency.get_db_connection(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:338 | conn = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:353 | conn_act = sqlite3.connect(ACTIVE_DB_PATH)
+.\scratch\test_phase_3_5h_4_audit.py:364 | conn_test = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:373 | backup_path = os.path.join(ROOT_DIR, "database", "disease_detector.db.backup_pre_3_5h_3_2")
+.\scratch\test_phase_3_5h_4_audit.py:375 | conn_b = sqlite3.connect(backup_path)
+.\scratch\test_phase_3_5h_4_audit.py:393 | conn_sb = sqlite3.connect(sandbox_db_path)
+.\scratch\test_phase_3_5h_4_audit.py:406 | conn_wal = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:416 | conn_fk = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:430 | conn_uq = sqlite3.connect(AUDIT_TEST_DB)
+.\scratch\test_phase_3_5h_4_audit.py:483 | res_trav = client.get("/uploads/..%2f..%2fdatabase%2fdisease_detector.db")
+.\scratch\test_pipeline_suite.py:25 | with gari_database.get_connection() as conn:
+.\scratch\test_platform_expansion_suite.py:89 | with gari_database.get_connection() as conn:
+.\scratch\test_platform_expansion_suite.py:115 | with gari_database.get_connection() as conn:
+.\scratch\test_platform_expansion_suite.py:167 | with gari_database.get_connection() as conn:
+.\scratch\test_predict_browser_e2e.py:34 | with gari_database.get_connection() as conn:
+.\scratch\test_quota_active_states.py:21 | conn = sqlite3.connect("database/disease_detector.db")
+.\scratch\test_quota_regression_all_cases.py:62 | with gari_quota.get_db_connection() as conn:
+.\scratch\test_quota_regression_all_cases.py:75 | with gari_quota.get_db_connection() as conn:
+.\scratch\test_quota_regression_all_cases.py:107 | orig_path = gari_quota.DB_PATH
+.\scratch\test_quota_regression_all_cases.py:108 | gari_quota.DB_PATH = gari_quota.Path("non_existent_dir/bad.db")
+.\scratch\test_quota_regression_all_cases.py:115 | gari_quota.DB_PATH = orig_path
+.\scratch\test_quota_regression_all_cases.py:128 | with gari_quota.get_db_connection() as conn:
+.\scratch\test_quota_suite.py:164 | with gari_quota.get_db_connection() as conn:
+.\scratch\test_quota_suite.py:201 | with gari_quota.get_db_connection() as conn:
+.\scratch\test_quota_suite.py:227 | with gari_quota.get_db_connection() as conn:
+.\scratch\test_sprint2_organization.py:5 | temporary SQLite database (the real disease_detector.db is never touched):
+.\scratch\test_sprint2_organization.py:51 | _mod.DB_PATH = TEST_DB
+.\scratch\test_sprint2_organization.py:78 | conn = sqlite3.connect(str(TEST_DB), timeout=10.0)
+.\scratch\test_sprint2_organization.py:87 | conn = sqlite3.connect(str(TEST_DB), timeout=10.0)
+.\scratch\test_sprint2_organization.py:96 | conn = sqlite3.connect(str(TEST_DB), timeout=10.0)
+.\scratch\test_sprint3_revenue.py:46 | gari_database.DB_PATH = TEST_DB
+.\scratch\test_sprint3_revenue.py:47 | gari_auth.DB_PATH = TEST_DB
+.\scratch\test_sprint3_revenue.py:48 | gari_plans.DB_PATH = TEST_DB
+.\scratch\test_sprint3_revenue.py:49 | gari_quota.DB_PATH = TEST_DB
+.\scratch\test_sprint3_revenue.py:50 | gari_b2b.DB_PATH = TEST_DB
+.\scratch\test_sprint3_revenue.py:51 | gari_revenue.DB_PATH = TEST_DB
+.\scratch\test_sprint3_revenue.py:100 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:152 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:159 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:251 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:335 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:402 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:409 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:438 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:447 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint3_revenue.py:464 | with gari_database.get_connection() as conn:
+.\scratch\test_sprint6_production_readiness.py:157 | st_static_db, _, _ = http_req("/static/database/disease_detector.db")
+.\scratch\verify_3_tables.py:3 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\verify_3_tables.py:7 | print("Tables found in database/disease_detector.db:", tables)
+.\scratch\verify_all_6_viewports.py:34 | with gari_database.get_connection() as conn:
+.\scratch\verify_inventory_reconciliation.py:15 | conn = sqlite3.connect('database/disease_detector.db')
+.\scratch\verify_risk_optimization.py:11 | with gari_database.get_connection() as conn:
+.\scratch\verify_sqlite_evidence.py:8 | db_path = 'database/disease_detector.db'
+.\scratch\verify_sqlite_evidence.py:20 | conn = sqlite3.connect(f"file:{os.path.abspath(db_path)}?mode=ro", uri=True)
+.\scripts\run_restore_drill.py:44 | conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+.\scripts\run_restore_drill.py:61 | conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+.\scripts\run_restore_drill.py:88 | prod_db = PROJECT_ROOT / "database" / "disease_detector.db"
+.\tests\test_account_type_selection.py:74 | with gari_database.get_connection() as conn:
+.\tests\test_account_type_selection.py:173 | with gari_database.get_connection() as conn:
+.\tests\test_account_type_selection.py:198 | with gari_database.get_connection() as conn:
+.\tests\test_account_type_selection.py:224 | with gari_database.get_connection() as conn:
+.\tests\test_account_type_selection.py:237 | with gari_database.get_connection() as conn:
+.\tests\test_bank_qr_sepay.py:64 | with gari_payment.get_db_connection() as conn:
+.\tests\test_bank_qr_sepay.py:179 | with gari_payment.get_db_connection() as conn:
+.\tests\test_bank_qr_sepay.py:289 | with gari_payment.get_db_connection() as conn:
+.\tests\test_bank_qr_sepay.py:316 | with gari_payment.get_db_connection() as conn:
+.\tests\test_bank_qr_sepay.py:331 | with gari_payment.get_db_connection() as conn:
+.\tests\test_bank_qr_sepay.py:354 | with gari_payment.get_db_connection() as conn:
+.\tests\test_bank_qr_sepay.py:406 | real_get_conn = gari_payment.get_db_connection
+.\tests\test_bank_qr_sepay.py:437 | with patch("gari_payment.get_db_connection", side_effect=lambda: FaultyConnWrapper(real_get_conn())):
+.\tests\test_bank_qr_sepay.py:456 | with gari_payment.get_db_connection() as conn:
+.\tests\test_consolidation_and_rbac.py:50 | with gari_database.get_connection() as conn:
+.\tests\test_consolidation_and_rbac.py:320 | with gari_database.get_connection() as conn:
+.\tests\test_cross_module_integration_audit.py:77 | with gari_database.get_connection() as conn:
+.\tests\test_cross_module_integration_audit.py:384 | with gari_database.get_connection() as conn:
+.\tests\test_farm_org_selector.py:48 | with gari_database.get_connection() as conn:
+.\tests\test_farm_org_selector.py:155 | with gari_database.get_connection() as conn:
+.\tests\test_host_admin_console.py:45 | with gari_database.get_connection() as conn:
+.\tests\test_host_admin_console.py:88 | with gari_database.get_connection() as conn:
+.\tests\test_host_admin_console.py:350 | with gari_database.get_connection() as conn:
+.\tests\test_moderation_system.py:49 | with gari_database.get_connection() as conn:
+.\tests\test_moderation_system.py:115 | with gari_database.get_connection() as conn:
+.\tests\test_moderation_system.py:379 | with gari_database.get_connection() as conn:
+.\tests\test_moderation_system.py:392 | with gari_database.get_connection() as conn:
+.\tests\test_module_01_auth_rbac.py:72 | with gari_database.get_connection() as conn:
+.\tests\test_module_01_auth_rbac.py:307 | with gari_database.get_connection() as conn:
+.\tests\test_module_01_auth_rbac.py:334 | with gari_database.get_connection() as conn:
+.\tests\test_module_01_auth_rbac.py:360 | with gari_database.get_connection() as conn:
+.\tests\test_module_01_auth_rbac.py:548 | with gari_database.get_connection() as conn:
+.\tests\test_module_01_auth_rbac.py:571 | with gari_database.get_connection() as conn:
+.\tests\test_module_03_contextual_assistant.py:66 | with gari_database.get_connection() as conn:
+.\tests\test_module_03_contextual_assistant.py:75 | with gari_database.get_connection() as conn:
+.\tests\test_module_03_contextual_assistant.py:374 | with gari_database.get_connection() as conn:
+.\tests\test_module_03_contextual_assistant.py:389 | with gari_database.get_connection() as conn:
+.\tests\test_module_05_organization_team.py:48 | with gari_database.get_connection() as conn:
+.\tests\test_module_05_organization_team.py:117 | with gari_b2b.get_db_connection() as conn:
+.\tests\test_module_05_organization_team.py:134 | with gari_b2b.get_db_connection() as conn:
+.\tests\test_module_05_organization_team.py:197 | with gari_b2b.get_db_connection() as conn:
+.\tests\test_module_06_tasks_calendar.py:33 | from gari_database import get_connection
+.\tests\test_module_06_tasks_calendar.py:91 | with get_connection() as conn:
+.\tests\test_module_06_tasks_calendar.py:198 | with get_connection() as conn:
+.\tests\test_module_06_tasks_calendar.py:269 | with get_connection() as conn:
+.\tests\test_module_06_tasks_calendar.py:386 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:31 | from gari_database import get_connection
+.\tests\test_module_07_expert_network.py:56 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:65 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:111 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:146 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:170 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:184 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:201 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:215 | with get_connection() as conn:
+.\tests\test_module_07_expert_network.py:399 | with get_connection() as conn:
+.\tests\test_module_08_community_knowledge.py:29 | from gari_database import get_connection
+.\tests\test_module_08_community_knowledge.py:54 | with get_connection() as conn:
+.\tests\test_module_08_community_knowledge.py:63 | with get_connection() as conn:
+.\tests\test_module_08_community_knowledge.py:307 | with get_connection() as conn:
+.\tests\test_module_09_farm_map.py:28 | from gari_database import get_connection
+.\tests\test_module_09_farm_map.py:183 | with get_connection() as conn:
+.\tests\test_module_09_farm_map.py:272 | with get_connection() as conn:
+.\tests\test_module_09_farm_map.py:290 | with get_connection() as conn:
+.\tests\test_module_09_farm_map.py:307 | with get_connection() as conn:
+.\tests\test_module_10_farm_3d.py:29 | from gari_database import get_connection
+.\tests\test_module_10_farm_3d.py:179 | with get_connection() as conn:
+.\tests\test_module_10_farm_3d.py:212 | with get_connection() as conn:
+.\tests\test_module_11_subscription_usage.py:36 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\tests\test_module_11_subscription_usage.py:40 | conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+.\tests\test_module_12_host_console.py:63 | with gari_database.get_connection() as conn:
+.\tests\test_module_12_host_console.py:194 | with gari_database.get_connection() as conn:
+.\tests\test_module_12_host_console.py:347 | with gari_database.get_connection() as conn:
+.\tests\test_oracle_staging.py:125 | with gari_database.get_connection() as conn:
+.\tests\test_oracle_staging.py:193 | db_path = os.path.join("database", "disease_detector.db")
+.\tests\test_oracle_staging.py:196 | conn = sqlite3.connect(db_path)
+.\tests\test_oracle_staging.py:205 | bck_conn = sqlite3.connect(backup_path)
+.\tests\test_p3_geospatial_environmental.py:91 | with gari_database.get_connection() as conn:
+.\tests\test_p4_agent_ecosystem.py:24 | from gari_database import get_connection
+.\tests\test_p4_agent_ecosystem.py:79 | with get_connection() as conn:
+.\tests\test_payment_gateway.py:60 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:121 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:241 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:284 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:328 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:473 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:521 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payment_gateway.py:609 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payos_synthetic_webhooks.py:45 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payos_synthetic_webhooks.py:67 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payos_synthetic_webhooks.py:80 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payos_synthetic_webhooks.py:188 | with gari_payment.get_db_connection() as conn:
+.\tests\test_payos_synthetic_webhooks.py:232 | with gari_payment.get_db_connection() as conn:
+.\tests\test_phase5_7_security_audit.py:37 | cls.test_db_path = Path("database/disease_detector.db")
+.\tests\test_phase5_7_security_audit.py:152 | with gari_database.get_connection() as conn:
+.\tests\test_phase5_7_security_audit.py:186 | with gari_database.get_connection() as conn:
+.\tests\test_phase5_8_remediation.py:32 | with gari_database.get_connection() as conn:
+.\tests\test_phase5_8_remediation.py:137 | with gari_database.get_connection() as conn:
+.\tests\test_phase5_staging.py:201 | db_path = Path("database/disease_detector.db")
+.\tests\test_phase5_staging.py:203 | conn = sqlite3.connect(str(db_path))
+.\tests\test_phase5_staging.py:218 | src_db = Path("database/disease_detector.db")
+.\tests\test_phase5_staging.py:232 | src_db = Path("database/disease_detector.db")
+.\tests\test_predict_pipeline_playwright.py:50 | with gari_database.get_connection() as conn:
+.\tests\test_pricing_audit.py:26 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:53 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:75 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:108 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:135 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:147 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:211 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_pricing_audit.py:220 | with gari_b2b.get_db_connection() as conn:
+.\tests\test_sprint6_2_staging_migration.py:37 | PROD_DB = os.path.abspath("database/disease_detector.db")
+.\tests\test_sprint6_2_staging_migration.py:38 | STAGING_DB = os.path.abspath("database/staging_disease_detector.db")
+.\tests\test_sprint6_2_staging_migration.py:40 | RECOVERY_TEST_DB = os.path.abspath("database/recovery_test_disease_detector.db")
+.\tests\test_sprint6_2_staging_migration.py:52 | src = sqlite3.connect(BACKUP_DB)
+.\tests\test_sprint6_2_staging_migration.py:53 | dst = sqlite3.connect(STAGING_DB)
+.\tests\test_sprint6_2_staging_migration.py:63 | conn = sqlite3.connect(STAGING_DB, timeout=10.0)
+.\tests\test_sprint6_2_staging_migration.py:331 | w_conn = sqlite3.connect(STAGING_DB, timeout=10.0)
+.\tests\test_sprint6_2_staging_migration.py:406 | conn = sqlite3.connect(clone_db)
+.\tests\test_sprint6_2_staging_migration.py:471 | src = sqlite3.connect(BACKUP_DB)
+.\tests\test_sprint6_2_staging_migration.py:472 | dst = sqlite3.connect(RECOVERY_TEST_DB)
+.\tests\test_sprint6_2_staging_migration.py:477 | rec_conn = sqlite3.connect(RECOVERY_TEST_DB)
+.\tests\test_supabase_auth_suite.py:57 | with gari_database.get_connection() as conn:
+.\tests\test_supabase_auth_suite.py:175 | with gari_database.get_connection() as conn:
+.\tests\test_supabase_auth_suite.py:201 | with gari_database.get_connection() as conn:
+.\tests\test_supabase_foundation.py:160 | self.conn = sqlite3.connect(":memory:")
+.\tests\test_supabase_postgres_integration.py:104 | self.conn = sqlite3.connect(":memory:")
+.\tests\test_supabase_postgres_integration.py:262 | self.conn = sqlite3.connect(":memory:")
+.\tests\test_vouchers.py:44 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_vouchers.py:135 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_vouchers.py:204 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_vouchers.py:296 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_vouchers.py:330 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_voucher_api.py:32 | with gari_vouchers.get_db_connection() as conn:
+.\tests\test_windows_self_hosted_setup.py:37 | DB_PATH = ROOT_DIR / "database" / "disease_detector.db"
+.\tests\test_windows_self_hosted_setup.py:226 | conn = sqlite3.connect(DB_PATH)
+.\tests\test_windows_self_hosted_setup.py:238 | f"Integrity={integrity}, users={user_count}, active_sessions={session_count}, size={DB_PATH.stat().st_size / 1024 / 1024:.2f}MB")
+.\tests\test_zero_cost_deployment.py:31 | from gari_database import get_connection
+.\tests\test_zero_cost_deployment.py:81 | with get_connection() as conn:
+.\tests\test_zero_cost_deployment.py:89 | with get_connection() as conn2:
+.\tests\test_zero_cost_deployment.py:98 | with get_connection() as conn:
+.\tests\test_zero_cost_deployment.py:249 | # MODELS_DIR and DB_PATH can be configured via environment variables
+.\tests\test_zero_cost_operations.py:146 | db_path = Path("database/disease_detector.db")
+.\tests\test_zero_cost_operations.py:148 | conn = sqlite3.connect(str(db_path))
+.\tests\test_zero_cost_operations.py:161 | src_db = Path("database/disease_detector.db")
+.\tests\test_zero_cost_operations.py:173 | src_db = Path("database/disease_detector.db")
+.\tests\verify_production_cutover.py:256 | with sqlite3.connect(str(ROOT_DIR / "database" / "disease_detector.db")) as db_conn:
+.\tools\audit_p3_baseline.py:6 | conn = sqlite3.connect('database/disease_detector.db')
+.\tools\audit_sqlite_schema.py:4 | conn = sqlite3.connect('database/disease_detector.db')
+.\tools\backup_restore.py:30 | DB_PATH = DB_DIR / "disease_detector.db"
+.\tools\backup_restore.py:50 | if not DB_PATH.exists():
+.\tools\backup_restore.py:51 | raise FileNotFoundError(f"Source database file does not exist: {DB_PATH}")
+.\tools\backup_restore.py:61 | src = sqlite3.connect(str(DB_PATH))
+.\tools\backup_restore.py:62 | dest = sqlite3.connect(str(backup_db_path))
+.\tools\backup_restore.py:74 | verify_conn = sqlite3.connect(str(backup_db_path))
+.\tools\backup_restore.py:145 | conn = sqlite3.connect(str(backup_path))
+.\tools\backup_restore.py:167 | target_path = target_db_path or DB_PATH
+.\tools\backup_restore.py:175 | src_safe = sqlite3.connect(str(target_path))
+.\tools\backup_restore.py:176 | dest_safe = sqlite3.connect(str(pre_restore_safety))
+.\tools\backup_restore.py:185 | src_res = sqlite3.connect(str(backup_path))
+.\tools\backup_restore.py:186 | dest_res = sqlite3.connect(str(target_path))
+.\tools\backup_restore.py:194 | target_conn = sqlite3.connect(str(target_path))
+.\tools\backup_restore.py:248 | p_restore.add_argument("--target", help="Optional target db path (default: database/disease_detector.db)")
+.\tools\create_host_admin.py:36 | with gari_database.get_connection() as conn:
+.\tools\create_host_admin.py:72 | with gari_database.get_connection() as conn:
+.\tools\migrate_p3_tables.py:17 | DB_PATH = "database/disease_detector.db"
+.\tools\migrate_p3_tables.py:20 | conn = sqlite3.connect(DB_PATH)
+.\tools\migrate_p4_tables.py:15 | DB_PATH = "database/disease_detector.db"
+.\tools\migrate_p4_tables.py:18 | conn = sqlite3.connect(DB_PATH)
+.\tools\migrate_sqlite_to_postgres.py:26 | SQLITE_DB_PATH = "database/disease_detector.db"
+.\tools\migrate_sqlite_to_postgres.py:127 | if not os.path.exists(SQLITE_DB_PATH):
+.\tools\migrate_sqlite_to_postgres.py:128 | raise FileNotFoundError(f"Source SQLite database not found at {SQLITE_DB_PATH}")
+.\tools\migrate_sqlite_to_postgres.py:130 | sqlite_conn = sqlite3.connect(SQLITE_DB_PATH)
+.\tools\run_p3_9_system_audit.py:26 | db_path = "database/disease_detector.db"
+.\tools\run_p3_9_system_audit.py:28 | conn = sqlite3.connect(db_path)

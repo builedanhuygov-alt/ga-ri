@@ -1,0 +1,56 @@
+# CodeRabbit Configuration (GARI 2.0)
+# Schema: https://coderabbit.ai/integrations/coderabbit-overrides.v2.json
+version: 2
+language: "vi-VN"
+tone_instructions: "Chuyên nghiệp, chi tiết, tập trung cao độ vào an ninh bảo mật và tính toàn vẹn dữ liệu nông nghiệp."
+
+reviews:
+  profile: "assertive"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "main"
+      - "gari-2.0-redesign"
+
+  path_filters:
+    - "!models/**"
+    - "!node_modules/**"
+    - "!.venv/**"
+    - "!dist/**"
+    - "!build/**"
+    - "!database/backups/**"
+    - "!database/*.db*"
+    - "!*.onnx"
+    - "!*.h5"
+    - "!*.pt"
+
+  path_instructions:
+    - path: "auth-server/**"
+      instructions: |
+        Đặc biệt chú ý kiểm toán an ninh:
+        1. Authentication bypass & Broken access control (IDOR).
+        2. Session hashing SHA-256 và HttpOnly Cookie bảo mật.
+        3. Chống SQL Injection trong SQLAlchemy queries.
+        4. Xác thực CSRF token cho các phương thức POST/PUT/DELETE.
+        5. Enforce giới hạn tối đa 10 tài khoản trong registration service.
+        6. Race conditions trong cơ chế rate limiting và đăng ký đồng thời.
+        7. Không để lộ DATABASE_URL, password hash hoặc secrets trong logs.
+
+    - path: "frontend2/**"
+      instructions: |
+        1. Đảm bảo API client gọi đúng endpoint FastAPI (/api/v1/auth/*).
+        2. Luôn truyền credentials: 'include' để duy trì session qua cookie.
+        3. Gửi kèm header X-CSRF-Token cho các request thay đổi trạng thái.
+        4. Không lưu trữ mật khẩu hoặc token nhạy cảm trong localStorage thô.
+        5. Xử lý timeout và phục hồi trạng thái nút bấm UI khi có lỗi mạng.
+
+    - path: "vercel.json"
+      instructions: |
+        Kiểm tra xung đột định tuyến giữa Vercel Python Function (/api) và Node Gateway (/api/[...path]).
+        Đảm bảo các route auth không bị catch-all chiếm quyền.

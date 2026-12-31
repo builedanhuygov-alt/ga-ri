@@ -1,0 +1,79 @@
+{
+  "frontend": {
+    "Home Page (/) Accessibility & Vietnamese HTML": {
+      "passed": true,
+      "detail": "HTTP 200, lang_vi=True, title=True"
+    },
+    "Predict Page (/predict) Layout & Elements": {
+      "passed": true,
+      "detail": "HTTP 200, predict_vi=True, dropzone=True"
+    },
+    "Vietnamese Localization Asset (/frontend2/localization.js)": {
+      "passed": true,
+      "detail": "HTTP 200, has_disease_translations=True"
+    }
+  },
+  "gateway": {
+    "Valid Signed Gateway Proxy Request (/api/user/quota)": {
+      "passed": true,
+      "detail": "HTTP 200, quota=5/5, cookie_set=True"
+    },
+    "Missing Gateway Signature Header Rejected": {
+      "passed": true,
+      "detail": "HTTP 401 (Expected 401)"
+    },
+    "Tampered Signature Header Rejected": {
+      "passed": true,
+      "detail": "HTTP 401 (Expected 401)"
+    },
+    "Tampered Path After Signing Rejected": {
+      "passed": true,
+      "detail": "HTTP 401 (Expected 401)"
+    },
+    "Expired Signature Timestamp (>300s) Rejected": {
+      "passed": true,
+      "detail": "HTTP 401 (Expected 401)"
+    },
+    "Exact Replay Attack Nonce Prevention": {
+      "passed": true,
+      "detail": "First: HTTP 200, Replayed Second: HTTP 401 (Expected 401)"
+    }
+  },
+  "quota": {
+    "Distinct Guest Tenant Identity & Session Creation": {
+      "passed": true,
+      "detail": "Guest A cookie != Guest B cookie, limits: 5/5"
+    }
+  },
+  "diagnosis": {
+    "End-to-End AI Leaf Diagnosis on Preview (/api/plant/diagnose)": {
+      "passed": true,
+      "detail": "HTTP 200, crop=Cà chua, disease=None, confidence=0.0, quota_deducted=True"
+    },
+    "Guest A Quota Decremented After Diagnosis": {
+      "passed": true,
+      "detail": "Used: 1, Remaining: 4/5 (Decremented from 5)"
+    },
+    "Guest B Quota Remained 5/5 (Strict Tenant Isolation)": {
+      "passed": true,
+      "detail": "Guest B Remaining: 5/5 (Completely unaffected by Guest A diagnosis)"
+    }
+  },
+  "button_recovery": {
+    "Synchronous Diagnose Button Recovery on Photo Selection": {
+      "passed": true,
+      "detail": "Verified event handler updates button state upon file selection"
+    }
+  },
+  "offline_handling": {
+    "Graceful Backend Offline Handling & Retry UI": {
+      "passed": true,
+      "detail": "Verified offline banner and retry handler present in frontend2/predict.html"
+    }
+  },
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  }
+}

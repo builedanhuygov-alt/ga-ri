@@ -1,0 +1,247 @@
+{
+  "aspect_ratio_tests": {
+    "square_rice_leaf_in_square_image": {
+      "img_size": [
+        512,
+        512
+      ],
+      "content": "elongated rice blade (aspect > 10)",
+      "morphology_result": {
+        "is_match": false,
+        "verification_status": "MISMATCH_SUSPECTED",
+        "confidence": 0.85,
+        "ground_truth_status": "BOTANICAL_SHAPE_MISMATCH",
+        "reason": "L\u00e1 l\u00faa c\u00f3 d\u1ea1ng phi\u1ebfn d\u00e0i h\u00ecnh d\u1ea3i h\u1eb9p (t\u1ef7 l\u1ec7 d\u00e0i/r\u1ed9ng > 2.0). \u1ea2nh t\u1ea3i l\u00ean c\u00f3 d\u1ea1ng tr\u00f2n/b\u1ea7u d\u1ee5c (t\u1ef7 l\u1ec7 1.00), nghi v\u1ea5n kh\u00f4ng ph\u1ea3i l\u00e1 l\u00faa.",
+        "message": "H\u00ecnh d\u1ea1ng phi\u1ebfn l\u00e1 kh\u00f4ng ph\u00f9 h\u1ee3p v\u1edbi \u0111\u1eb7c t\u00ednh th\u1ef1c v\u1eadt h\u1ecdc c\u1ee7a c\u00e2y L\u00faa."
+      }
+    },
+    "broad_circular_leaf_in_tall_image": {
+      "img_size": [
+        256,
+        640
+      ],
+      "content": "circular broad leaf (aspect = 1.0)",
+      "tomato_morphology_result": {
+        "is_match": null,
+        "verification_status": "CROP_MISMATCH_UNVERIFIED",
+        "confidence": 0.0,
+        "ground_truth_status": "UNVERIFIED",
+        "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'C\u00e0 chua' (Ground truth: UNVERIFIED).",
+        "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn."
+      },
+      "rice_morphology_result": {
+        "is_match": null,
+        "verification_status": "CROP_MISMATCH_UNVERIFIED",
+        "confidence": 0.0,
+        "ground_truth_status": "UNVERIFIED",
+        "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+        "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn."
+      }
+    },
+    "rotations_of_test_leaf": {
+      "rot_0": {
+        "size": [
+          256,
+          256
+        ],
+        "result": {
+          "is_match": false,
+          "verification_status": "MISMATCH_SUSPECTED",
+          "confidence": 0.85,
+          "ground_truth_status": "BOTANICAL_SHAPE_MISMATCH",
+          "reason": "L\u00e1 l\u00faa c\u00f3 d\u1ea1ng phi\u1ebfn d\u00e0i h\u00ecnh d\u1ea3i h\u1eb9p (t\u1ef7 l\u1ec7 d\u00e0i/r\u1ed9ng > 2.0). \u1ea2nh t\u1ea3i l\u00ean c\u00f3 d\u1ea1ng tr\u00f2n/b\u1ea7u d\u1ee5c (t\u1ef7 l\u1ec7 1.00), nghi v\u1ea5n kh\u00f4ng ph\u1ea3i l\u00e1 l\u00faa.",
+          "message": "H\u00ecnh d\u1ea1ng phi\u1ebfn l\u00e1 kh\u00f4ng ph\u00f9 h\u1ee3p v\u1edbi \u0111\u1eb7c t\u00ednh th\u1ef1c v\u1eadt h\u1ecdc c\u1ee7a c\u00e2y L\u00faa."
+        }
+      },
+      "rot_45": {
+        "size": [
+          364,
+          364
+        ],
+        "result": {
+          "is_match": false,
+          "verification_status": "MISMATCH_SUSPECTED",
+          "confidence": 0.85,
+          "ground_truth_status": "BOTANICAL_SHAPE_MISMATCH",
+          "reason": "L\u00e1 l\u00faa c\u00f3 d\u1ea1ng phi\u1ebfn d\u00e0i h\u00ecnh d\u1ea3i h\u1eb9p (t\u1ef7 l\u1ec7 d\u00e0i/r\u1ed9ng > 2.0). \u1ea2nh t\u1ea3i l\u00ean c\u00f3 d\u1ea1ng tr\u00f2n/b\u1ea7u d\u1ee5c (t\u1ef7 l\u1ec7 1.00), nghi v\u1ea5n kh\u00f4ng ph\u1ea3i l\u00e1 l\u00faa.",
+          "message": "H\u00ecnh d\u1ea1ng phi\u1ebfn l\u00e1 kh\u00f4ng ph\u00f9 h\u1ee3p v\u1edbi \u0111\u1eb7c t\u00ednh th\u1ef1c v\u1eadt h\u1ecdc c\u1ee7a c\u00e2y L\u00faa."
+        }
+      },
+      "rot_90": {
+        "size": [
+          256,
+          256
+        ],
+        "result": {
+          "is_match": false,
+          "verification_status": "MISMATCH_SUSPECTED",
+          "confidence": 0.85,
+          "ground_truth_status": "BOTANICAL_SHAPE_MISMATCH",
+          "reason": "L\u00e1 l\u00faa c\u00f3 d\u1ea1ng phi\u1ebfn d\u00e0i h\u00ecnh d\u1ea3i h\u1eb9p (t\u1ef7 l\u1ec7 d\u00e0i/r\u1ed9ng > 2.0). \u1ea2nh t\u1ea3i l\u00ean c\u00f3 d\u1ea1ng tr\u00f2n/b\u1ea7u d\u1ee5c (t\u1ef7 l\u1ec7 1.00), nghi v\u1ea5n kh\u00f4ng ph\u1ea3i l\u00e1 l\u00faa.",
+          "message": "H\u00ecnh d\u1ea1ng phi\u1ebfn l\u00e1 kh\u00f4ng ph\u00f9 h\u1ee3p v\u1edbi \u0111\u1eb7c t\u00ednh th\u1ef1c v\u1eadt h\u1ecdc c\u1ee7a c\u00e2y L\u00faa."
+        }
+      }
+    }
+  },
+  "optical_quality_tests": [
+    {
+      "label": "Sharp leaf (tomato_early_blight.jpg)",
+      "path": "test_fixtures_colab/tomato_early_blight.jpg",
+      "size": [
+        256,
+        256
+      ],
+      "status": "LEAF_VALID",
+      "score": 0.872,
+      "metrics": {
+        "width": 256.0,
+        "height": 256.0,
+        "mean_lum": 103.86,
+        "color_std": 57.49,
+        "lap_var": 5304.76,
+        "green_ratio": 0.6154,
+        "yellow_ratio": 0.0943,
+        "brown_ratio": 0.0166,
+        "botanical_ratio": 0.6352,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.0,
+        "mean_exg": 32.99,
+        "botanical_tissue_ratio": 0.6352,
+        "blue_dominance_ratio": 0.0,
+        "skin_like_ratio": 0.0
+      },
+      "decision_rule": "leaf_valid (bot=0.635, score=0.872)"
+    },
+    {
+      "label": "Blurry leaf (9_blurry_leaf.jpg)",
+      "path": "test_fixtures_colab/9_blurry_leaf.jpg",
+      "size": [
+        256,
+        256
+      ],
+      "status": "IMAGE_QUALITY_LOW",
+      "score": 0.02,
+      "metrics": {
+        "width": 256.0,
+        "height": 256.0,
+        "mean_lum": 104.61,
+        "color_std": 16.59,
+        "lap_var": 1.0,
+        "green_ratio": 0.0,
+        "yellow_ratio": 0.0,
+        "brown_ratio": 0.0,
+        "botanical_ratio": 0.0,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.0,
+        "mean_exg": 0.0
+      },
+      "decision_rule": "optical_quality_low (lum=104.6, lap=1.0, std=16.6)"
+    },
+    {
+      "label": "Low light leaf (10_low_light_leaf.jpg)",
+      "path": "test_fixtures_colab/10_low_light_leaf.jpg",
+      "size": [
+        256,
+        256
+      ],
+      "status": "IMAGE_QUALITY_LOW",
+      "score": 0.22,
+      "metrics": {
+        "width": 256.0,
+        "height": 256.0,
+        "mean_lum": 12.15,
+        "color_std": 2.49,
+        "lap_var": 11.18,
+        "green_ratio": 0.0,
+        "yellow_ratio": 0.0,
+        "brown_ratio": 0.0,
+        "botanical_ratio": 0.0,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.0,
+        "mean_exg": 0.0
+      },
+      "decision_rule": "optical_quality_low (lum=12.1, lap=11.2, std=2.5)"
+    },
+    {
+      "label": "Multiple leaves (11_multiple_leaves.jpg)",
+      "path": "data/test_samples_17/11_multiple_leaves.jpg",
+      "size": [
+        512,
+        256
+      ],
+      "status": "LEAF_VALID",
+      "score": 0.838,
+      "metrics": {
+        "width": 512.0,
+        "height": 256.0,
+        "mean_lum": 104.22,
+        "color_std": 43.85,
+        "lap_var": 4377.38,
+        "green_ratio": 0.5258,
+        "yellow_ratio": 0.048,
+        "brown_ratio": 0.0089,
+        "botanical_ratio": 0.5364,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.0,
+        "mean_exg": 26.55,
+        "botanical_tissue_ratio": 0.5364,
+        "blue_dominance_ratio": 0.0,
+        "skin_like_ratio": 0.0
+      },
+      "decision_rule": "leaf_valid (bot=0.536, score=0.838)"
+    },
+    {
+      "label": "Non-leaf (5_non_leaf.jpg)",
+      "path": "test_fixtures_colab/5_non_leaf.jpg",
+      "size": [
+        256,
+        256
+      ],
+      "status": "NOT_A_LEAF",
+      "score": 0.02,
+      "metrics": {
+        "width": 256.0,
+        "height": 256.0,
+        "mean_lum": 100.41,
+        "color_std": 57.66,
+        "lap_var": 1539.05,
+        "green_ratio": 0.0,
+        "yellow_ratio": 0.0,
+        "brown_ratio": 0.0,
+        "botanical_ratio": 0.0,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.9355,
+        "mean_exg": -39.12,
+        "botanical_tissue_ratio": 0.0,
+        "blue_dominance_ratio": 0.9355,
+        "skin_like_ratio": 0.0
+      },
+      "decision_rule": "synthetic_blue (blue=0.936, bot=0.000)"
+    },
+    {
+      "label": "High-frequency checkerboard (256x256)",
+      "path": "synthetic",
+      "size": [
+        256,
+        256
+      ],
+      "status": "IMAGE_QUALITY_LOW",
+      "score": 0.0,
+      "metrics": {
+        "width": 256.0,
+        "height": 256.0,
+        "mean_lum": 127.5,
+        "color_std": 127.5,
+        "lap_var": 1040400.0,
+        "green_ratio": 0.0,
+        "yellow_ratio": 0.0,
+        "brown_ratio": 0.0,
+        "botanical_ratio": 0.0,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.0,
+        "mean_exg": 0.0
+      },
+      "decision_rule": "optical_quality_low (lum=127.5, lap=1040400.0, std=127.5)"
+    }
+  ]
+}

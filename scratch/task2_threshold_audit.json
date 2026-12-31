@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Target Crop Probability Floor (15%)",
+    "file": "gari_inference_engine.py",
+    "line": 1722,
+    "condition": "(top1_idx not in target_indices) and (target_prob < 0.15)",
+    "math_definition": "P(target_crop | Model_tong) = \\sum_{c \\in classes(crop)} P(c) < 0.15",
+    "calibration_status": "UNBOUNDED HEURISTIC (No ROC/PR validation)",
+    "false_acceptance_risk": "Alien leaves with weak accidental activation (>= 15%) slip past filter.",
+    "false_rejection_risk": "Atypical or heavily diseased target leaves with diffuse softmax (< 15%) are falsely rejected."
+  },
+  {
+    "name": "Tomato Alien Filter for Black Pepper (50%)",
+    "file": "gari_inference_engine.py",
+    "line": 1775,
+    "condition": "tomato_prob >= 0.50",
+    "math_definition": "P(Tomato | Model_tong) = \\sum_{c \\in Tomato} P(c) \\ge 0.50",
+    "calibration_status": "HEURISTIC WORKAROUND (Specific to Tomato-Pepper confusion)",
+    "false_acceptance_risk": "All other alien leaves (Coffee, Potato < 50%, Maize, weeds) pass unchecked into Black Pepper specialist.",
+    "false_rejection_risk": "Severe necrotic pepper leaves resembling tomato blight could theoretically be falsely rejected if tomato_prob >= 0.50."
+  },
+  {
+    "name": "Specialist Confidence Floor (40%)",
+    "file": "gari_inference_engine.py",
+    "line": 1825,
+    "condition": "conf_val < 0.40",
+    "math_definition": "\\max_{c} Softmax(z_c) < 0.40",
+    "calibration_status": "UNBOUNDED HEURISTIC",
+    "false_acceptance_risk": "Closed-set ConvNeXt models routinely produce 60-90% confidence on completely OOD crops (e.g. Coffee->Tomato: 69.52%), bypassing this floor.",
+    "false_rejection_risk": "Mild/early stage genuine infections with lower top-1 confidence (< 0.40) are falsely rejected as unverified."
+  },
+  {
+    "name": "Specialist Top-2 Margin Floor (0.10)",
+    "file": "gari_inference_engine.py",
+    "line": 1824,
+    "condition": "conf_val < 0.50 and margin < 0.10",
+    "math_definition": "top1\\_conf - top2\\_conf < 0.10 \\text{ when } top1\\_conf < 0.50",
+    "calibration_status": "UNBOUNDED HEURISTIC",
+    "false_acceptance_risk": "Does not protect against confident single-class hallucinations on OOD images.",
+    "false_rejection_risk": "Co-infections or borderline disease stages with competing top-2 predictions are rejected."
+  },
+  {
+    "name": "Optical Quality Laplacian Variance (15000.0)",
+    "file": "gari_inference_engine.py",
+    "line": 301,
+    "condition": "lap_var > 15000.0",
+    "math_definition": "\\mathrm{Var}(\\Delta I) > 15000",
+    "calibration_status": "EMPIRICAL CUTOFF",
+    "false_acceptance_risk": "High noise with variance <= 15000 passes as normal image.",
+    "false_rejection_risk": "Ultra-sharp macro images of fine leaf veins, serrated margins, or high-contrast natural textures exceed 15000 and are rejected as IMAGE_QUALITY_LOW."
+  },
+  {
+    "name": "Rice Blade Aspect Ratio (1.25)",
+    "file": "gari_crop_registry.py",
+    "line": 473,
+    "condition": "aspect_ratio < 1.25 and w >= 256 and h >= 256 where aspect_ratio = max(w, h)/min(w, h)",
+    "math_definition": "\\max(W_{img}, H_{img}) / \\min(W_{img}, H_{img}) < 1.25",
+    "calibration_status": "GEOMETRICALLY FLAWED (Measures camera image frame, NOT leaf contour)",
+    "false_acceptance_risk": "A broad leaf (e.g. tomato) photographed in a portrait/landscape aspect ratio > 1.25 passes this check easily.",
+    "false_rejection_risk": "A genuine rice leaf photographed in 1:1 square crop (e.g. Instagram/camera square mode) has aspect_ratio = 1.00 < 1.25 and is ALWAYS rejected as MISMATCH_SUSPECTED!"
+  }
+]

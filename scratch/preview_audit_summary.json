@@ -1,0 +1,298 @@
+[
+  {
+    "name": "preview_home_root",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/",
+    "status": 200,
+    "assets_count": 10,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/subscriptions/usage"
+      ],
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/notifications"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/risk/monitoring"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()"
+    ]
+  },
+  {
+    "name": "preview_home_fe2",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/frontend2/",
+    "status": 200,
+    "assets_count": 10,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/subscriptions/usage"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/notifications"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/risk/monitoring"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()"
+    ]
+  },
+  {
+    "name": "preview_login_fe2",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/frontend2/login",
+    "status": 200,
+    "assets_count": 6,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()"
+    ]
+  },
+  {
+    "name": "preview_register_fe2",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/frontend2/register",
+    "status": 200,
+    "assets_count": 7,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()"
+    ]
+  },
+  {
+    "name": "preview_predict_fe2",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/frontend2/predict",
+    "status": 200,
+    "assets_count": 9,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/plant/supported-crops"
+      ],
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/notifications"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/risk/monitoring"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()"
+    ]
+  },
+  {
+    "name": "preview_login_root",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/login",
+    "status": 200,
+    "assets_count": 6,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()"
+    ]
+  },
+  {
+    "name": "preview_register_root",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/register",
+    "status": 200,
+    "assets_count": 7,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()"
+    ]
+  },
+  {
+    "name": "preview_predict_root",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/predict",
+    "status": 200,
+    "assets_count": 9,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/plant/supported-crops"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/risk/monitoring"
+      ],
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/notifications"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()"
+    ]
+  },
+  {
+    "name": "preview_home_mobile",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/",
+    "status": 200,
+    "assets_count": 10,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/subscriptions/usage"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/notifications"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/risk/monitoring"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()"
+    ]
+  },
+  {
+    "name": "preview_predict_mobile",
+    "url": "https://gari-team-etrashoyi-bui11.vercel.app/predict",
+    "status": 200,
+    "assets_count": 9,
+    "asset_failures": [],
+    "all_failures": [
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/plant/supported-crops"
+      ],
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/risk/monitoring"
+      ],
+      [
+        503,
+        "application/json; charset=utf-8",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/notifications"
+      ],
+      [
+        401,
+        "application/json",
+        "https://gari-team-etrashoyi-bui11.vercel.app/api/v1/auth/me"
+      ]
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 401 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 503 ()",
+      "Failed to load resource: the server responded with a status of 401 ()"
+    ]
+  }
+]

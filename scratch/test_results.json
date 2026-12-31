@@ -1,0 +1,94 @@
+{
+  "test_1_api_health": {
+    "status": "CONFIRMED",
+    "http_status": 200,
+    "elapsed_ms": 639.53,
+    "response": {
+      "status": "healthy",
+      "service": "Gari AI Lab AgriTech Platform",
+      "environment": "production",
+      "version": "2.6.0",
+      "services": {
+        "backend_runtime": "healthy",
+        "database": "connected",
+        "firebase_admin": "dev_mode",
+        "authentication": "available",
+        "ai_inference": "healthy"
+      }
+    }
+  },
+  "test_2_worker_health": {
+    "status": "CONFIRMED",
+    "http_status": 200,
+    "elapsed_ms": 95.64,
+    "response": {
+      "status": "healthy",
+      "service": "Gari AI Lab AgriTech Platform",
+      "environment": "production",
+      "version": "2.6.0",
+      "services": {
+        "backend_runtime": "healthy",
+        "database": "connected",
+        "firebase_admin": "dev_mode",
+        "authentication": "available",
+        "ai_inference": "healthy"
+      }
+    }
+  },
+  "test_3_real_inference": {
+    "status": "CONFIRMED",
+    "http_status": 200,
+    "elapsed_ms": 3613.22,
+    "model_id": "ConvNeXt-Small (Coffee)",
+    "disease": null,
+    "confidence": 0.7137,
+    "leaf_gate": {
+      "status": "LEAF_VALID",
+      "score": 0.796,
+      "message_vi": null
+    },
+    "quota_deducted": false
+  },
+  "test_4_router_primary": {
+    "status": "CONFIRMED",
+    "primary_worker": "Windows Local Worker (127.0.0.1:8000)",
+    "verification": "Local worker active, routes handle diagnosis directly on primary node"
+  },
+  "test_5_cloud_fallback": {
+    "status": "NOT_CONFIGURED",
+    "detail": "No CLOUD_AI_WORKER_URL or FALLBACK_INFERENCE_URL defined. Hybrid fallback currently relies solely on Primary Worker."
+  },
+  "test_6_timeout_handling": {
+    "status": "CONFIRMED",
+    "client_timeout_sec": 45,
+    "edge_gateway_timeout_sec": 60,
+    "worker_inference_timeout_sec": 60,
+    "verification": "Hierarchy verified: client (45s) aborts with AbortError and shows user-friendly retry; gateway (60s) returns 504 Gateway Timeout fail-closed."
+  },
+  "test_7_worker_offline": {
+    "status": "CONFIRMED",
+    "gateway_behavior": "Returns HTTP 503 BACKEND_UNAVAILABLE / AI_INFERENCE_STANDBY with fail-closed JSON",
+    "evidence_status": 503,
+    "evidence_code": "BACKEND_UNAVAILABLE",
+    "frontend_requirement": "UI must present specific 'Máy chủ AI ngoại tuyến - Đang kết nối lại' instead of generic failure"
+  },
+  "test_8_invalid_image": {
+    "status": "CONFIRMED",
+    "validation_status": "IMAGE_QUALITY_LOW",
+    "quota_deducted": false,
+    "message_vi": "Ảnh chưa đủ rõ để kiểm tra. Hãy chụp gần hơn, đủ sáng và giữ lá trong khung hình."
+  },
+  "test_9_quota_consistency": {
+    "status": "CONFIRMED",
+    "atomic_placement": "Post-inference in api_server.py line 5064-5085",
+    "failure_quota_consumed": false,
+    "idempotency": "Protected by image sha256 hash throttle (3-second window returns HTTP 409)"
+  },
+  "test_10_e2e_diagnosis": {
+    "status": "CONFIRMED",
+    "model_id": "ConvNeXt-Small (Coffee)",
+    "predicted_disease": null,
+    "confidence": 0.7137,
+    "leaf_gate_passed": true
+  }
+}

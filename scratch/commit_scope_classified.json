@@ -1,0 +1,1560 @@
+{
+  "1_required_runtime_source": [
+    [
+      "api/[...path].js",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "api_server.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "frontend2/api/[...path].js",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "frontend2/index.html",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_b2b.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_billing_adapter.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_config.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_database.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_entitlements.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_firebase.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_payment.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_plans.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_privacy.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_quota.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_revenue.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_vouchers.py",
+      "M",
+      "Core runtime code"
+    ],
+    [
+      "gari_db_config.py",
+      "??",
+      "Core runtime code"
+    ],
+    [
+      "gari_idempotency.py",
+      "??",
+      "Core runtime code"
+    ]
+  ],
+  "2_required_configuration": [
+    [
+      "scripts/init_preview_db.py",
+      "??",
+      "Preview runner / DB bootstrap configuration"
+    ],
+    [
+      "scripts/run_ai_worker_preview.py",
+      "??",
+      "Preview runner / DB bootstrap configuration"
+    ]
+  ],
+  "3_required_migration_schema": [],
+  "4_test_files": [
+    [
+      "scratch/test_17_results.json",
+      "M",
+      "Test suite file"
+    ],
+    [
+      "scratch/ai_diagnosis_test_summary.json",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/auth_sync_test_results.json",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/find_test_firebase.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/fix_test_acceptance.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/lingering_test_records_inventory.json",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/preview_voucher_test_results.json",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/prod_voucher_test_results.json",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_admin_auth.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_ai_diagnosis_suite.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_auth_gateway_regression.mjs",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_bridge_security_suite.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_calendar_engine.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_calendar_playwright_e2e.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_calendar_ui.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_diagnose_authenticated.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_diagnose_output.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_e2e_gateway_identity_flow.js",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_fe2_direct.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_fk.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_frontend2_quota_e2e.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_full_init.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_gateway_auth_matrix.mjs",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_gateway_guest_token.js",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_idempotency_lifecycle.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_incident_recovery_suite.mjs",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_infra_playwright.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_interop_token.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_live_local_regression.mjs",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_local_diagnose.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_local_rewrites.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_model_inference_direct.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_non_leaf.jpg",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_1_verification.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_2_verification.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_3_1_verification.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_3_2_audit.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_3_d1_verification.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_4_2_security_matrix.mjs",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_4_3_readiness_review.mjs",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_4_readiness_audit.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase3_auth_suite.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase_3_5h_1_comprehensive_matrix.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase_3_5h_2_matrix.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase_3_5h_3_2_acceptance.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase_3_5h_3_acceptance.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase_3_5h_4_audit.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_phase_3_5h_security_matrix.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_pipeline_suite.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_predict_idempotency_e2e.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_predict_quota_e2e.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_preview_auth_sync.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_preview_calendar.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_preview_e2e_auth.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_preview_infra.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_preview_playwright.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_preview_voucher_campaign.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_prod_auth_sync.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_prod_smoke_auth.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_prod_unauthenticated.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_prod_voucher_campaign.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_quota_active_states.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_quota_frontend_playwright.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_quota_regression_all_cases.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_results.json",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_schema_exec.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_trusted_identity_logic.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "scratch/test_user_quota.py",
+      "??",
+      "Test suite file"
+    ],
+    [
+      "tests/test_phase_3_5h_7_isolation.py",
+      "??",
+      "Test suite file"
+    ]
+  ],
+  "5_audit_scripts_reports": [
+    [
+      "scratch/patch_gari_auth.py",
+      "M",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/ai_diagnose_desktop_result.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/ai_diagnose_mobile_result.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/ai_diagnose_non_leaf_gate.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/all_sqlite_connections_audit.txt",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/analyze_api_server_db_modules.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/api_inventory.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/app_stability_audit_data.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/apply_api_server_identity_fix.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/apply_isolation_patches.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/apply_phase_3_5h_2_patches.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/apply_phase_3_5h_3_2_patches.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/apply_phase_3_5h_3_patches.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_13_modules_deep.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_all_connections.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_api_gateway.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_api_inventory.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_app_stability.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_assets.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_collect_page.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_collect_preview_authenticated.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_collect_preview_desktop.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_collect_prod_authenticated.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_collect_prod_desktop.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_e00_baseline.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_firebase_refs.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_frontend2_desktop.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_frontend2_mobile.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_git_status.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_legacy_reconciliation_data.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_models_manifest.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_neon_tables.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_new_preview.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_phase_3_5h_2_1_deep_failures.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_phase_a.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_preview_db.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_prod_db_forensic.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/audit_secrets_presence.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/browser_audit.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_abc.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_admin_html.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_admin_routes.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_admins.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_all_images.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_all_root_py.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_app_public.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_auth_db.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_auth_helper.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_auth_login.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_calendar.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_collect_api.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_cur_hash.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_current_farms_tasks.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_db_path_usages.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_db_phase_3_5h_7.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_farm_columns.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_farm_mgmt.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_init_db_schemas.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_modal_dom.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_neon_user.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_other_paths.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_other_services.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_production_endpoints.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_quota_api.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_rec9.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_render_urls.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_routes.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_tags.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_task_columns.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_test9.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/check_test9_only.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/classify_commit_scope.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/create_pre_3_5h_7_backups.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/debug_page.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/debug_snap.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/deployment_source_manifest.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/dump_models.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/e00_audit_summary.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_create_diagnoses.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_firebase_client.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_format_diag.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_frontend2_dir.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_get_predict.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_health_routes.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_predict_lines.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_ready.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_static_files_usage.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_uploads.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/find_uploads_usage.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/finish_isolation_patches.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/fix_chat_history_init.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/fix_index_template.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/frontend2_quota_after_diagnosis.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/frontend2_quota_disconnected_state.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/frontend2_quota_kpi_live.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/full_codebase_identity_audit.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/gari3_desktop_clean.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/gari3_desktop_preview.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/gari3_mobile_preview.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/gari3_process_modal.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/gari_ai_bridge_worker.js",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/home_broken_before.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/home_preview_fixed.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_current_data_architecture.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_db_functions.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_db_schema.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_gari_database.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_neon_readonly.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_neon_tables.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_predict_api.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_predict_error.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/inspect_schema.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/login_broken_before.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/login_preview_fixed.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/models_inventory.txt",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/models_manifest_audit.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/multi_route_audit.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_api_import.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_app_js.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_b2b_fk.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_b2b_user1.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_calendar_endpoints.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_farms_auth.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_idempotency_early_returns.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_index_banner.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_predict_banner.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_schema_bootstrap.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_user_cols.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/patch_user_seeding.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/predict_broken_before.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/predict_preview_fixed.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_audit_summary.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_authenticated_shell.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_guest_shell.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_home_fe2.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_home_mobile.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_home_root.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_login_fe2.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_login_root.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_login_success.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_mobile_topbar_auth.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_post_logout_shell.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_predict_fe2.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_predict_mobile.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_predict_root.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_register_attempt.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_register_fe2.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_register_root.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_voucher_activated_banner.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_voucher_banner_desktop.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/preview_voucher_banner_mobile.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_auth_sync_guest.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_auth_sync_logged_in.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_auth_sync_mobile.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_auth_sync_post_logout.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_auth_sync_results.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_voucher_activated_banner.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_voucher_banner_desktop.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_voucher_banner_mobile.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/prod_voucher_modal_confirm.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/production_broken_before.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/promote_admin.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/quota_verified_0_of_5.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/quota_verified_1_of_5.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/quota_verified_authenticated.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/quota_verified_error_retry.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/read_audit_summary.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/register_broken_before.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/register_preview_fixed.png",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/run_full_sqlite_scan.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/run_phase_3_5h_3_1_audit.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/search_identity_headers.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/snap_clean.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/sqlite_scan_complete.json",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/subproc_kill_probe.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/time_registration_call.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/trace_nav.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/update_api_server.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/update_gateway_timeouts.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/update_index_html.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/update_index_js.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/update_predict_timeouts.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/update_register_timeouts.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/validate_html_js_syntax.mjs",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/verify_3_tables.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/verify_gari3_ui.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/verify_inventory_reconciliation.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/verify_preview_content.py",
+      "??",
+      "Audit scratch script / tool"
+    ],
+    [
+      "scratch/verify_sqlite_evidence.py",
+      "??",
+      "Audit scratch script / tool"
+    ]
+  ],
+  "6_local_only_artifacts": [
+    [
+      ".coderabbit.yaml",
+      "??",
+      "Uncategorized working tree artifact"
+    ],
+    [
+      "api_server.py.backup_pre_3_5h_2",
+      "??",
+      "Uncategorized working tree artifact"
+    ],
+    [
+      "api_server.py.backup_pre_3_5h_3",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "api_server.py.backup_pre_3_5h_3_2",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_b2b.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_billing_adapter.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_config.py.backup_pre_3_5h_3",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_config.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_database.py.backup_pre_3_5h_3_2",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_database.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_entitlements.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_firebase.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_idempotency.py.backup_pre_3_5h_3",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_idempotency.py.backup_pre_3_5h_3_2",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_idempotency.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_payment.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_plans.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_privacy.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_quota.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_revenue.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "gari_vouchers.py.backup_pre_3_5h_7",
+      "??",
+      "Local forensic backup snapshot"
+    ],
+    [
+      "migrations/",
+      "??",
+      "Uncategorized working tree artifact"
+    ],
+    [
+      "research/",
+      "??",
+      "Uncategorized working tree artifact"
+    ],
+    [
+      "scripts/start_gari_stable_bridge.ps1",
+      "??",
+      "Uncategorized working tree artifact"
+    ],
+    [
+      "wrangler.jsonc",
+      "??",
+      "Uncategorized working tree artifact"
+    ]
+  ],
+  "7_sensitive_prohibited": [
+    [
+      "logs/cloudflared.pid",
+      "M",
+      "Runtime process state / log"
+    ],
+    [
+      "logs/gari_backend.pid",
+      "M",
+      "Runtime process state / log"
+    ],
+    [
+      "logs/gari_tunnel_url.txt",
+      "M",
+      "Runtime process state / log"
+    ],
+    [
+      "database/disease_detector.db.backup_pre_3_5h_2",
+      "??",
+      "Production database or DB backup snapshot"
+    ],
+    [
+      "database/disease_detector.db.backup_pre_3_5h_3",
+      "??",
+      "Production database or DB backup snapshot"
+    ],
+    [
+      "database/disease_detector.db.backup_pre_3_5h_3_2",
+      "??",
+      "Production database or DB backup snapshot"
+    ]
+  ]
+}

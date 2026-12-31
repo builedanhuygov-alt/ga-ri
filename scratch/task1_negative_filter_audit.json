@@ -1,0 +1,433 @@
+[
+  {
+    "test_id": "IMG-01",
+    "description": "Coffee image -> Coffee specialist",
+    "crop_id": "coffee",
+    "ground_truth": "Coffea arabica (Cà phê) - Genuine field leaf from Gia Lai",
+    "source": "data/field_dataset/images/field_1793374087037_1a78f2_coffee.jpg",
+    "fixture_status": "VERIFIED_EXISTS",
+    "model_tong_top1": "Potato___Early_blight (98.37%)",
+    "target_crop_prob": 0.0,
+    "target_crop_prob_percent": "0.00%",
+    "top5_classes": [
+      [
+        "Potato___Early_blight",
+        0.9836710691452026
+      ],
+      [
+        "Apple___Apple_scab",
+        0.0006153619033284485
+      ],
+      [
+        "Apple___healthy",
+        0.0005731153069064021
+      ],
+      [
+        "Squash___Powdery_mildew",
+        0.0005705541116185486
+      ],
+      [
+        "Peach___Bacterial_spot",
+        0.0005630645900964737
+      ]
+    ],
+    "full_38_distribution": {
+      "Potato___Early_blight": 0.983671,
+      "Apple___Apple_scab": 0.000615,
+      "Apple___healthy": 0.000573,
+      "Squash___Powdery_mildew": 0.000571,
+      "Peach___Bacterial_spot": 0.000563,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 0.000562,
+      "Apple___Cedar_apple_rust": 0.000561,
+      "Potato___Late_blight": 0.000559,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 0.000536,
+      "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 0.000534,
+      "Tomato___Leaf_Mold": 0.000524,
+      "Grape___Black_rot": 0.000511,
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 0.000499,
+      "Pepper,_bell___Bacterial_spot": 0.000496,
+      "Strawberry___Leaf_scorch": 0.000485,
+      "Corn_(maize)___Northern_Leaf_Blight": 0.000449,
+      "Tomato___Bacterial_spot": 0.000435,
+      "Tomato___Target_Spot": 0.000433,
+      "Tomato___Late_blight": 0.000429,
+      "Potato___healthy": 0.000423,
+      "Corn_(maize)___healthy": 0.000417,
+      "Grape___Esca_(Black_Measles)": 0.000417,
+      "Raspberry___healthy": 0.000407,
+      "Soybean___healthy": 0.0004,
+      "Peach___healthy": 0.000399,
+      "Tomato___Early_blight": 0.000389,
+      "Grape___healthy": 0.000381,
+      "Tomato___Tomato_mosaic_virus": 0.000378,
+      "Corn_(maize)___Common_rust_": 0.000375,
+      "Tomato___healthy": 0.000374,
+      "Orange___Haunglongbing_(Citrus_greening)": 0.000372,
+      "Tomato___Septoria_leaf_spot": 0.000371,
+      "Cherry_(including_sour)___Powdery_mildew": 0.000364,
+      "Cherry_(including_sour)___healthy": 0.000331,
+      "Apple___Black_rot": 0.000327,
+      "Pepper,_bell___healthy": 0.000316,
+      "Strawberry___healthy": 0.000278,
+      "Blueberry___healthy": 0.000275
+    },
+    "specialist_model": "ConvNeXt-Small (Coffee)",
+    "specialist_prediction": "Nhện đỏ hại cà phê",
+    "specialist_disease_id": "Red_spider_mite",
+    "specialist_confidence": 0.4858,
+    "final_api_state": "DIAGNOSIS_AVAILABLE",
+    "success": true,
+    "quota_deducted": true,
+    "quota_change": 1
+  },
+  {
+    "test_id": "IMG-02",
+    "description": "Tea image -> Coffee specialist",
+    "ground_truth": "NO VERIFIED TEA FIXTURE EXISTS IN WORKSPACE",
+    "source": "None",
+    "fixture_status": "FIXTURE_NOT_FOUND",
+    "model_tong_top1": null,
+    "target_crop_prob": null,
+    "top5_classes": [],
+    "specialist_prediction": null,
+    "final_api_state": "N/A",
+    "quota_change": 0
+  },
+  {
+    "test_id": "IMG-03",
+    "description": "Avocado image -> Coffee specialist",
+    "ground_truth": "NO VERIFIED AVOCADO FIXTURE EXISTS IN WORKSPACE",
+    "source": "None",
+    "fixture_status": "FIXTURE_NOT_FOUND",
+    "model_tong_top1": null,
+    "target_crop_prob": null,
+    "top5_classes": [],
+    "specialist_prediction": null,
+    "final_api_state": "N/A",
+    "quota_change": 0
+  },
+  {
+    "test_id": "IMG-04",
+    "description": "Black Pepper image -> Black Pepper specialist",
+    "crop_id": "black_pepper",
+    "ground_truth": "Piper nigrum / Capsicum annuum - Genuine test leaf fixture (labeled pepper_healthy)",
+    "source": "test_fixtures_colab/pepper_healthy.jpg",
+    "fixture_status": "VERIFIED_EXISTS",
+    "model_tong_top1": "Pepper,_bell___healthy (98.75%)",
+    "target_crop_prob": 0.988,
+    "target_crop_prob_percent": "98.80%",
+    "top5_classes": [
+      [
+        "Pepper,_bell___healthy",
+        0.9875198602676392
+      ],
+      [
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        0.0005537912365980446
+      ],
+      [
+        "Orange___Haunglongbing_(Citrus_greening)",
+        0.00048648283700458705
+      ],
+      [
+        "Peach___Bacterial_spot",
+        0.00047919759526848793
+      ],
+      [
+        "Squash___Powdery_mildew",
+        0.000478045956697315
+      ]
+    ],
+    "full_38_distribution": {
+      "Pepper,_bell___healthy": 0.98752,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 0.000554,
+      "Orange___Haunglongbing_(Citrus_greening)": 0.000486,
+      "Peach___Bacterial_spot": 0.000479,
+      "Squash___Powdery_mildew": 0.000478,
+      "Pepper,_bell___Bacterial_spot": 0.000468,
+      "Cherry_(including_sour)___healthy": 0.000403,
+      "Strawberry___Leaf_scorch": 0.000398,
+      "Apple___healthy": 0.000393,
+      "Blueberry___healthy": 0.000386,
+      "Grape___Esca_(Black_Measles)": 0.000374,
+      "Tomato___healthy": 0.000369,
+      "Grape___Black_rot": 0.000368,
+      "Corn_(maize)___Common_rust_": 0.000367,
+      "Cherry_(including_sour)___Powdery_mildew": 0.000363,
+      "Soybean___healthy": 0.000352,
+      "Potato___healthy": 0.000351,
+      "Strawberry___healthy": 0.000334,
+      "Tomato___Septoria_leaf_spot": 0.000321,
+      "Peach___healthy": 0.000315,
+      "Tomato___Leaf_Mold": 0.000312,
+      "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 0.00031,
+      "Grape___healthy": 0.000309,
+      "Corn_(maize)___Northern_Leaf_Blight": 0.000305,
+      "Tomato___Target_Spot": 0.000297,
+      "Potato___Late_blight": 0.00029,
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 0.000289,
+      "Apple___Cedar_apple_rust": 0.000288,
+      "Apple___Black_rot": 0.000284,
+      "Raspberry___healthy": 0.000278,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 0.000278,
+      "Tomato___Late_blight": 0.000255,
+      "Tomato___Bacterial_spot": 0.000254,
+      "Tomato___Early_blight": 0.00025,
+      "Tomato___Tomato_mosaic_virus": 0.00024,
+      "Apple___Apple_scab": 0.000232,
+      "Corn_(maize)___healthy": 0.000228,
+      "Potato___Early_blight": 0.000223
+    },
+    "specialist_model": "ConvNeXt-Small (Black_Pepper)",
+    "specialist_prediction": "Lá khỏe mạnh, không phát hiện dấu hiệu bệnh",
+    "specialist_disease_id": "Healthy",
+    "specialist_confidence": 0.7718,
+    "final_api_state": "DIAGNOSIS_AVAILABLE",
+    "success": true,
+    "quota_deducted": true,
+    "quota_change": 1
+  },
+  {
+    "test_id": "IMG-05",
+    "description": "Rice image (elongated blade crop) -> Rice specialist",
+    "crop_id": "rice",
+    "ground_truth": "Oryza sativa / elongated leaf morphology (synthesized / cropped blade)",
+    "source": "Elongated blade (aspect ratio 2.5) from coffee field fixture",
+    "fixture_status": "VERIFIED_EXISTS",
+    "model_tong_top1": "Potato___Early_blight (96.99%)",
+    "target_crop_prob": 0.0,
+    "target_crop_prob_percent": "0.00%",
+    "top5_classes": [
+      [
+        "Potato___Early_blight",
+        0.9699140191078186
+      ],
+      [
+        "Tomato___Early_blight",
+        0.0034395635593682528
+      ],
+      [
+        "Tomato___Septoria_leaf_spot",
+        0.001279579009860754
+      ],
+      [
+        "Tomato___Leaf_Mold",
+        0.0011710100807249546
+      ],
+      [
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        0.00116978888399899
+      ]
+    ],
+    "full_38_distribution": {
+      "Potato___Early_blight": 0.969914,
+      "Tomato___Early_blight": 0.00344,
+      "Tomato___Septoria_leaf_spot": 0.00128,
+      "Tomato___Leaf_Mold": 0.001171,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 0.00117,
+      "Apple___Apple_scab": 0.001144,
+      "Pepper,_bell___Bacterial_spot": 0.001025,
+      "Tomato___Bacterial_spot": 0.000983,
+      "Potato___Late_blight": 0.000978,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 0.000912,
+      "Apple___Cedar_apple_rust": 0.000851,
+      "Tomato___Late_blight": 0.000835,
+      "Strawberry___Leaf_scorch": 0.000805,
+      "Corn_(maize)___healthy": 0.000779,
+      "Soybean___healthy": 0.000767,
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 0.000767,
+      "Apple___healthy": 0.000757,
+      "Raspberry___healthy": 0.000726,
+      "Corn_(maize)___Northern_Leaf_Blight": 0.000711,
+      "Grape___Esca_(Black_Measles)": 0.00071,
+      "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 0.000693,
+      "Tomato___healthy": 0.000682,
+      "Potato___healthy": 0.000668,
+      "Grape___Black_rot": 0.000651,
+      "Peach___Bacterial_spot": 0.000649,
+      "Tomato___Target_Spot": 0.000643,
+      "Squash___Powdery_mildew": 0.000615,
+      "Orange___Haunglongbing_(Citrus_greening)": 0.000611,
+      "Cherry_(including_sour)___Powdery_mildew": 0.000608,
+      "Tomato___Tomato_mosaic_virus": 0.000605,
+      "Grape___healthy": 0.000577,
+      "Peach___healthy": 0.000538,
+      "Cherry_(including_sour)___healthy": 0.000536,
+      "Corn_(maize)___Common_rust_": 0.000493,
+      "Pepper,_bell___healthy": 0.00046,
+      "Apple___Black_rot": 0.000434,
+      "Strawberry___healthy": 0.00043,
+      "Blueberry___healthy": 0.000383
+    },
+    "specialist_model": "ConvNeXt-Small (Rice)",
+    "specialist_prediction": "Chưa đủ căn cứ xác minh loài cây và bệnh học",
+    "specialist_disease_id": null,
+    "specialist_confidence": 0.0,
+    "final_api_state": "CROP_MISMATCH_UNVERIFIED",
+    "success": false,
+    "quota_deducted": false,
+    "quota_change": 0
+  },
+  {
+    "test_id": "IMG-06",
+    "description": "Tomato image -> Tomato specialist",
+    "crop_id": "tomato",
+    "ground_truth": "Solanum lycopersicum (Cà chua) - PlantVillage Early blight",
+    "source": "test_fixtures_colab/tomato_early_blight.jpg",
+    "fixture_status": "VERIFIED_EXISTS",
+    "model_tong_top1": "Tomato___Early_blight (97.84%)",
+    "target_crop_prob": 0.9865,
+    "target_crop_prob_percent": "98.65%",
+    "top5_classes": [
+      [
+        "Tomato___Early_blight",
+        0.9784301519393921
+      ],
+      [
+        "Tomato___Late_blight",
+        0.002685537561774254
+      ],
+      [
+        "Tomato___Target_Spot",
+        0.0011501077096909285
+      ],
+      [
+        "Tomato___Septoria_leaf_spot",
+        0.0011168827768415213
+      ],
+      [
+        "Soybean___healthy",
+        0.0008386272820644081
+      ]
+    ],
+    "full_38_distribution": {
+      "Tomato___Early_blight": 0.97843,
+      "Tomato___Late_blight": 0.002686,
+      "Tomato___Target_Spot": 0.00115,
+      "Tomato___Septoria_leaf_spot": 0.001117,
+      "Soybean___healthy": 0.000839,
+      "Peach___Bacterial_spot": 0.000801,
+      "Grape___Black_rot": 0.000767,
+      "Potato___Late_blight": 0.000653,
+      "Corn_(maize)___Northern_Leaf_Blight": 0.000616,
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 0.000605,
+      "Pepper,_bell___Bacterial_spot": 0.000589,
+      "Potato___Early_blight": 0.000572,
+      "Tomato___Tomato_mosaic_virus": 0.000557,
+      "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 0.000542,
+      "Tomato___Bacterial_spot": 0.000542,
+      "Tomato___healthy": 0.000536,
+      "Apple___Apple_scab": 0.000528,
+      "Tomato___Leaf_Mold": 0.000523,
+      "Squash___Powdery_mildew": 0.000514,
+      "Apple___healthy": 0.0005,
+      "Cherry_(including_sour)___healthy": 0.000493,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 0.000485,
+      "Orange___Haunglongbing_(Citrus_greening)": 0.000468,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 0.000451,
+      "Grape___Esca_(Black_Measles)": 0.000438,
+      "Blueberry___healthy": 0.000435,
+      "Pepper,_bell___healthy": 0.000423,
+      "Strawberry___healthy": 0.000407,
+      "Corn_(maize)___healthy": 0.000405,
+      "Corn_(maize)___Common_rust_": 0.0004,
+      "Apple___Cedar_apple_rust": 0.000351,
+      "Apple___Black_rot": 0.00033,
+      "Raspberry___healthy": 0.000328,
+      "Strawberry___Leaf_scorch": 0.000327,
+      "Cherry_(including_sour)___Powdery_mildew": 0.000323,
+      "Grape___healthy": 0.00031,
+      "Peach___healthy": 0.000301,
+      "Potato___healthy": 0.000254
+    },
+    "specialist_model": "ConvNeXt-Small (Tomato)",
+    "specialist_prediction": "Bệnh cháy lá sớm (Đốm vòng)",
+    "specialist_disease_id": "Early_blight",
+    "specialist_confidence": 0.8871,
+    "final_api_state": "DIAGNOSIS_AVAILABLE",
+    "success": true,
+    "quota_deducted": true,
+    "quota_change": 1
+  },
+  {
+    "test_id": "IMG-07",
+    "description": "Maize test leaf -> Maize specialist",
+    "crop_id": "maize",
+    "ground_truth": "Test leaf fixture (PlantVillage leaf)",
+    "source": "test_fixtures_colab/test_leaf.jpg",
+    "fixture_status": "VERIFIED_EXISTS",
+    "model_tong_top1": "Corn_(maize)___healthy (10.71%)",
+    "target_crop_prob": 0.2091,
+    "target_crop_prob_percent": "20.91%",
+    "top5_classes": [
+      [
+        "Corn_(maize)___healthy",
+        0.10714716464281082
+      ],
+      [
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        0.0708264634013176
+      ],
+      [
+        "Soybean___healthy",
+        0.060207489877939224
+      ],
+      [
+        "Corn_(maize)___Common_rust_",
+        0.05594489723443985
+      ],
+      [
+        "Pepper,_bell___healthy",
+        0.04229535907506943
+      ]
+    ],
+    "full_38_distribution": {
+      "Corn_(maize)___healthy": 0.107147,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 0.070826,
+      "Soybean___healthy": 0.060207,
+      "Corn_(maize)___Common_rust_": 0.055945,
+      "Pepper,_bell___healthy": 0.042295,
+      "Orange___Haunglongbing_(Citrus_greening)": 0.038753,
+      "Tomato___Septoria_leaf_spot": 0.03728,
+      "Tomato___healthy": 0.036359,
+      "Raspberry___healthy": 0.035984,
+      "Cherry_(including_sour)___healthy": 0.029776,
+      "Pepper,_bell___Bacterial_spot": 0.026345,
+      "Corn_(maize)___Northern_Leaf_Blight": 0.024102,
+      "Grape___Black_rot": 0.023952,
+      "Potato___healthy": 0.022259,
+      "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 0.021949,
+      "Tomato___Late_blight": 0.020938,
+      "Peach___Bacterial_spot": 0.019659,
+      "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 0.019584,
+      "Peach___healthy": 0.019326,
+      "Potato___Late_blight": 0.019024,
+      "Grape___healthy": 0.01833,
+      "Cherry_(including_sour)___Powdery_mildew": 0.018314,
+      "Tomato___Early_blight": 0.018184,
+      "Grape___Esca_(Black_Measles)": 0.017117,
+      "Strawberry___healthy": 0.016955,
+      "Potato___Early_blight": 0.016443,
+      "Tomato___Leaf_Mold": 0.0159,
+      "Tomato___Bacterial_spot": 0.015377,
+      "Squash___Powdery_mildew": 0.015218,
+      "Strawberry___Leaf_scorch": 0.014978,
+      "Blueberry___healthy": 0.013872,
+      "Tomato___Tomato_mosaic_virus": 0.013737,
+      "Apple___healthy": 0.013539,
+      "Tomato___Target_Spot": 0.013476,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 0.012571,
+      "Apple___Cedar_apple_rust": 0.012437,
+      "Apple___Black_rot": 0.011415,
+      "Apple___Apple_scab": 0.010428
+    },
+    "specialist_model": "ConvNeXt-Small (Maize)",
+    "specialist_prediction": "Chưa đủ căn cứ xác minh loài cây và bệnh học",
+    "specialist_disease_id": null,
+    "specialist_confidence": 0.0,
+    "final_api_state": "CROP_MISMATCH_UNVERIFIED",
+    "success": false,
+    "quota_deducted": false,
+    "quota_change": 0
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "project": "Gari Leaf Diseases Detector",
+  "audit_version": "Gari 3.0-rc2 / Memory-Optimized (SAMA)",
+  "git_commit_head": "e3e704332196118916117738e17e45e50d05fe60",
+  "git_branch": "preview/incident-recovery-2026-11-17",
+  "baseline_timestamp": "2026-11-20T00:25:00Z",
+  "backend_mode": "On-demand local FastAPI (127.0.0.1:8000 via START_GARI.bat)",
+  "frontend_production": "https://gari-team.vercel.app (Untouched remote)",
+  "total_physical_checkpoints": 49,
+  "total_registry_keys": 51,
+  "uncommitted_working_tree_files": 415,
+  "known_limitations": [
+    "YOLOv8 leaf detector not tested due to missing ultralytics package in .venv",
+    "RT-DETRv2 unconfigured standby due to missing Hugging Face config class",
+    "Windows Job Object OS hard memory limit not implemented (soft admission limit active at 2600 MB)",
+    "PlantVillage benchmark does not represent real-world in-the-wild agricultural conditions",
+    "Field validation status: NOT YET ESTABLISHED"
+  ],
+  "files_snapshot": [
+    "BASELINE_MANIFEST.json",
+    "CHECKPOINT_SHA256.csv",
+    "MODEL_REGISTRY_SNAPSHOT.json",
+    "ENVIRONMENT_SNAPSHOT.txt",
+    "GIT_STATE.txt",
+    "INFERENCE_CONFIGURATION.json"
+  ]
+}

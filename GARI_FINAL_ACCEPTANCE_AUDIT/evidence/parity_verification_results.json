@@ -1,0 +1,97 @@
+{
+  "all_npy_matched_csv": true,
+  "fixture_verifications": [
+    {
+      "path": "tests/fixtures/test_leaf.jpg",
+      "expected_sha256": "139a8f22b737c029d06ada773a03359f9976831feb7fd66e9e39b59f41f331f7",
+      "actual_sha256": "139a8f22b737c029d06ada773a03359f9976831feb7fd66e9e39b59f41f331f7",
+      "matched": true
+    },
+    {
+      "path": "test_leaf.jpg",
+      "expected_sha256": "3320c46706d434c028aa93fde868140c48604a328844f2b1c553d020bdc9db06",
+      "actual_sha256": "3320c46706d434c028aa93fde868140c48604a328844f2b1c553d020bdc9db06",
+      "matched": true
+    }
+  ],
+  "pre_post_parity_summary": {
+    "total_runs": 10,
+    "max_delta_logit_across_all": 0.0,
+    "max_delta_prob_across_all": 0.0,
+    "top1_agreement_count": 10,
+    "top5_agreement_count": 10,
+    "exact_bit_parity_count": 10
+  },
+  "npy_checks": [
+    {
+      "file": "logits_unit_fixture_Tomato.npy",
+      "crop_id": "Tomato",
+      "fixture_name": "tests/fixtures/test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_unit_fixture_Coffee.npy",
+      "crop_id": "Coffee",
+      "fixture_name": "tests/fixtures/test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_unit_fixture_Black_Pepper.npy",
+      "crop_id": "Black_Pepper",
+      "fixture_name": "tests/fixtures/test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_unit_fixture_Rice.npy",
+      "crop_id": "Rice",
+      "fixture_name": "tests/fixtures/test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_unit_fixture_Maize.npy",
+      "crop_id": "Maize",
+      "fixture_name": "tests/fixtures/test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_root_leaf_Tomato.npy",
+      "crop_id": "Tomato",
+      "fixture_name": "test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_root_leaf_Coffee.npy",
+      "crop_id": "Coffee",
+      "fixture_name": "test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_root_leaf_Black_Pepper.npy",
+      "crop_id": "Black_Pepper",
+      "fixture_name": "test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_root_leaf_Rice.npy",
+      "crop_id": "Rice",
+      "fixture_name": "test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    },
+    {
+      "file": "logits_root_leaf_Maize.npy",
+      "crop_id": "Maize",
+      "fixture_name": "test_leaf.jpg",
+      "max_diff": 0.0,
+      "matched": true
+    }
+  ]
+}

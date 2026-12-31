@@ -1,0 +1,11 @@
+{
+  "test": "VIP 7-Day Voucher Campaign End-to-End Verification",
+  "url": "https://gari-team-ag0tk4ksf-bui11.vercel.app",
+  "checks": {
+    "banner_and_animations_render": "PASSED",
+    "modal_controls_and_auth_guard": "PASSED",
+    "voucher_activation_and_entitlement_sync": "PASSED",
+    "duplicate_prevention": "PASSED",
+    "mobile_responsive": "PASSED"
+  }
+}

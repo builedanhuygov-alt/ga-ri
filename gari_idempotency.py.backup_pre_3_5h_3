@@ -1,0 +1,228 @@
+"""
+GARI AI LAB — Durable Idempotency & Transaction Consistency Engine (gari_idempotency.py)
+Sprint 3.5H.2: Durable Idempotency Implementation
+
+Guarantees:
+- Persistent SQLite-backed idempotency tracking surviving process crashes and restarts
+- Unique constraint on idempotency keys to strictly prevent duplicate processing
+- Strict lifecycle states: PROCESSING -> COMPLETED | FAILED
+- Recovery and takeover of stale requests hung in PROCESSING (> 30s)
+- Namespacing by client_identifier to prevent cross-user key collisions or data leaks
+- Exactly-once quota deduction semantics: completed requests return cached response with 0 extra deduction
+"""
+
+import json
+import logging
+import sqlite3
+import threading
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Dict, Optional, Tuple
+
+logger = logging.getLogger("gari_idempotency")
+
+DB_PATH = Path(__file__).resolve().parent / "database" / "disease_detector.db"
+_IDEMPOTENCY_LOCK = threading.RLock()
+STALE_THRESHOLD_SECONDS = 30.0
+
+
+def get_db_connection() -> sqlite3.Connection:
+    conn = sqlite3.connect(str(DB_PATH), timeout=15.0)
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def init_idempotency_database() -> None:
+    """Ensure idempotency_records table exists with proper indexes and constraints."""
+    with _IDEMPOTENCY_LOCK:
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute("""
+            CREATE TABLE IF NOT EXISTS idempotency_records (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                idempotency_key TEXT UNIQUE NOT NULL,
+                client_identifier TEXT NOT NULL,
+                user_id INTEGER,
+                request_hash TEXT NOT NULL,
+                status TEXT NOT NULL CHECK(status IN ('PROCESSING', 'COMPLETED', 'FAILED')),
+                response_json TEXT,
+                quota_deducted BOOLEAN NOT NULL DEFAULT 0,
+                error_message TEXT,
+                created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                completed_at DATETIME
+            );
+            """)
+            cursor.execute("CREATE INDEX IF NOT EXISTS idx_idempotency_key ON idempotency_records(idempotency_key);")
+            cursor.execute("CREATE INDEX IF NOT EXISTS idx_idempotency_client ON idempotency_records(client_identifier);")
+            cursor.execute("CREATE INDEX IF NOT EXISTS idx_idempotency_created ON idempotency_records(created_at);")
+            conn.commit()
+
+
+# Initialize table on module import
+init_idempotency_database()
+
+
+def resolve_idempotency_key(
+    client_identifier: str,
+    raw_key: Optional[str] = None,
+    img_hash: Optional[str] = None,
+    crop: Optional[str] = None
+) -> str:
+    """
+    Constructs a globally unique, namespaced idempotency key.
+    Prepending client_identifier guarantees strict isolation: two users or guests
+    passing the same raw key (e.g. 'retry-1') will NEVER collide or see each other's data.
+    """
+    clean_client = (client_identifier or "guest_anonymous").strip()
+    if raw_key and str(raw_key).strip():
+        safe_raw = "".join(c for c in str(raw_key).strip() if c.isalnum() or c in "-_")[:64]
+        if safe_raw:
+            return f"{clean_client}:key:{safe_raw}"
+    
+    # Deterministic fallback based on crop and image hash
+    safe_crop = "".join(c for c in str(crop or "auto").strip().lower() if c.isalnum() or c in "-_")[:32]
+    safe_hash = str(img_hash or "nohash")[:32]
+    return f"{clean_client}:auto:{safe_crop}:{safe_hash}"
+
+
+def begin_or_get_idempotency(
+    idempotency_key: str,
+    client_identifier: str,
+    user_id: Optional[int] = None,
+    request_hash: str = ""
+) -> Tuple[str, Optional[Dict[str, Any]]]:
+    """
+    Atomically registers a new request as PROCESSING, or retrieves existing state.
+
+    Returns:
+    - ("NEW", None): Key was freshly registered; caller proceeds to run inference.
+    - ("COMPLETED", response_data): Request already completed; caller returns cached response (0 inference, 0 quota deduct).
+    - ("IN_PROGRESS", None): Another active thread/request is currently PROCESSING this key; caller raises 409 Conflict.
+    - ("RETRY_STALE", None): Previous request crashed or hung > 30s; caller takes over processing.
+    - ("RETRY_FAILED", None): Previous attempt failed; caller retries processing.
+    """
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.strftime("%Y-%m-%d %H:%M:%S")
+
+    with _IDEMPOTENCY_LOCK:
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute(
+                "SELECT status, response_json, updated_at, quota_deducted FROM idempotency_records WHERE idempotency_key = ?",
+                (idempotency_key,)
+            )
+            row = cursor.fetchone()
+
+            if not row:
+                # Fresh request: insert PROCESSING
+                cursor.execute("""
+                INSERT INTO idempotency_records (
+                    idempotency_key, client_identifier, user_id, request_hash, status, created_at, updated_at
+                ) VALUES (?, ?, ?, ?, 'PROCESSING', ?, ?)
+                """, (idempotency_key, client_identifier, user_id, request_hash, now_iso, now_iso))
+                conn.commit()
+                return "NEW", None
+
+            status = row["status"]
+            response_json = row["response_json"]
+            updated_at_str = row["updated_at"]
+
+            if status == "COMPLETED":
+                # Already finished! Return cached response
+                try:
+                    data = json.loads(response_json) if response_json else {}
+                    return "COMPLETED", data
+                except Exception as e:
+                    logger.warning("Failed to decode cached response_json for %s: %s", idempotency_key, e)
+                    # Corrupt cache: allow re-processing
+                    cursor.execute(
+                        "UPDATE idempotency_records SET status = 'PROCESSING', updated_at = ? WHERE idempotency_key = ?",
+                        (now_iso, idempotency_key)
+                    )
+                    conn.commit()
+                    return "RETRY_CORRUPT", None
+
+            if status == "PROCESSING":
+                # Check for stale execution
+                try:
+                    updated_dt = datetime.strptime(updated_at_str, "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+                    elapsed = (now_utc - updated_dt).total_seconds()
+                except Exception:
+                    elapsed = 0.0
+
+                if elapsed < STALE_THRESHOLD_SECONDS:
+                    # Currently actively processing
+                    return "IN_PROGRESS", None
+                else:
+                    # Hung/stale request from past crash or timeout: take over
+                    logger.warning("Taking over stale PROCESSING idempotency record %s (elapsed=%.1fs)", idempotency_key, elapsed)
+                    cursor.execute(
+                        "UPDATE idempotency_records SET status = 'PROCESSING', updated_at = ? WHERE idempotency_key = ?",
+                        (now_iso, idempotency_key)
+                    )
+                    conn.commit()
+                    return "RETRY_STALE", None
+
+            if status == "FAILED":
+                # Retry failed attempt
+                cursor.execute(
+                    "UPDATE idempotency_records SET status = 'PROCESSING', error_message = NULL, updated_at = ? WHERE idempotency_key = ?",
+                    (now_iso, idempotency_key)
+                )
+                conn.commit()
+                return "RETRY_FAILED", None
+
+            return "NEW", None
+
+
+def complete_idempotency(
+    idempotency_key: str,
+    response_data: Dict[str, Any],
+    quota_deducted: bool = True
+) -> None:
+    """Marks request as COMPLETED and persists serialized response for exact replay."""
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    with _IDEMPOTENCY_LOCK:
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute("""
+            UPDATE idempotency_records
+            SET status = 'COMPLETED',
+                response_json = ?,
+                quota_deducted = ?,
+                completed_at = ?,
+                updated_at = ?
+            WHERE idempotency_key = ?
+            """, (json.dumps(response_data, ensure_ascii=False), 1 if quota_deducted else 0, now_iso, now_iso, idempotency_key))
+            conn.commit()
+
+
+def fail_idempotency(
+    idempotency_key: str,
+    error_message: str
+) -> None:
+    """Marks request as FAILED without deducting quota."""
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    with _IDEMPOTENCY_LOCK:
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute("""
+            UPDATE idempotency_records
+            SET status = 'FAILED',
+                error_message = ?,
+                quota_deducted = 0,
+                updated_at = ?
+            WHERE idempotency_key = ?
+            """, (str(error_message)[:500], now_iso, idempotency_key))
+            conn.commit()
+
+
+def get_idempotency_record(idempotency_key: str) -> Optional[Dict[str, Any]]:
+    """Inspects raw persistent state for testing and forensic audit."""
+    with _IDEMPOTENCY_LOCK:
+        with get_db_connection() as conn:
+            cursor = conn.cursor()
+            cursor.execute("SELECT * FROM idempotency_records WHERE idempotency_key = ?", (idempotency_key,))
+            row = cursor.fetchone()
+            return dict(row) if row else None

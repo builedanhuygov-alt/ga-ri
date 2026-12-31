@@ -1,0 +1,28 @@
+{
+  "dataset_name": "Gari Field Agricultural Benchmark Dataset (GFAB)",
+  "version": "1.0.0-template",
+  "created_at_utc": "2026-11-20T00:00:00Z",
+  "status": "AWAITING_FIELD_DATA_COLLECTION",
+  "status_description": "NO FIELD DATA — BENCHMARK NOT YET VALIDATED",
+  "priority_crops": [
+    "Coffee",
+    "Pepper",
+    "Rice",
+    "Durian",
+    "Tomato",
+    "Chili",
+    "Corn"
+  ],
+  "label_quality_distribution": {
+    "Level_A": 0,
+    "Level_B": 0,
+    "Level_C": 0
+  },
+  "splits": {
+    "Development": 0,
+    "Validation": 0,
+    "Blind_Test": 0
+  },
+  "total_verified_images": 0,
+  "records": []
+}

@@ -1,0 +1,10 @@
+{
+  "environment": "PRODUCTION",
+  "url": "https://gari-team.vercel.app",
+  "checks": {
+    "guest_shell_synced": "PASSED",
+    "login_sync_all_components": "PASSED",
+    "logout_sync_all_components": "PASSED",
+    "mobile_responsiveness": "PASSED"
+  }
+}

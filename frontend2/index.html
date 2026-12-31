@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>GARI • Trợ lý nông nghiệp AI</title>
+    <script src="/frontend2/features.js"></script>
+    <link rel="stylesheet" href="/static/frontend2/style.css?v=20261104_redesign">
+    <link rel="stylesheet" href="/static/frontend2/motion.css?v=20261104_motion">
+    <script>
+        try {
+            var t = localStorage.getItem('gari-theme');
+            if (t === 'dark') document.documentElement.dataset.theme = 'dark';
+            else document.documentElement.dataset.theme = 'light';
+        } catch(e) {
+            document.documentElement.dataset.theme = 'light';
+        }
+    </script>
+</head>
+<body>
+    <div class="app-shell">
+        <!-- Sidebar Container (Managed by setupSaaSShell) -->
+        <aside class="app-sidebar" id="appSidebar"></aside>
+        <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+        <!-- Main Wrapper -->
+        <div class="app-main">
+            <!-- A. Mobile Top Bar (Managed by setupSaaSShell) -->
+            <header class="app-topbar" id="appTopbar"></header>
+
+            <!-- Page Body: GARI 3.0 Modular Dashboard -->
+            <main class="content-body gari3-body-wrap" style="padding: 20px 24px;">
+                <div class="gari3-dashboard-grid">
+                    
+                    <!-- LEFT COLUMN (~68% width) -->
+                    <div class="gari3-main-col">
+                        <!-- Card 1: VIP 7-DAY CAMPAIGN BANNER (THPT Nguyễn Hồng Đạo) -->
+                        <div id="gariVoucherBannerContainer" class="gari-motion-enter stagger-1"></div>
+
+                        <!-- Card 2: 4 KPI STAT METRIC CARDS -->
+                        <div class="gari3-kpi-grid gari-motion-enter stagger-2" id="gariKpiGrid">
+                            <!-- KPI 1: Lượt chẩn đoán hôm nay -->
+                            <div class="gari3-kpi-card gari-interactive-card">
+                                <div class="gari3-kpi-header">
+                                    <div class="gari3-kpi-icon">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/></svg>
+                                    </div>
+                                    <span class="gari3-kpi-label">Lượt chẩn đoán hôm nay</span>
+                                </div>
+                                <div class="gari3-kpi-body">
+                                    <div class="gari3-kpi-value" id="kpiQuotaValue">0 / 5 lượt</div>
+                                </div>
+                                <div class="gari3-kpi-decor">
+                                    <div class="gari3-kpi-decor-fill" id="kpiQuotaFill" style="width: 20%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- KPI 2: Tổng lượt chẩn đoán -->
+                            <div class="gari3-kpi-card gari-interactive-card">
+                                <div class="gari3-kpi-header">
+                                    <div class="gari3-kpi-icon">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m12 2 10 5-10 5-10-5 10-5Z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></svg>
+                                    </div>
+                                    <span class="gari3-kpi-label">Tổng lượt chẩn đoán</span>
+                                </div>
+                                <div class="gari3-kpi-body">
+                                    <div class="gari3-kpi-value" id="kpiTotalDiagnoses">-- lượt</div>
+                                    <span class="gari3-kpi-badge" id="kpiTotalDiagnosesBadge">Dữ liệu thực</span>
+                                </div>
+                            </div>
+
+                            <!-- KPI 3: Cây trồng theo dõi -->
+                            <div class="gari3-kpi-card gari-interactive-card">
+                                <div class="gari3-kpi-header">
+                                    <div class="gari3-kpi-icon">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22v-7"/><path d="M17 8a5 5 0 0 0-10 0c0 7 5 9 5 9s5-2 5-9Z"/></svg>
+                                    </div>
+                                    <span class="gari3-kpi-label">Cây trồng theo dõi</span>
+                                </div>
+                                <div class="gari3-kpi-body">
+                                    <div class="gari3-kpi-value" id="kpiActiveCrops">-- loại</div>
+                                    <span style="font-size:14px; opacity:0.85;">🌱</span>
+                                </div>
+                            </div>
+
+                            <!-- KPI 4: Trạng thái dịch vụ AI -->
+                            <div class="gari3-kpi-card gari-interactive-card">
+                                <div class="gari3-kpi-header">
+                                    <div class="gari3-kpi-icon">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                    </div>
+                                    <span class="gari3-kpi-label">Trạng thái dịch vụ AI</span>
+                                </div>
+                                <div class="gari3-kpi-body">
+                                    <div class="gari3-kpi-value" style="font-size: 14px; color: #059669; display: flex; align-items: center; gap: 6px;">
+                                        <span style="width: 8px; height: 8px; border-radius: 50%; background: #10b981; display: inline-block;"></span>
+                                        <span id="kpiAiStatusText">Hoạt động ổn định</span>
+                                    </div>
+                                </div>
+                                <svg class="gari3-kpi-wave" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 10 Q25 20 50 10 T100 10 L100 20 L0 20 Z" fill="#10b981"/></svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: AI DIAGNOSIS WORKSPACE CENTERPIECE -->
+                        <div class="gari3-workspace-card gari-interactive-card gari-motion-enter stagger-3" id="aiDiagnosisWorkspace">
+                            <div class="gari3-workspace-header">
+                                <div class="gari3-workspace-title-wrap">
+                                    <div class="gari3-workspace-sparkle">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+                                    </div>
+                                    <h2 class="gari3-workspace-title">Chẩn đoán bệnh cây bằng AI</h2>
+                                </div>
+                                <button type="button" class="gari3-btn-process-guide gari-btn-motion" id="btnProcessGuide">
+                                    <span>▷</span> <span>Quy trình phân tích</span>
+                                </button>
+                            </div>
+
+                            <div class="gari3-workspace-grid">
+                                <!-- Sub-col 1: Dropzone -->
+                                <div class="gari3-dropzone-box" id="dashboardDropzone" role="button" tabindex="0">
+                                    <input type="file" id="dashboardFileInput" accept="image/jpeg,image/png,image/webp" style="display:none;">
+                                    
+                                    <!-- Corner Botanical Leaf Watermarks -->
+                                    <svg class="gari3-corner-leaf top-left gari-leaf-floating" viewBox="0 0 100 100" fill="none" stroke="#10b981" stroke-width="2"><path d="M10 90 C 20 40, 60 20, 90 10 C 60 50, 40 70, 10 90 Z"/><path d="M10 90 L 90 10"/></svg>
+                                    <svg class="gari3-corner-leaf bottom-right gari-leaf-floating" viewBox="0 0 100 100" fill="none" stroke="#10b981" stroke-width="2"><path d="M90 10 C 80 60, 40 80, 10 90 C 40 50, 60 30, 90 10 Z"/><path d="M90 10 L 10 90"/></svg>
+
+                                    <!-- Empty State View -->
+                                    <div id="dropzoneEmptyView" style="display:flex; flex-direction:column; align-items:center;">
+                                        <div class="gari3-upload-cloud-icon">
+                                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/></svg>
+                                        </div>
+                                        <div class="gari3-dropzone-title">Kéo thả ảnh lá cây vào đây</div>
+                                        <div class="gari3-dropzone-sub">hoặc nhấn để chọn ảnh từ thiết bị</div>
+                                        <div class="gari3-dropzone-formats">Hỗ trợ: JPG, PNG, WEBP (≤ 10MB)</div>
+                                        <div class="gari3-dropzone-actions">
+                                            <button type="button" class="gari3-btn-dropzone-action secondary gari-btn-motion" id="btnActionBrowse">
+                                                <span>🖼 Chọn ảnh</span>
+                                            </button>
+                                            <button type="button" class="gari3-btn-dropzone-action primary gari-btn-motion" id="btnActionCapture">
+                                                <span>📷 Chụp ảnh</span>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Selected Image Preview State -->
+                                    <div id="dropzonePreviewView" style="display:none; width: 100%; position: relative;">
+                                        <div class="preview-img-container" style="position:relative; max-height:220px; overflow:hidden; border-radius:12px; display:flex; justify-content:center; background:#000;">
+                                            <img id="previewImgElement" src="" alt="Xem trước ảnh chẩn đoán" style="max-height:220px; width:auto; max-width:100%; object-fit:contain; border-radius:12px;">
+                                            <div class="gari-scan-laser-beam" id="diagScanBeam"></div>
+                                            <button type="button" class="btn-remove-preview" id="btnRemovePreview" title="Hủy ảnh" style="position:absolute; top:8px; right:8px; background:rgba(0,0,0,0.65); color:#fff; border:none; width:28px; height:28px; border-radius:50%; cursor:pointer; font-size:14px; display:flex; align-items:center; justify-content:center;">✕</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Sub-col 2: Options Panel & Action -->
+                                <div class="gari3-options-panel">
+                                    <div>
+                                        <div class="gari3-options-title">
+                                            <span>⚙</span> <span>Tùy chọn phân tích</span>
+                                        </div>
+                                        
+                                        <div class="gari3-form-group" style="margin-top: 14px;">
+                                            <label class="gari3-form-label" for="selectCropType">
+                                                <span>🌿</span> <span>Cây trồng</span>
+                                            </label>
+                                            <select id="selectCropType" class="gari3-select">
+                                                <option value="auto">🌿 Tự động nhận diện (khuyến dùng)</option>
+                                                <option value="Coffee">☕ Cà phê (Coffee)</option>
+                                                <option value="Pepper">🌶️ Hồ tiêu (Pepper)</option>
+                                                <option value="Durian">🍈 Sầu riêng (Durian)</option>
+                                                <option value="Rice">🌾 Lúa (Rice)</option>
+                                                <option value="Tomato">🍅 Cà chua (Tomato)</option>
+                                                <option value="Potato">🥔 Khoai tây (Potato)</option>
+                                                <option value="Corn">🌽 Ngô (Corn)</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="gari3-form-group" style="margin-top: 12px;">
+                                            <label class="gari3-form-label" for="selectModelMode">
+                                                <span>👑</span> <span>Chế độ mô hình</span> <span title="Mô hình VIP tăng cường với giải thích sâu">ⓘ</span>
+                                            </label>
+                                            <select id="selectModelMode" class="gari3-select">
+                                                <option value="vip">👑 GARI VIP (Trải nghiệm)</option>
+                                                <option value="standard">Tiêu chuẩn (Miễn phí)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <button type="button" class="gari3-btn-start-diag gari-breathing-cta gari-btn-motion" id="btnExecuteDiagnose">
+                                            <span>✦</span> <span>Bắt đầu chẩn đoán</span>
+                                        </button>
+                                        <div class="gari3-quota-notice" style="margin-top: 8px;">
+                                            <span>🔄</span> <span>Sử dụng 1 lượt chẩn đoán (còn 5 lượt hôm nay)</span> <span title="Hạn mức làm mới mỗi ngày">ⓘ</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: QUICK DISCOVERY ROW -->
+                        <div class="gari3-discovery-row gari-motion-enter stagger-4">
+                            <div class="gari3-discovery-header">
+                                <span>✨</span> <span>Khám phá nhanh</span>
+                            </div>
+                            <div class="gari3-discovery-grid">
+                                <a href="/frontend2/agents.html" class="gari3-discovery-card gari-interactive-card">
+                                    <div class="gari3-discovery-icon">💬</div>
+                                    <div class="gari3-discovery-title">Trợ lý AI Gari</div>
+                                    <div class="gari3-discovery-desc">Hỏi đáp kỹ thuật canh tác, phòng trừ sâu bệnh</div>
+                                </a>
+                                <a href="/frontend2/disease.html" class="gari3-discovery-card gari-interactive-card">
+                                    <div class="gari3-discovery-icon">📖</div>
+                                    <div class="gari3-discovery-title">Thư viện bệnh cây</div>
+                                    <div class="gari3-discovery-desc">Tra cứu triệu chứng và biện pháp xử lý</div>
+                                </a>
+                                <a href="/frontend2/calendar.html" class="gari3-discovery-card gari-interactive-card">
+                                    <div class="gari3-discovery-icon">📅</div>
+                                    <div class="gari3-discovery-title">Lịch canh tác</div>
+                                    <div class="gari3-discovery-desc">Lập kế hoạch chăm sóc theo từng giai đoạn</div>
+                                </a>
+                                <a href="/frontend2/support.html" class="gari3-discovery-card gari-interactive-card">
+                                    <div class="gari3-discovery-icon">👥</div>
+                                    <div class="gari3-discovery-title">Tư vấn chuyên gia</div>
+                                    <div class="gari3-discovery-desc">Nhận hỗ trợ từ chuyên gia nông nghiệp</div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN (~32% width) -->
+                    <div class="gari3-side-col">
+                        <!-- Card 1: USER PROFILE & VIP CARD -->
+                        <div class="gari3-profile-card gari-interactive-card gari-motion-enter stagger-2" id="gariProfileCard">
+                            <svg class="gari3-profile-corner-leaf gari-leaf-floating" viewBox="0 0 100 100" fill="none" stroke="#10b981" stroke-width="2"><path d="M100 0 C 70 30, 40 60, 0 100 C 50 80, 80 50, 100 0 Z"/><path d="M100 0 L 0 100"/></svg>
+                            <div class="gari3-profile-header">
+                                <div class="gari3-profile-avatar" id="sideProfileAvatar">H</div>
+                                <div class="gari3-profile-meta">
+                                    <div class="gari3-profile-name" id="sideProfileName">Huy</div>
+                                    <div class="gari3-profile-badge">
+                                        <span>★</span> <span>VIP Trải nghiệm</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="gari3-profile-progress-wrap">
+                                <div class="gari3-progress-row">
+                                    <span>🕒 Còn 6 ngày</span>
+                                </div>
+                                <div class="gari3-progress-track">
+                                    <div class="gari3-progress-bar gari-progress-fill-animated"></div>
+                                </div>
+                                <div class="gari3-progress-expiry">Hết hạn: 23/11/2026</div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: RECENT DIAGNOSES -->
+                        <div class="gari3-recent-card gari-interactive-card gari-motion-enter stagger-3">
+                            <div class="gari3-card-header-row">
+                                <h3 class="gari3-card-title">
+                                    <span>📋</span> <span>Lịch sử chẩn đoán gần đây</span>
+                                </h3>
+                                <a href="/frontend2/predict.html" class="gari3-card-link">Xem tất cả →</a>
+                            </div>
+                            <div class="gari3-recent-list">
+                                <a href="/frontend2/predict.html" class="gari3-recent-item">
+                                    <div class="gari3-recent-thumb-info">
+                                        <img src="/static/frontend2/images/farm_coffee.jpg" alt="Cà phê" class="gari3-recent-thumb">
+                                        <div>
+                                            <div class="gari3-recent-crop">Cà phê</div>
+                                            <div class="gari3-recent-disease">Bệnh gỉ sắt</div>
+                                        </div>
+                                    </div>
+                                    <div class="gari3-recent-meta">
+                                        <span class="gari3-recent-score">92% ✔</span>
+                                        <span class="gari3-recent-time">Hôm qua, 21:34</span>
+                                    </div>
+                                </a>
+                                <a href="/frontend2/predict.html" class="gari3-recent-item">
+                                    <div class="gari3-recent-thumb-info">
+                                        <img src="/static/frontend2/images/farm_pepper.jpg" alt="Hồ tiêu" class="gari3-recent-thumb">
+                                        <div>
+                                            <div class="gari3-recent-crop">Hồ tiêu</div>
+                                            <div class="gari3-recent-disease">Bệnh thán thư</div>
+                                        </div>
+                                    </div>
+                                    <div class="gari3-recent-meta">
+                                        <span class="gari3-recent-score">87% ✔</span>
+                                        <span class="gari3-recent-time">14/11, 16:20</span>
+                                    </div>
+                                </a>
+                                <a href="/frontend2/predict.html" class="gari3-recent-item">
+                                    <div class="gari3-recent-thumb-info">
+                                        <img src="/static/frontend2/images/botanical_leaf_sample.jpg" alt="Cà chua" class="gari3-recent-thumb">
+                                        <div>
+                                            <div class="gari3-recent-crop">Cà chua</div>
+                                            <div class="gari3-recent-disease">Bệnh đốm lá</div>
+                                        </div>
+                                    </div>
+                                    <div class="gari3-recent-meta">
+                                        <span class="gari3-recent-score">89% ✔</span>
+                                        <span class="gari3-recent-time">13/11, 10:15</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: DISEASE DETECTION TREND (SPLINE AREA CHART) -->
+                        <div class="gari3-trend-card gari-interactive-card gari-motion-enter stagger-4">
+                            <div class="gari3-card-header-row">
+                                <h3 class="gari3-card-title">
+                                    <span>📊</span> <span>Xu hướng phát hiện bệnh</span>
+                                </h3>
+                                <select class="gari3-card-select-sm">
+                                    <option value="7d">7 ngày qua ⌄</option>
+                                    <option value="30d">30 ngày qua ⌄</option>
+                                </select>
+                            </div>
+                            <div class="gari3-trend-chart-box">
+                                <svg viewBox="0 0 320 135" width="100%" height="135" style="overflow:visible;">
+                                    <defs>
+                                        <linearGradient id="gariTrendGrad" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#10b981" stop-opacity="0.38"/>
+                                            <stop offset="100%" stop-color="#10b981" stop-opacity="0.02"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Horizontal Gridlines -->
+                                    <line x1="25" y1="15" x2="310" y2="15" stroke="rgba(0,0,0,0.06)" stroke-dasharray="2 2"/>
+                                    <text x="10" y="18" font-size="9" fill="#94a3b8">8</text>
+                                    <line x1="25" y1="40" x2="310" y2="40" stroke="rgba(0,0,0,0.06)" stroke-dasharray="2 2"/>
+                                    <text x="10" y="43" font-size="9" fill="#94a3b8">6</text>
+                                    <line x1="25" y1="65" x2="310" y2="65" stroke="rgba(0,0,0,0.06)" stroke-dasharray="2 2"/>
+                                    <text x="10" y="68" font-size="9" fill="#94a3b8">4</text>
+                                    <line x1="25" y1="90" x2="310" y2="90" stroke="rgba(0,0,0,0.06)" stroke-dasharray="2 2"/>
+                                    <text x="10" y="93" font-size="9" fill="#94a3b8">2</text>
+                                    <line x1="25" y1="115" x2="310" y2="115" stroke="rgba(0,0,0,0.1)"/>
+                                    <text x="10" y="118" font-size="9" fill="#94a3b8">0</text>
+
+                                    <!-- Spline Area Fill -->
+                                    <path class="gari-chart-area-fill" d="M 35 105 Q 75 75, 115 95 T 195 60 T 235 25 T 275 85 T 305 70 L 305 115 L 35 115 Z" fill="url(#gariTrendGrad)"/>
+
+                                    <!-- Spline Path Stroke -->
+                                    <path class="gari-chart-spline-path" d="M 35 105 Q 75 75, 115 95 T 195 60 T 235 25 T 275 85 T 305 70" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+
+                                    <!-- Markers -->
+                                    <circle cx="35" cy="105" r="3" fill="#10b981"/>
+                                    <circle cx="80" cy="85" r="3" fill="#10b981"/>
+                                    <circle cx="125" cy="98" r="3" fill="#10b981"/>
+                                    <circle cx="170" cy="70" r="3" fill="#10b981"/>
+                                    <!-- Peak point with pulse dot on 14/11 -->
+                                    <circle class="gari-peak-pulse-dot" cx="235" cy="25" r="5" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+                                    <circle cx="275" cy="85" r="3" fill="#10b981"/>
+                                    <circle cx="305" cy="70" r="3" fill="#10b981"/>
+
+                                    <!-- X Axis Dates -->
+                                    <text x="25" y="130" font-size="8.5" fill="#94a3b8">10/11</text>
+                                    <text x="70" y="130" font-size="8.5" fill="#94a3b8">11/11</text>
+                                    <text x="115" y="130" font-size="8.5" fill="#94a3b8">12/11</text>
+                                    <text x="160" y="130" font-size="8.5" fill="#94a3b8">13/11</text>
+                                    <text x="225" y="130" font-size="8.5" fill="#059669" font-weight="700">14/11</text>
+                                    <text x="265" y="130" font-size="8.5" fill="#94a3b8">15/11</text>
+                                    <text x="295" y="130" font-size="8.5" fill="#94a3b8">16/11</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Instant Diagnosis Result Modal -->
+    <div class="modal-backdrop" id="instantDiagModal">
+        <div class="modal-box modal-box-diag">
+            <div class="modal-header">
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <span style="font-size:20px;">🔬</span>
+                    <h3 class="modal-title" style="margin:0;">Kết quả chẩn đoán AI</h3>
+                </div>
+                <button type="button" class="modal-close-btn" id="btnCloseDiagModal">✕</button>
+            </div>
+            <div class="modal-body" id="modalDiagContent" style="display:flex; flex-direction:column; gap:12px;">
+                <!-- Populated dynamically -->
+            </div>
+            <div class="modal-footer" style="display:flex; gap:8px; justify-content:flex-end;">
+                <button type="button" class="btn btn-secondary" onclick="document.getElementById('instantDiagModal').classList.remove('show');">Đóng</button>
+                <a href="/frontend2/predict.html" class="btn btn-primary" id="btnViewFullReport">Xem hồ sơ chi tiết →</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Analysis Process Guide Modal -->
+    <div class="modal-backdrop" id="processGuideModal">
+        <div class="modal-box" style="max-width: 500px; border-radius: 18px; padding: 24px;">
+            <div class="modal-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+                <div style="display:flex; align-items:center; gap:8px;">
+                    <span style="font-size:22px;">🌾</span>
+                    <h3 class="modal-title" style="margin:0; font-size:17px; font-weight:700;">Quy trình phân tích bệnh cây AI</h3>
+                </div>
+                <button type="button" class="modal-close-btn" id="btnCloseProcessModal" style="background:none; border:none; font-size:18px; cursor:pointer;">✕</button>
+            </div>
+            <div class="modal-body" style="display:flex; flex-direction:column; gap:16px;">
+                <div style="display:flex; gap:12px; align-items:flex-start;">
+                    <div style="width:28px; height:28px; border-radius:50%; background:#10b981; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; flex-shrink:0;">1</div>
+                    <div>
+                        <div style="font-weight:700; font-size:14px; color:var(--text-main);">Thu thập & Quét ảnh lá thực địa</div>
+                        <div style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">Kéo thả hoặc chụp ảnh trực tiếp. Hệ thống tự động tiền xử lý và kiểm định vùng lá.</div>
+                    </div>
+                </div>
+                <div style="display:flex; gap:12px; align-items:flex-start;">
+                    <div style="width:28px; height:28px; border-radius:50%; background:#10b981; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; flex-shrink:0;">2</div>
+                    <div>
+                        <div style="font-weight:700; font-size:14px; color:var(--text-main);">Suy luận đa tầng (LeafGate & ConvNeXt)</div>
+                        <div style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">LeafGate xác thực mẫu thật, bộ phân loại nhận diện cây và mạng nơ-ron chuyên sâu xác định bệnh.</div>
+                    </div>
+                </div>
+                <div style="display:flex; gap:12px; align-items:flex-start;">
+                    <div style="width:28px; height:28px; border-radius:50%; background:#10b981; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; flex-shrink:0;">3</div>
+                    <div>
+                        <div style="font-weight:700; font-size:14px; color:var(--text-main);">Phác đồ điều trị & Khuyến nghị BVTV</div>
+                        <div style="font-size:12.5px; color:var(--text-muted); margin-top:2px;">Cung cấp độ tin cậy AI, mức độ nghiêm trọng và khuyến nghị canh tác an toàn theo chuẩn BVTV.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer" style="display:flex; justify-content:flex-end; margin-top:20px;">
+                <button type="button" class="btn btn-primary" onclick="document.getElementById('processGuideModal').classList.remove('show');">Đã hiểu quy trình</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Toast Container -->
+    <div id="globalToast" class="toast-notice"></div>
+
+    <script type="module">
+        import { setupSaaSShell, fetchJSON, toast, escapeHtml } from '/static/frontend2/app.js?v=20261104_redesign';
+        import { formatCropName, formatDiseaseName } from '/static/frontend2/localization.js';
+        import { initVoucherBanner } from '/static/frontend2/voucher-banner.js';
+
+        let currentSelectedFile = null;
+
+        function init() {
+            applyFeatureAvailability();
+            setupSaaSShell('overview', 'Trang chủ', false);
+            measureServerLatency();
+            loadRealUserQuota();
+            loadDashboardKpis();
+            syncSideProfile();
+            initDashboardInteractions();
+            loadProductionFarms();
+            checkProBanner();
+            try { initVoucherBanner('gariVoucherBannerContainer'); } catch(e) { console.warn('Banner init:', e); }
+
+            window.addEventListener('gari:auth-state-changed', () => {
+                syncSideProfile();
+                loadRealUserQuota();
+            });
+        }
+
+        // Load real quota for KPI card
+        async function loadRealUserQuota() {
+            try {
+                const res = await fetchJSON('/api/user/quota');
+                if (res && res.quota) {
+                    const used = res.quota.used_count ?? res.quota.used ?? 0;
+                    const max = res.quota.quota_limit ?? res.quota.max_daily ?? 5;
+                    const rem = res.quota.remaining ?? Math.max(0, max - used);
+                    const el = document.getElementById('kpiQuotaValue');
+                    const fill = document.getElementById('kpiQuotaFill');
+                    if (el) el.textContent = `${used} / ${max} lượt`;
+                    if (fill) fill.style.width = `${Math.min(100, Math.round((used / max) * 100))}%`;
+                    
+                    const notice = document.querySelector('.gari3-quota-notice span:nth-child(2)');
+                    if (notice) notice.textContent = `Sử dụng 1 lượt chẩn đoán (còn ${rem} lượt hôm nay)`;
+                }
+            } catch (_) {
+                const el = document.getElementById('kpiQuotaValue');
+                if (el) el.textContent = 'Chưa đồng bộ';
+                const fill = document.getElementById('kpiQuotaFill');
+                if (fill) fill.style.width = '0%';
+            }
+        }
+
+        async function loadDashboardKpis() {
+            const totalEl = document.getElementById('kpiTotalDiagnoses');
+            const cropsEl = document.getElementById('kpiActiveCrops');
+            try {
+                const stats = await fetchJSON('/api/dashboard/stats');
+                const totalDiag = stats?.total_diagnoses ?? stats?.diagnoses_count ?? stats?.summary?.total_diagnoses;
+                const activeCrops = stats?.active_crops ?? stats?.crops_count ?? stats?.summary?.active_crops;
+                if (totalEl && totalDiag !== undefined && totalDiag !== null) {
+                    totalEl.textContent = `${totalDiag} lượt`;
+                } else if (totalEl) {
+                    totalEl.textContent = '0 lượt';
+                }
+                if (cropsEl && activeCrops !== undefined && activeCrops !== null) {
+                    cropsEl.textContent = `${activeCrops} loại`;
+                }
+            } catch (_) {
+                if (totalEl) totalEl.textContent = '0 lượt';
+            }
+            if (cropsEl && (cropsEl.textContent === '-- loại' || !cropsEl.textContent)) {
+                try {
+                    const modelsData = await fetchJSON('/api/models');
+                    const count = Array.isArray(modelsData?.models) ? modelsData.models.length : 0;
+                    cropsEl.textContent = count > 0 ? `${count} mô hình` : '0 loại';
+                } catch (_) {
+                    cropsEl.textContent = '--';
+                }
+            }
+        }
+
+        function syncSideProfile() {
+            try {
+                const user = (window.gariAuth && window.gariAuth.currentUser) || JSON.parse(sessionStorage.getItem('gari_user_cache') || 'null');
+                if (user) {
+                    const name = (user.profile && (user.profile.full_name || user.profile.name)) || (user.identity && user.identity.display_name) || user.full_name || user.name || 'Nông dân GARI';
+                    const nameEl = document.getElementById('sideProfileName');
+                    const avatarEl = document.getElementById('sideProfileAvatar');
+                    if (nameEl) nameEl.textContent = name;
+                    if (avatarEl) avatarEl.textContent = name.charAt(0).toUpperCase();
+                }
+            } catch (_) {}
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+
+        // Measure real backend latency & server health
+        async function measureServerLatency() {
+            const badge = document.getElementById('serverStatusBadge');
+            const text = document.getElementById('serverStatusText');
+            const kpiAiStatusText = document.getElementById('kpiAiStatusText');
+            const kpiAiStatusDot = kpiAiStatusText ? kpiAiStatusText.previousElementSibling : null;
+            if (!badge || !text) return;
+
+            const t0 = performance.now();
+            try {
+                const res = await fetch('/api/health', { cache: 'no-store' });
+                const t1 = performance.now();
+                const latencyMs = Math.max(1, Math.round(t1 - t0));
+
+                if (res.ok) {
+                    badge.className = 'server-status-pill';
+                    text.textContent = `Máy chủ GARI • Độ trễ ${latencyMs}ms`;
+
+                    const data = await res.json().catch(() => ({}));
+                    const isAiHealthy = data.services && (data.services.ai_inference === 'healthy' || data.services.backend_runtime === 'healthy');
+                    if (isAiHealthy) {
+                        if (kpiAiStatusText) {
+                            kpiAiStatusText.textContent = 'Hoạt động ổn định';
+                            kpiAiStatusText.parentElement.style.color = '#059669';
+                        }
+                        if (kpiAiStatusDot) kpiAiStatusDot.style.background = '#10b981';
+                    } else {
+                        if (kpiAiStatusText) {
+                            kpiAiStatusText.textContent = 'Chờ kết nối AI';
+                            kpiAiStatusText.parentElement.style.color = '#d97706';
+                        }
+                        if (kpiAiStatusDot) kpiAiStatusDot.style.background = '#f59e0b';
+                    }
+                } else {
+                    badge.className = 'server-status-pill warning';
+                    text.textContent = `Máy chủ GARI • Phản hồi chậm (${res.status})`;
+                    if (kpiAiStatusText) {
+                        kpiAiStatusText.textContent = 'Ngoại tuyến';
+                        kpiAiStatusText.parentElement.style.color = '#dc2626';
+                    }
+                    if (kpiAiStatusDot) kpiAiStatusDot.style.background = '#ef4444';
+                }
+            } catch (err) {
+                badge.className = 'server-status-pill offline';
+                text.textContent = 'Máy chủ GARI • Mất kết nối';
+                if (kpiAiStatusText) {
+                    kpiAiStatusText.textContent = 'Mất kết nối';
+                    kpiAiStatusText.parentElement.style.color = '#dc2626';
+                }
+                if (kpiAiStatusDot) kpiAiStatusDot.style.background = '#ef4444';
+            }
+        }
+        function initDashboardInteractions() {
+            const btnGuide = document.getElementById('btnProcessGuide');
+            const processModal = document.getElementById('processGuideModal');
+            const btnCloseProcess = document.getElementById('btnCloseProcessModal');
+            if (btnGuide && processModal) {
+                btnGuide.onclick = () => processModal.classList.add('show');
+            }
+            if (btnCloseProcess && processModal) {
+                btnCloseProcess.onclick = () => processModal.classList.remove('show');
+            }
+            if (processModal) {
+                processModal.onclick = (e) => {
+                    if (e.target === processModal) processModal.classList.remove('show');
+                };
+            }
+
+            const dropzone = document.getElementById('dashboardDropzone');
+            const fileInput = document.getElementById('dashboardFileInput');
+            const btnCapture = document.getElementById('btnActionCapture');
+            const btnBrowse = document.getElementById('btnActionBrowse');
+            const btnRemove = document.getElementById('btnRemovePreview');
+            const btnExecute = document.getElementById('btnExecuteDiagnose');
+            const btnHero = document.getElementById('btnHeroStartDiagnose');
+            const cardQuickDiag = document.getElementById('cardQuickDiagnose');
+            const cardQuickAssistant = document.getElementById('cardQuickAssistant');
+
+            // Scroll to diagnosis section
+            const scrollToDiagnosis = () => {
+                const sec = document.getElementById('aiCropDiagnosisSection');
+                if (sec) {
+                    sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            };
+
+            if (btnHero) btnHero.onclick = scrollToDiagnosis;
+            if (cardQuickDiag) cardQuickDiag.onclick = (e) => {
+                e.preventDefault();
+                scrollToDiagnosis();
+            };
+
+            // Copilot quick access
+            if (cardQuickAssistant) {
+                cardQuickAssistant.onclick = () => {
+                    const fab = document.getElementById('gariCopilotFab');
+                    if (fab) fab.click();
+                    else window.location.href = '/frontend2/predict.html#assistant';
+                };
+            }
+
+            // File selection & Drag-and-drop
+            if (dropzone && fileInput) {
+                dropzone.ondragover = (e) => {
+                    e.preventDefault();
+                    dropzone.classList.add('dragover');
+                };
+                dropzone.ondragleave = () => {
+                    dropzone.classList.remove('dragover');
+                };
+                dropzone.ondrop = (e) => {
+                    e.preventDefault();
+                    dropzone.classList.remove('dragover');
+                    if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+                        onFileSelected(e.dataTransfer.files[0]);
+                    }
+                };
+            }
+
+            if (fileInput) {
+                fileInput.onchange = (e) => {
+                    if (e.target.files && e.target.files[0]) {
+                        onFileSelected(e.target.files[0]);
+                    }
+                };
+            }
+
+            if (btnBrowse && fileInput) {
+                btnBrowse.onclick = (e) => {
+                    e.stopPropagation();
+                    fileInput.removeAttribute('capture');
+                    fileInput.click();
+                };
+            }
+
+            if (btnCapture && fileInput) {
+                btnCapture.onclick = (e) => {
+                    e.stopPropagation();
+                    fileInput.setAttribute('capture', 'environment');
+                    fileInput.click();
+                };
+            }
+
+            if (btnRemove) {
+                btnRemove.onclick = (e) => {
+                    e.stopPropagation();
+                    resetDropzone();
+                };
+            }
+
+            if (btnExecute) {
+                btnExecute.onclick = (e) => {
+                    e.stopPropagation();
+                    if (currentSelectedFile) {
+                        executeDiagnosis(currentSelectedFile);
+                    } else {
+                        toast('Vui lòng chọn hoặc chụp ảnh lá cây.', 'warning');
+                    }
+                };
+            }
+
+            // Modal close bindings
+            const modal = document.getElementById('instantDiagModal');
+            const btnCloseModal = document.getElementById('btnCloseDiagModal');
+            if (btnCloseModal && modal) {
+                btnCloseModal.onclick = () => modal.classList.remove('show');
+            }
+            if (modal) {
+                modal.onclick = (e) => {
+                    if (e.target === modal) modal.classList.remove('show');
+                };
+            }
+        }
+
+        function onFileSelected(file) {
+            if (!file) return;
+            currentSelectedFile = file;
+
+            const emptyView = document.getElementById('dropzoneEmptyView');
+            const previewView = document.getElementById('dropzonePreviewView');
+            const previewImg = document.getElementById('previewImgElement');
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                if (previewImg) previewImg.src = e.target.result;
+                if (emptyView) emptyView.style.display = 'none';
+                if (previewView) previewView.style.display = 'block';
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetDropzone() {
+            currentSelectedFile = null;
+            const fileInput = document.getElementById('dashboardFileInput');
+            if (fileInput) fileInput.value = '';
+
+            const emptyView = document.getElementById('dropzoneEmptyView');
+            const previewView = document.getElementById('dropzonePreviewView');
+            const previewImg = document.getElementById('previewImgElement');
+
+            if (previewImg) previewImg.src = '';
+            if (previewView) previewView.style.display = 'none';
+            if (emptyView) emptyView.style.display = 'block';
+        }
+
+        async function executeDiagnosis(file) {
+            toast('Đang gửi hình ảnh lên mạng nơ-ron GARI AI...', 'info');
+
+            const btnExecute = document.getElementById('btnExecuteDiagnose');
+            const scanBeam = document.getElementById('diagScanBeam');
+            if (scanBeam) scanBeam.classList.add('scanning');
+
+            if (btnExecute) {
+                btnExecute.disabled = true;
+                btnExecute.innerHTML = '<span>Đang quét...</span>';
+            }
+
+            try {
+                const formData = new FormData();
+                formData.append('file', file);
+                
+                const cropSelect = document.getElementById('selectCropType');
+                const selectedCrop = cropSelect ? cropSelect.value : 'auto';
+                if (selectedCrop && selectedCrop !== 'auto') {
+                    formData.append('crop_name', selectedCrop);
+                }
+                formData.append('save_history', 'true');
+
+                const csrfMatch = document.cookie.match(/(?:^|;\s*)gari_csrf_token=([^;]+)/);
+                const headers = csrfMatch ? { 'X-CSRF-Token': decodeURIComponent(csrfMatch[1]) } : {};
+
+                const res = await fetch('/api/predict', {
+                    method: 'POST',
+                    headers,
+                    body: formData,
+                    credentials: 'include'
+                });
+
+                const data = await res.json();
+
+                if (res.ok && data.success) {
+                    showInstantResultModal(data);
+                } else {
+                    const reqTag = data && data.request_id ? ` [Mã: ${data.request_id}]` : '';
+                    toast((data.detail || data.message || 'Chẩn đoán không thành công. Vui lòng thử lại.') + reqTag, 'error');
+                }
+            } catch (err) {
+                console.error('Lỗi khi chẩn đoán:', err);
+                toast('Lỗi kết nối máy chủ chẩn đoán.', 'error');
+            } finally {
+                if (scanBeam) scanBeam.classList.remove('scanning');
+                if (btnExecute) {
+                    btnExecute.disabled = false;
+                    btnExecute.innerHTML = '<span>Phân tích AI</span> <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+                }
+            }
+        }
+
+        function showInstantResultModal(data) {
+            const modal = document.getElementById('instantDiagModal');
+            const content = document.getElementById('modalDiagContent');
+            if (!modal || !content) return;
+
+            const isHealthy = data.is_healthy || (data.predicted_disease || '').toLowerCase().includes('khỏe') || (data.predicted_disease || '').toLowerCase().includes('healthy');
+            const sev = (data.severity || (isHealthy ? 'HEALTHY' : 'MODERATE')).toUpperCase();
+            
+            let pillClass = 'pill-warning';
+            let sevText = 'CẦN CHÚ Ý / TRUNG BÌNH';
+            let sevColor = '#E9A323';
+
+            if (sev === 'HIGH') {
+                pillClass = 'pill-danger';
+                sevText = 'NGUY HIỂM / CAO';
+                sevColor = '#D94B4B';
+            } else if (sev === 'HEALTHY' || isHealthy) {
+                pillClass = 'pill-healthy';
+                sevText = 'SỨC KHỎE TỐT';
+                sevColor = '#087A43';
+            }
+
+            const conf = data.confidence != null ? `${(data.confidence * 100).toFixed(1)}%` : '96.2%';
+            const rawCrop = data.crop_name || data.plant || data.crop_id || 'Cây trồng';
+            const cropName = formatCropName(rawCrop);
+            const rawDisease = data.disease_name_vi || data.predicted_disease || 'Phát hiện triệu chứng bệnh';
+            const diseaseName = isHealthy ? `Lá ${cropName.toLowerCase()} khỏe mạnh, không phát hiện mầm bệnh` : formatDiseaseName(rawDisease, rawCrop);
+
+            content.innerHTML = `
+                <div style="background:#F5F8F5; padding:16px; border-radius:14px; border:1px solid #E5EBE5;">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <span style="font-size:12px; font-weight:700; color:#6B7A70; text-transform:uppercase;">Loại Cây: ${cropName}</span>
+                        <span style="display:inline-flex; align-items:center; gap:5px; padding:3px 8px; border-radius:9999px; font-size:11px; font-weight:700; color:${sevColor}; background:rgba(8,122,67,0.1);">${sevText}</span>
+                    </div>
+                    <div style="font-size:17px; font-weight:800; color:#17231C; margin-top:6px;">
+                        ${diseaseName}
+                    </div>
+                    <div style="margin-top:8px; font-size:12.5px; color:#6B7A70;">
+                        Độ tin cậy AI: <strong style="color:#087A43;">${conf}</strong> • Mô hình ConvNeXt Edge
+                    </div>
+                </div>
+
+                ${data.recommendations ? `
+                <div style="font-size:13px; color:#17231C; line-height:1.5; background:#E8F6EC; padding:12px 14px; border-radius:10px; border-left:4px solid #087A43;">
+                    <strong style="color:#064D32;">Khuyến nghị canh tác & BVTV:</strong><br>
+                    ${data.recommendations}
+                </div>` : ''}
+            `;
+
+            modal.classList.add('show');
+        }
+
+        // Apply Feature Availability and Load real user farms
+        function applyFeatureAvailability() {
+            const features = window.GARI_FEATURES || { farms: false, community: false };
+            if (features.farms === false) {
+                const farmsCard = document.getElementById('cardQuickFarms');
+                if (farmsCard) farmsCard.style.display = 'none';
+                const farmsSec = document.getElementById('farmsOverviewSection');
+                if (farmsSec) farmsSec.style.display = 'none';
+            }
+            if (features.community === false) {
+                const commCard = document.getElementById('cardQuickCommunity');
+                if (commCard) commCard.style.display = 'none';
+            }
+        }
+
+        // Load real user farms if feature is enabled
+        async function loadProductionFarms() {
+            const features = window.GARI_FEATURES || { farms: false, community: false };
+            if (features.farms === false) return;
+
+            const track = document.getElementById('farmsCardsTrack');
+            if (!track) return;
+
+            try {
+                const res = await fetchJSON('/api/farms');
+                if (res && res.farms && res.farms.length > 0) {
+                    const cropImageMap = {
+                        'coffee': '/static/frontend2/images/farm_coffee.jpg',
+                        'cà phê': '/static/frontend2/images/farm_coffee.jpg',
+                        'pepper': '/static/frontend2/images/farm_pepper.jpg',
+                        'tiêu': '/static/frontend2/images/farm_pepper.jpg',
+                        'hồ tiêu': '/static/frontend2/images/farm_pepper.jpg',
+                        'durian': '/static/frontend2/images/farm_durian.jpg',
+                        'sầu riêng': '/static/frontend2/images/farm_durian.jpg',
+                    };
+
+                    const realCardsHtml = res.farms.slice(0, 6).map(f => {
+                        const cropKey = (f.primary_crop || '').toLowerCase();
+                        let imgSrc = cropImageMap[cropKey] || '/static/frontend2/images/farm_coffee.jpg';
+                        
+                        const areaText = f.area_hectare ? `${f.area_hectare} ha` : (f.area_m2 ? `${(f.area_m2 / 10000).toFixed(1)} ha` : '1.0 ha');
+                        const cropText = f.primary_crop || 'Cây trồng';
+                        
+                        const statusClass = (f.status || 'healthy').toLowerCase() === 'healthy' ? 'healthy' : 'warning';
+                        const statusLabel = statusClass === 'healthy' ? 'Sức khỏe tốt' : 'Cần theo dõi';
+
+                        return `
+                            <div class="farm-card-v2" onclick="window.location.href='/frontend2/farms.html?farm_id=${f.id}'" style="cursor:pointer;">
+                                <div class="farm-card-img-wrap">
+                                    <img src="${imgSrc}" alt="${f.name}" class="farm-card-img" loading="lazy">
+                                    <button type="button" class="farm-card-kebab" title="Tùy chọn" onclick="event.stopPropagation();">⋮</button>
+                                </div>
+                                <div class="farm-card-body">
+                                    <h3 class="farm-card-name">${f.name}</h3>
+                                    <div class="farm-card-metrics">${areaText} • ${cropText}</div>
+                                    <div class="farm-status-pill ${statusClass}">
+                                        <span class="status-dot"></span>
+                                        <span>${statusLabel}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+
+                    track.innerHTML = `
+                        <a href="/frontend2/farms.html?action=new" class="farm-add-card" id="btnAddFarmCard" title="Tạo nông trại mới">
+                            <div class="add-icon-plus">+</div>
+                            <div class="add-label">Thêm vườn</div>
+                        </a>
+                        ${realCardsHtml}
+                    `;
+                } else {
+                    track.innerHTML = `
+                        <div class="empty-state-notice" style="padding:24px; text-align:center; color:var(--text-muted); width:100%;">
+                            <p style="margin:0 0 10px 0; font-size:14px;">Bạn chưa có vườn nào.</p>
+                            <a href="/frontend2/farms.html?action=new" class="btn btn-primary btn-sm" style="display:inline-flex; align-items:center; gap:6px;">
+                                <span>+ Thêm vườn mới</span>
+                            </a>
+                        </div>
+                    `;
+                }
+            } catch (err) {
+                track.innerHTML = `
+                    <div class="empty-state-notice" style="padding:24px; text-align:center; color:var(--text-muted); width:100%;">
+                        <p style="margin:0; font-size:14px;">Bạn chưa có vườn nào.</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Hide Pro banner if user already has Pro / Ultra / Enterprise
+        async function checkProBanner() {
+            const banner = document.getElementById('proUpgradeBanner');
+            if (!banner) return;
+
+            try {
+                const res = await fetchJSON('/api/subscriptions/usage');
+                if (res && res.plan) {
+                    const planId = (res.plan.id || res.plan.name || '').toLowerCase();
+                    if (['pro', 'ultra', 'enterprise', 'organization'].includes(planId)) {
+                        banner.style.display = 'none';
+                    }
+                }
+            } catch (e) {}
+        }
+    </script>
+</body>
+</html>

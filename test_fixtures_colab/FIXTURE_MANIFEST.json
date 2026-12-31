@@ -1,0 +1,88 @@
+{
+  "fixtures": [
+    {
+      "filename": "bell_pepper_healthy.jpg",
+      "legacy_alias": "pepper_healthy.jpg",
+      "botanical_species": "Capsicum annuum var. grossum",
+      "common_name_vi": "Ớt chuông",
+      "common_name_en": "Bell Pepper",
+      "family": "Solanaceae",
+      "source_dataset": "PlantVillage",
+      "ground_truth_label": "Pepper,_bell___healthy",
+      "status": "VERIFIED_BELL_PEPPER",
+      "notes": "NOT Black Pepper (Piper nigrum). Must NOT be used to evaluate Piper nigrum models."
+    },
+    {
+      "filename": "bell_pepper_bacterial_spot.jpg",
+      "legacy_alias": "pepper_bacterial_spot.jpg",
+      "botanical_species": "Capsicum annuum var. grossum",
+      "common_name_vi": "Ớt chuông",
+      "common_name_en": "Bell Pepper",
+      "family": "Solanaceae",
+      "source_dataset": "PlantVillage",
+      "ground_truth_label": "Pepper,_bell___Bacterial_spot",
+      "status": "VERIFIED_BELL_PEPPER",
+      "notes": "NOT Black Pepper (Piper nigrum). Must NOT be used to evaluate Piper nigrum models."
+    },
+    {
+      "filename": "tomato_early_blight.jpg",
+      "botanical_species": "Solanum lycopersicum",
+      "common_name_vi": "Cà chua",
+      "common_name_en": "Tomato",
+      "family": "Solanaceae",
+      "source_dataset": "PlantVillage",
+      "ground_truth_label": "Tomato___Early_blight",
+      "status": "VERIFIED_TOMATO"
+    },
+    {
+      "filename": "potato_late_blight.jpg",
+      "botanical_species": "Solanum tuberosum",
+      "common_name_vi": "Khoai tây",
+      "common_name_en": "Potato",
+      "family": "Solanaceae",
+      "source_dataset": "PlantVillage",
+      "ground_truth_label": "Potato___Late_blight",
+      "status": "VERIFIED_POTATO"
+    },
+    {
+      "filename": "test_leaf.jpg",
+      "botanical_species": "Zea mays",
+      "common_name_vi": "Ngô",
+      "common_name_en": "Corn (Maize)",
+      "family": "Poaceae",
+      "source_dataset": "PlantVillage",
+      "ground_truth_label": "Corn_(maize)___healthy",
+      "status": "VERIFIED_MAIZE"
+    },
+    {
+      "filename": "5_non_leaf.jpg",
+      "botanical_species": "N/A",
+      "common_name_vi": "Không phải lá (đối tượng nhân tạo nền xanh dương)",
+      "common_name_en": "Non-leaf synthetic object",
+      "status": "VERIFIED_NON_LEAF"
+    },
+    {
+      "filename": "9_blurry_leaf.jpg",
+      "botanical_species": "Unknown plant leaf",
+      "common_name_vi": "Lá cây mờ nhòe quang học",
+      "common_name_en": "Severely blurred leaf",
+      "status": "VERIFIED_BLURRY"
+    },
+    {
+      "filename": "10_low_light_leaf.jpg",
+      "botanical_species": "Unknown plant leaf",
+      "common_name_vi": "Lá cây thiếu sáng / chụp tối",
+      "common_name_en": "Severely underexposed leaf",
+      "status": "VERIFIED_LOW_LIGHT"
+    },
+    {
+      "filename": "black_pepper_fixture",
+      "botanical_species": "Piper nigrum",
+      "common_name_vi": "Hồ tiêu",
+      "common_name_en": "Black Pepper",
+      "family": "Piperaceae",
+      "status": "FIXTURE_ABSENT_IN_COLAB",
+      "notes": "No verified Piper nigrum leaf fixture currently exists in test_fixtures_colab/. Must be marked UNKNOWN/ABSENT in benchmarks."
+    }
+  ]
+}

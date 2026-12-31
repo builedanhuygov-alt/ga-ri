@@ -1,0 +1,170 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GariFieldImageMetadata",
+  "description": "Standardized schema for agricultural field image metadata in the Gari Field Benchmark.",
+  "type": "object",
+  "required": [
+    "image_id",
+    "crop_species",
+    "disease_label",
+    "disease_label_vi",
+    "disease_status",
+    "label_quality",
+    "ground_truth_source",
+    "verification_status",
+    "collection_location_id",
+    "collection_session_id",
+    "capture_date",
+    "lighting_condition",
+    "background_condition",
+    "camera_device",
+    "image_quality",
+    "leaf_visibility",
+    "consent_status",
+    "split"
+  ],
+  "properties": {
+    "image_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_\\-]+$",
+      "description": "Unique identifier for the image file."
+    },
+    "crop_species": {
+      "type": "string",
+      "description": "Botanical or common English crop species name, e.g. Coffee, Pepper, Rice, Tomato, Corn, Chili, Durian."
+    },
+    "disease_label": {
+      "type": "string",
+      "description": "Standardized disease or healthy classification label in English."
+    },
+    "disease_label_vi": {
+      "type": "string",
+      "description": "Vietnamese translation of the disease label."
+    },
+    "disease_status": {
+      "type": "string",
+      "enum": [
+        "Healthy",
+        "Confirmed_Disease",
+        "Unknown",
+        "Multiple_Conditions",
+        "Uncertain"
+      ]
+    },
+    "label_quality": {
+      "type": "string",
+      "enum": [
+        "Level_A",
+        "Level_B",
+        "Level_C"
+      ],
+      "description": "Level A (Lab PCR/ELISA or dual expert consensus), Level B (Agronomist visual), Level C (Unverified self-report)."
+    },
+    "ground_truth_source": {
+      "type": "string",
+      "description": "Origin of the ground truth determination (e.g. PCR_Lab_Test, Dual_Pathologist_Consensus, Extension_Officer_ID)."
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "Verified",
+        "Tentative",
+        "Unverified"
+      ]
+    },
+    "collection_location_id": {
+      "type": "string",
+      "description": "Unique code representing farm/orchard/field location, e.g. VN_DLK_01 (Dak Lak Orchard 01)."
+    },
+    "collection_session_id": {
+      "type": "string",
+      "description": "Unique identifier for the capture session, e.g. SES_20261120_01."
+    },
+    "capture_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lighting_condition": {
+      "type": "string",
+      "enum": [
+        "Direct_Sunlight",
+        "Overcast_Diffused",
+        "Shade",
+        "Golden_Hour",
+        "Artificial_Indoor",
+        "Backlit"
+      ]
+    },
+    "background_condition": {
+      "type": "string",
+      "enum": [
+        "Complex_Soil_Weeds",
+        "In_Situ_Foliage",
+        "Hand_Held",
+        "White_Board",
+        "Plain_Backdrop"
+      ]
+    },
+    "camera_device": {
+      "type": "string",
+      "description": "Hardware device used for acquisition, e.g. iPhone_13, Samsung_Galaxy_S22, Sony_Alpha_7."
+    },
+    "image_quality": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low_Blur",
+        "Under_Over_Exposed"
+      ]
+    },
+    "leaf_visibility": {
+      "type": "string",
+      "enum": [
+        "Single_Clean_Leaf",
+        "Partially_Occluded",
+        "Clustered_Canopy",
+        "Extreme_Close_Up"
+      ]
+    },
+    "annotation_notes": {
+      "type": "string"
+    },
+    "consent_status": {
+      "type": "string",
+      "enum": [
+        "Consented_Public_Research",
+        "Farm_Owner_Permitted",
+        "Proprietary_Restricted"
+      ]
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "Development",
+        "Validation",
+        "Blind_Test"
+      ]
+    },
+    "file_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sha256_hash": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "specimen_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

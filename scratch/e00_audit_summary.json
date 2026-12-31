@@ -1,0 +1,2099 @@
+{
+  "php_files_found": [],
+  "frontend_pages": [
+    "admin.html",
+    "agents.html",
+    "api-docs.html",
+    "calendar.html",
+    "collect.html",
+    "community.html",
+    "cookie-policy.html",
+    "crops.html",
+    "data-management.html",
+    "disease.html",
+    "expert-portal.html",
+    "farms.html",
+    "forgot-password.html",
+    "host-login.html",
+    "host.html",
+    "index.html",
+    "landing.html",
+    "login.html",
+    "onboarding.html",
+    "organization.html",
+    "predict.html",
+    "pricing.html",
+    "privacy-policy.html",
+    "refund-policy.html",
+    "register.html",
+    "reports.html",
+    "risk.html",
+    "settings.html",
+    "support.html",
+    "terms-of-service.html"
+  ],
+  "vercel_regions": [
+    "sin1"
+  ],
+  "vercel_functions": {
+    "api/index.py": {
+      "includeFiles": "auth-server/**",
+      "maxDuration": 30
+    },
+    "api/[...path].js": {
+      "maxDuration": 60
+    }
+  },
+  "vercel_rewrites_count": 53,
+  "vercel_routes_sample": [
+    "/api/v1/auth/(.*)",
+    "/api/v1/auth",
+    "/api/auth/(.*)",
+    "/api/auth",
+    "/api/v1/health",
+    "/api/health",
+    "/api/v1/ready",
+    "/api/ready",
+    "/api/v1/profile/(.*)",
+    "/api/v1/profile",
+    "/api/profile/(.*)",
+    "/api/profile",
+    "/api/v1/user/profile/(.*)",
+    "/api/user/profile/(.*)",
+    "/api/v1/admin/(.*)"
+  ],
+  "auth_server_route_modules": [
+    "admin",
+    "auth",
+    "health",
+    "profile",
+    "voucher"
+  ],
+  "sqlite_tables": {
+    "account_provisioning": {
+      "columns_count": 7,
+      "columns": [
+        "supabase_uid",
+        "status",
+        "error_code",
+        "retry_count",
+        "metadata",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 0
+    },
+    "agent_approval_requests": {
+      "columns_count": 14,
+      "columns": [
+        "id",
+        "approval_id",
+        "execution_id",
+        "agent_id",
+        "user_id",
+        "organization_id",
+        "action_type",
+        "action_summary",
+        "proposed_payload",
+        "status",
+        "reviewed_by_user_id",
+        "review_notes",
+        "reviewed_at",
+        "created_at"
+      ],
+      "rows_count": 12
+    },
+    "agent_executions": {
+      "columns_count": 15,
+      "columns": [
+        "id",
+        "execution_id",
+        "agent_id",
+        "user_id",
+        "organization_id",
+        "task_type",
+        "input_context",
+        "status",
+        "output_payload",
+        "tool_invocations",
+        "latency_ms",
+        "requires_approval",
+        "error_message",
+        "created_at",
+        "completed_at"
+      ],
+      "rows_count": 53
+    },
+    "agricultural_risk_assessments": {
+      "columns_count": 14,
+      "columns": [
+        "id",
+        "organization_id",
+        "farm_id",
+        "plot_id",
+        "assessment_date",
+        "risk_category",
+        "risk_level",
+        "risk_score",
+        "confidence_score",
+        "status",
+        "contributing_factors",
+        "explanation",
+        "recommendations",
+        "created_at"
+      ],
+      "rows_count": 50
+    },
+    "api_keys": {
+      "columns_count": 12,
+      "columns": [
+        "id",
+        "organization_id",
+        "created_by_user_id",
+        "key_name",
+        "key_prefix",
+        "key_hash",
+        "is_active",
+        "rate_limit_rpm",
+        "total_calls",
+        "last_used_at",
+        "revoked_at",
+        "created_at"
+      ],
+      "rows_count": 21
+    },
+    "audit_metrics": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "event_type",
+        "model_name",
+        "crop_id",
+        "rejection_reason",
+        "is_vip",
+        "user_id",
+        "client_id",
+        "latency_ms",
+        "created_at"
+      ],
+      "rows_count": 473
+    },
+    "b2b2c_allocations": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "organization_id",
+        "farmer_name",
+        "farmer_phone",
+        "voucher_code",
+        "allocated_scans",
+        "used_scans",
+        "expires_at",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "billing_customers": {
+      "columns_count": 14,
+      "columns": [
+        "id",
+        "target_type",
+        "target_id",
+        "customer_name",
+        "company_name",
+        "tax_id",
+        "billing_email",
+        "billing_phone",
+        "billing_address",
+        "currency",
+        "provider",
+        "provider_customer_id",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 0
+    },
+    "billing_usage_events": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "target_type",
+        "target_id",
+        "actor_user_id",
+        "feature",
+        "usage_amount",
+        "result",
+        "created_at"
+      ],
+      "rows_count": 142
+    },
+    "chat_history": {
+      "columns_count": 12,
+      "columns": [
+        "id",
+        "user_id",
+        "prediction_id",
+        "user_message",
+        "bot_response",
+        "message_type",
+        "response_source",
+        "response_time_ms",
+        "tokens_used",
+        "created_at",
+        "actions_json",
+        "diagnosis_id"
+      ],
+      "rows_count": 151
+    },
+    "community_comments": {
+      "columns_count": 13,
+      "columns": [
+        "id",
+        "post_id",
+        "user_id",
+        "parent_comment_id",
+        "content",
+        "image_urls_json",
+        "likes_count",
+        "reports_count",
+        "status",
+        "is_expert_answer",
+        "is_accepted_answer",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 34
+    },
+    "community_likes": {
+      "columns_count": 6,
+      "columns": [
+        "id",
+        "user_id",
+        "target_type",
+        "target_id",
+        "reaction_type",
+        "created_at"
+      ],
+      "rows_count": 6
+    },
+    "community_moderation_audit_logs": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "moderator_user_id",
+        "moderator_email",
+        "target_type",
+        "target_id",
+        "action",
+        "reason",
+        "details_json",
+        "ip_address",
+        "created_at"
+      ],
+      "rows_count": 29
+    },
+    "community_posts": {
+      "columns_count": 20,
+      "columns": [
+        "id",
+        "user_id",
+        "post_type",
+        "title",
+        "content",
+        "crop_id",
+        "region",
+        "diagnosis_id",
+        "image_urls_json",
+        "tags_json",
+        "likes_count",
+        "comments_count",
+        "views_count",
+        "reports_count",
+        "status",
+        "is_pinned",
+        "is_official_guidance",
+        "review_status",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 159
+    },
+    "community_reports": {
+      "columns_count": 12,
+      "columns": [
+        "id",
+        "reporter_user_id",
+        "target_type",
+        "target_id",
+        "reason_category",
+        "details",
+        "status",
+        "reviewed_by_host_id",
+        "review_notes",
+        "action_taken",
+        "created_at",
+        "reviewed_at"
+      ],
+      "rows_count": 83
+    },
+    "credit_notes": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "credit_note_number",
+        "invoice_id",
+        "target_type",
+        "target_id",
+        "amount",
+        "currency",
+        "reason",
+        "created_by_user_id",
+        "status",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "crop_cycles": {
+      "columns_count": 17,
+      "columns": [
+        "id",
+        "plot_id",
+        "cycle_name",
+        "cycle_code",
+        "crop_id",
+        "crop_name",
+        "variety",
+        "start_date",
+        "expected_harvest_date",
+        "actual_harvest_date",
+        "target_yield_kg",
+        "actual_yield_kg",
+        "status",
+        "notes",
+        "created_at",
+        "updated_at",
+        "archived_at"
+      ],
+      "rows_count": 557
+    },
+    "crops": {
+      "columns_count": 14,
+      "columns": [
+        "id",
+        "user_id",
+        "crop_name",
+        "crop_type",
+        "location",
+        "latitude",
+        "longitude",
+        "area_hectare",
+        "planting_date",
+        "variety",
+        "soil_type",
+        "irrigation_type",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 3
+    },
+    "cultivation_tasks": {
+      "columns_count": 35,
+      "columns": [
+        "id",
+        "user_id",
+        "organization_id",
+        "farm_id",
+        "plot_id",
+        "crop_id",
+        "title",
+        "description",
+        "due_date",
+        "priority",
+        "status",
+        "task_type",
+        "creator_user_id",
+        "assignee_user_id",
+        "completed_at",
+        "notes",
+        "created_at",
+        "updated_at",
+        "plant_id",
+        "crop_cycle_id",
+        "diagnosis_id",
+        "cycle_id",
+        "recurrence_rule",
+        "recurrence_interval",
+        "parent_task_id",
+        "completed_by_user_id",
+        "reminder_status",
+        "reminder_sent_at",
+        "timezone",
+        "time_window",
+        "growth_stage",
+        "rationale",
+        "conditions",
+        "source",
+        "schedule_origin"
+      ],
+      "rows_count": 403
+    },
+    "data_subject_requests": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "user_id",
+        "request_type",
+        "status",
+        "reason",
+        "notes",
+        "requested_at",
+        "completed_at",
+        "executed_by"
+      ],
+      "rows_count": 8
+    },
+    "diagnoses": {
+      "columns_count": 39,
+      "columns": [
+        "id",
+        "farm_id",
+        "farm_name",
+        "crop_id",
+        "crop_name",
+        "image_path",
+        "image_preview",
+        "predicted_disease",
+        "disease_name_vi",
+        "confidence",
+        "confidence_percent",
+        "severity",
+        "top_predictions_json",
+        "model_name",
+        "model_arch",
+        "inference_time_ms",
+        "device",
+        "user_notes",
+        "treatment_status",
+        "is_verified_by_expert",
+        "created_at",
+        "user_id",
+        "plot_id",
+        "attention_path",
+        "overlay_path",
+        "regions_json",
+        "farm_plot_id",
+        "organization_id",
+        "model_version",
+        "diagnosis_status",
+        "monitoring_status",
+        "monitoring_notes",
+        "consent_store_image",
+        "growth_stage",
+        "user_symptoms",
+        "field_conditions",
+        "image_references_json",
+        "plant_id",
+        "crop_cycle_id"
+      ],
+      "rows_count": 624
+    },
+    "diagnosis_feedbacks": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "diagnosis_id",
+        "user_id",
+        "organization_id",
+        "feedback_type",
+        "notes",
+        "status",
+        "admin_notes",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 1
+    },
+    "disease_history": {
+      "columns_count": 15,
+      "columns": [
+        "id",
+        "crop_id",
+        "disease_name",
+        "disease_severity",
+        "confidence_score",
+        "detected_date",
+        "image_path",
+        "description",
+        "treatment_given",
+        "treatment_date",
+        "treatment_effectiveness",
+        "notes",
+        "resolved",
+        "resolved_date",
+        "created_at"
+      ],
+      "rows_count": 129
+    },
+    "enterprise_contracts": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "organization_id",
+        "contract_code",
+        "sla_uptime_percent",
+        "custom_monthly_quota",
+        "start_date",
+        "end_date",
+        "is_active",
+        "support_lead",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "expert_applications": {
+      "columns_count": 18,
+      "columns": [
+        "id",
+        "user_id",
+        "full_name",
+        "email",
+        "phone",
+        "institution",
+        "degree",
+        "specialization",
+        "primary_crops_json",
+        "farming_regions_json",
+        "bio",
+        "certificate_url",
+        "status",
+        "rejection_reason",
+        "reviewed_by_host_id",
+        "reviewed_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 63
+    },
+    "expert_case_activities": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "case_id",
+        "actor_user_id",
+        "action",
+        "old_value",
+        "new_value",
+        "details",
+        "created_at"
+      ],
+      "rows_count": 433
+    },
+    "expert_case_messages": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "case_id",
+        "sender_user_id",
+        "sender_role",
+        "sender_name",
+        "message",
+        "attachments_json",
+        "is_internal_note",
+        "created_at"
+      ],
+      "rows_count": 249
+    },
+    "expert_cases": {
+      "columns_count": 27,
+      "columns": [
+        "id",
+        "diagnosis_id",
+        "farm_id",
+        "farm_name",
+        "farmer_name",
+        "phone",
+        "crop_name",
+        "suspected_disease",
+        "symptoms_description",
+        "field_conditions",
+        "image_preview",
+        "status",
+        "expert_notes",
+        "assigned_expert",
+        "created_at",
+        "updated_at",
+        "user_id",
+        "assigned_expert_id",
+        "resolution_notes",
+        "resolved_at",
+        "user_consent_history",
+        "urgency",
+        "consent_share_farm_data",
+        "organization_id",
+        "closed_at",
+        "rating",
+        "feedback_notes"
+      ],
+      "rows_count": 209
+    },
+    "expert_profiles": {
+      "columns_count": 19,
+      "columns": [
+        "id",
+        "user_id",
+        "full_name",
+        "display_title",
+        "institution",
+        "degree",
+        "specialization",
+        "primary_crops_json",
+        "farming_regions_json",
+        "bio",
+        "verification_status",
+        "verified_at",
+        "verified_by_host_id",
+        "is_active",
+        "rating",
+        "cases_resolved_count",
+        "created_at",
+        "updated_at",
+        "status"
+      ],
+      "rows_count": 448
+    },
+    "farm_plots": {
+      "columns_count": 29,
+      "columns": [
+        "id",
+        "farm_id",
+        "crop_id",
+        "plot_name",
+        "area_hectares",
+        "planting_date",
+        "notes",
+        "created_at",
+        "user_id",
+        "crop_name",
+        "area_hectare",
+        "organization_id",
+        "region",
+        "status",
+        "monitoring_status",
+        "zone_id",
+        "plot_code",
+        "area_m2",
+        "area_unit",
+        "active_cycle_id",
+        "soil_type",
+        "irrigation_type",
+        "updated_at",
+        "archived_at",
+        "latitude",
+        "longitude",
+        "boundary_geojson",
+        "geometry_source",
+        "boundary_color"
+      ],
+      "rows_count": 540
+    },
+    "farm_zones": {
+      "columns_count": 17,
+      "columns": [
+        "id",
+        "farm_id",
+        "name",
+        "code",
+        "zone_type",
+        "area_m2",
+        "area_hectare",
+        "area_unit",
+        "description",
+        "status",
+        "created_at",
+        "updated_at",
+        "archived_at",
+        "boundary_geojson",
+        "latitude",
+        "longitude",
+        "geometry_source"
+      ],
+      "rows_count": 57
+    },
+    "farms": {
+      "columns_count": 30,
+      "columns": [
+        "id",
+        "user_id",
+        "name",
+        "location",
+        "province",
+        "area_hectare",
+        "primary_crop",
+        "variety",
+        "soil_type",
+        "irrigation_type",
+        "status",
+        "notes",
+        "created_at",
+        "updated_at",
+        "is_test",
+        "organization_id",
+        "code",
+        "area_m2",
+        "area_unit",
+        "archived_at",
+        "latitude",
+        "longitude",
+        "boundary_geojson",
+        "geometry_source",
+        "altitude_m",
+        "terrain",
+        "water_source",
+        "planting_date",
+        "tree_age_years",
+        "growth_stage"
+      ],
+      "rows_count": 646
+    },
+    "feedback": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "user_id",
+        "prediction_id",
+        "rating",
+        "accuracy_rating",
+        "usefulness_rating",
+        "comment",
+        "actual_disease",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "gari_identity_links": {
+      "columns_count": 6,
+      "columns": [
+        "id",
+        "supabase_uid",
+        "sqlite_user_id",
+        "status",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 0
+    },
+    "host_api_config": {
+      "columns_count": 5,
+      "columns": [
+        "key",
+        "value",
+        "description",
+        "updated_by_host_id",
+        "updated_at"
+      ],
+      "rows_count": 17
+    },
+    "host_audit_logs": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "host_admin_id",
+        "host_email",
+        "action_type",
+        "target_resource",
+        "details_json",
+        "reason",
+        "outcome",
+        "ip_address",
+        "created_at"
+      ],
+      "rows_count": 211
+    },
+    "invoices": {
+      "columns_count": 21,
+      "columns": [
+        "id",
+        "invoice_number",
+        "target_type",
+        "target_id",
+        "subscription_id",
+        "amount",
+        "currency",
+        "status",
+        "payment_status",
+        "payment_method",
+        "period_start",
+        "period_end",
+        "description",
+        "created_by_user_id",
+        "issued_at",
+        "due_date",
+        "paid_at",
+        "voided_at",
+        "notes",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 95
+    },
+    "knowledge_articles": {
+      "columns_count": 24,
+      "columns": [
+        "id",
+        "title",
+        "slug",
+        "crop_id",
+        "topic",
+        "region",
+        "summary",
+        "content_markdown",
+        "source_institution",
+        "source_url",
+        "author_name",
+        "author_title",
+        "author_user_id",
+        "reviewer_name",
+        "reviewer_user_id",
+        "review_status",
+        "is_official",
+        "verification_badge",
+        "publication_date",
+        "last_reviewed_at",
+        "view_count",
+        "status",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 21
+    },
+    "model_licenses": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "licensee_name",
+        "license_key",
+        "model_identifier",
+        "allowed_nodes",
+        "offline_token_hash",
+        "expires_at",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "moderation_appeals": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "user_id",
+        "user_email",
+        "case_id",
+        "appeal_reason",
+        "status",
+        "host_response",
+        "reviewed_by_host_id",
+        "reviewed_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 0
+    },
+    "moderation_audit_logs": {
+      "columns_count": 13,
+      "columns": [
+        "id",
+        "case_id",
+        "target_user_id",
+        "target_email",
+        "actor_admin_id",
+        "actor_email",
+        "action",
+        "reason",
+        "previous_status",
+        "resulting_status",
+        "details_json",
+        "ip_address",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "moderation_cases": {
+      "columns_count": 16,
+      "columns": [
+        "id",
+        "case_id",
+        "user_id",
+        "user_email",
+        "violation_category",
+        "severity",
+        "detection_source",
+        "evidence_summary",
+        "evidence_reference",
+        "confidence_score",
+        "status",
+        "decision_notes",
+        "reviewed_by_host_id",
+        "reviewed_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 4
+    },
+    "notifications": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "user_id",
+        "title",
+        "message",
+        "notification_type",
+        "is_read",
+        "created_at",
+        "target_url"
+      ],
+      "rows_count": 336
+    },
+    "organization_audit_log": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "organization_id",
+        "actor_user_id",
+        "action",
+        "target_type",
+        "target_id",
+        "reason",
+        "metadata_json",
+        "created_at"
+      ],
+      "rows_count": 880
+    },
+    "organization_brandings": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "organization_id",
+        "custom_brand_name",
+        "logo_url",
+        "primary_color",
+        "accent_color",
+        "custom_domain",
+        "copyright_text",
+        "updated_at"
+      ],
+      "rows_count": 0
+    },
+    "organization_invitations": {
+      "columns_count": 21,
+      "columns": [
+        "id",
+        "organization_id",
+        "email",
+        "role",
+        "token_hash",
+        "token_prefix",
+        "status",
+        "delivery_mode",
+        "delivery_status",
+        "invited_by_user_id",
+        "accepted_by_user_id",
+        "expires_at",
+        "accepted_at",
+        "revoked_at",
+        "revoked_by_user_id",
+        "revoke_reason",
+        "created_at",
+        "updated_at",
+        "declined_by_user_id",
+        "declined_at",
+        "decline_reason"
+      ],
+      "rows_count": 73
+    },
+    "organization_member_assignments": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "organization_id",
+        "user_id",
+        "farm_id",
+        "zone_id",
+        "plot_id",
+        "assigned_by_user_id",
+        "notes",
+        "created_at"
+      ],
+      "rows_count": 3
+    },
+    "organization_members": {
+      "columns_count": 7,
+      "columns": [
+        "id",
+        "organization_id",
+        "user_id",
+        "role",
+        "invited_by",
+        "joined_at",
+        "created_at"
+      ],
+      "rows_count": 669
+    },
+    "organization_onboarding": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "organization_id",
+        "current_step",
+        "status",
+        "profile_completed",
+        "role_confirmed",
+        "needs_json",
+        "commercial_intent",
+        "completed_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 363
+    },
+    "organization_quotas": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "organization_id",
+        "plan_id",
+        "quota_limit",
+        "used_count",
+        "cycle_start",
+        "cycle_end",
+        "last_used_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 363
+    },
+    "organizations": {
+      "columns_count": 26,
+      "columns": [
+        "id",
+        "name",
+        "slug",
+        "owner_id",
+        "plan_id",
+        "status",
+        "contact_email",
+        "contact_phone",
+        "address",
+        "notes",
+        "created_at",
+        "updated_at",
+        "organization_type",
+        "primary_crops",
+        "region",
+        "farming_scale",
+        "scale_consent",
+        "business_contact_name",
+        "business_contact_title",
+        "business_contact_email",
+        "business_contact_phone",
+        "status_reason",
+        "archived_at",
+        "archived_by",
+        "suspended_at",
+        "is_test"
+      ],
+      "rows_count": 399
+    },
+    "password_resets": {
+      "columns_count": 5,
+      "columns": [
+        "token",
+        "user_id",
+        "expires_at",
+        "used",
+        "created_at"
+      ],
+      "rows_count": 18
+    },
+    "payment_attempts": {
+      "columns_count": 17,
+      "columns": [
+        "id",
+        "invoice_id",
+        "target_type",
+        "target_id",
+        "amount",
+        "currency",
+        "payment_method",
+        "payment_status",
+        "provider",
+        "provider_tx_id",
+        "idempotency_key",
+        "failure_reason",
+        "error_code",
+        "initiated_by_user_id",
+        "metadata_json",
+        "created_at",
+        "completed_at"
+      ],
+      "rows_count": 0
+    },
+    "payment_audit_log": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "order_code",
+        "internal_payment_id",
+        "action",
+        "actor_type",
+        "actor_id",
+        "details_json",
+        "created_at"
+      ],
+      "rows_count": 33
+    },
+    "payment_orders": {
+      "columns_count": 33,
+      "columns": [
+        "id",
+        "order_code",
+        "internal_payment_id",
+        "target_type",
+        "target_id",
+        "user_id",
+        "organization_id",
+        "plan_id",
+        "amount",
+        "currency",
+        "provider",
+        "provider_order_id",
+        "checkout_url",
+        "payment_status",
+        "idempotency_key",
+        "subscription_id",
+        "invoice_id",
+        "failure_reason",
+        "metadata_json",
+        "created_at",
+        "updated_at",
+        "paid_at",
+        "order_reference",
+        "qr_code_url",
+        "bank_id",
+        "account_number",
+        "account_name",
+        "expires_at",
+        "provider_tx_id",
+        "confirmed_by_admin_id",
+        "bank_tx_reference",
+        "admin_notes",
+        "transfer_reported_at"
+      ],
+      "rows_count": 37
+    },
+    "payment_webhook_events": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "provider",
+        "event_id",
+        "event_type",
+        "order_code",
+        "raw_payload",
+        "signature",
+        "status",
+        "processing_error",
+        "created_at",
+        "processed_at"
+      ],
+      "rows_count": 112
+    },
+    "pilot_audit_logs": {
+      "columns_count": 7,
+      "columns": [
+        "id",
+        "request_id",
+        "old_status",
+        "new_status",
+        "changed_by_user_id",
+        "notes",
+        "created_at"
+      ],
+      "rows_count": 18
+    },
+    "pilot_requests": {
+      "columns_count": 12,
+      "columns": [
+        "id",
+        "name",
+        "contact",
+        "customer_type",
+        "crops_of_interest",
+        "region",
+        "problem_statement",
+        "consent_given",
+        "status",
+        "internal_notes",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 13
+    },
+    "plan_audit_trail": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "target_type",
+        "target_id",
+        "old_plan",
+        "new_plan",
+        "action",
+        "changed_by_user_id",
+        "reason",
+        "created_at"
+      ],
+      "rows_count": 567
+    },
+    "plot_plants": {
+      "columns_count": 18,
+      "columns": [
+        "id",
+        "plot_id",
+        "zone_id",
+        "plant_tag",
+        "plant_name",
+        "species",
+        "variety",
+        "planting_date",
+        "row_index",
+        "col_index",
+        "health_status",
+        "gps_lat",
+        "gps_lng",
+        "notes",
+        "status",
+        "created_at",
+        "updated_at",
+        "archived_at"
+      ],
+      "rows_count": 180
+    },
+    "plot_timeline_events": {
+      "columns_count": 14,
+      "columns": [
+        "id",
+        "plot_id",
+        "user_id",
+        "organization_id",
+        "event_type",
+        "diagnosis_id",
+        "monitoring_status",
+        "notes",
+        "created_at",
+        "plant_id",
+        "cycle_id",
+        "severity",
+        "action_taken",
+        "images_json"
+      ],
+      "rows_count": 605
+    },
+    "predictions": {
+      "columns_count": 23,
+      "columns": [
+        "id",
+        "user_id",
+        "crop_id",
+        "image_filename",
+        "image_path",
+        "image_size",
+        "content_type",
+        "prediction_result",
+        "confidence_score",
+        "original_prediction",
+        "source",
+        "model_name",
+        "model_version",
+        "models_used",
+        "total_models",
+        "processing_time_ms",
+        "ip_address",
+        "user_agent",
+        "latitude",
+        "longitude",
+        "weather_condition",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 89
+    },
+    "risk_alerts": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "region",
+        "crop",
+        "disease_threat",
+        "risk_level",
+        "source_type",
+        "temperature_c",
+        "humidity_pct",
+        "rainfall_mm",
+        "recommendation",
+        "created_at"
+      ],
+      "rows_count": 3
+    },
+    "satellite_plot_indices": {
+      "columns_count": 15,
+      "columns": [
+        "id",
+        "plot_id",
+        "scene_id",
+        "acquisition_date",
+        "ndvi_mean",
+        "ndvi_min",
+        "ndvi_max",
+        "ndmi_mean",
+        "ndmi_min",
+        "ndmi_max",
+        "cloud_cover_pct",
+        "quality_status",
+        "source",
+        "metadata_json",
+        "created_at"
+      ],
+      "rows_count": 72
+    },
+    "satellite_scenes": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "scene_id",
+        "provider",
+        "platform",
+        "acquisition_date",
+        "cloud_cover_pct",
+        "bbox_geojson",
+        "assets_json",
+        "quality_status",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "smart_alerts": {
+      "columns_count": 18,
+      "columns": [
+        "id",
+        "alert_fingerprint",
+        "organization_id",
+        "farm_id",
+        "plot_id",
+        "alert_type",
+        "severity",
+        "title",
+        "description",
+        "trigger_source",
+        "evidence_json",
+        "status",
+        "assigned_user_id",
+        "resolution_notes",
+        "acknowledged_at",
+        "resolved_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 6
+    },
+    "sqlite_sequence": {
+      "columns_count": 2,
+      "columns": [
+        "name",
+        "seq"
+      ],
+      "rows_count": 70
+    },
+    "subscription_plans": {
+      "columns_count": 22,
+      "columns": [
+        "id",
+        "name",
+        "display_name",
+        "tier_level",
+        "price",
+        "billing_interval",
+        "currency",
+        "description",
+        "target_audience",
+        "is_active",
+        "commercial_status",
+        "diagnosis_limit",
+        "ai_usage_limit",
+        "max_farms",
+        "max_plots",
+        "max_seats",
+        "storage_mb",
+        "expert_consultations_limit",
+        "allowed_features",
+        "metadata_json",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 8
+    },
+    "subscriptions": {
+      "columns_count": 22,
+      "columns": [
+        "id",
+        "target_type",
+        "target_id",
+        "user_id",
+        "organization_id",
+        "plan_id",
+        "status",
+        "billing_interval",
+        "current_period_start",
+        "current_period_end",
+        "cancel_at_period_end",
+        "canceled_at",
+        "ended_at",
+        "trial_start",
+        "trial_end",
+        "commercial_intent",
+        "is_paid",
+        "provider",
+        "provider_subscription_id",
+        "notes",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 624
+    },
+    "system_logs": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "log_level",
+        "component",
+        "message",
+        "error_details",
+        "user_id",
+        "ip_address",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "system_stats": {
+      "columns_count": 14,
+      "columns": [
+        "id",
+        "date",
+        "total_predictions",
+        "total_users",
+        "total_chat_messages",
+        "successful_predictions",
+        "failed_predictions",
+        "average_confidence",
+        "average_processing_time",
+        "most_common_disease",
+        "disease_count",
+        "openai_requests",
+        "fallback_responses",
+        "created_at"
+      ],
+      "rows_count": 0
+    },
+    "task_activities": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "task_id",
+        "actor_user_id",
+        "action",
+        "old_value",
+        "new_value",
+        "notes",
+        "created_at"
+      ],
+      "rows_count": 547
+    },
+    "usage_metering": {
+      "columns_count": 12,
+      "columns": [
+        "id",
+        "organization_id",
+        "user_id",
+        "api_key_id",
+        "caller_type",
+        "model_name",
+        "crop_id",
+        "disease_predicted",
+        "status",
+        "quota_deducted",
+        "latency_ms",
+        "created_at"
+      ],
+      "rows_count": 28
+    },
+    "usage_tracking": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "subject_type",
+        "subject_id",
+        "metric_name",
+        "used_amount",
+        "cycle_start",
+        "cycle_end",
+        "last_recorded_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 138
+    },
+    "user_account_type_audit": {
+      "columns_count": 7,
+      "columns": [
+        "id",
+        "user_id",
+        "previous_type",
+        "new_type",
+        "reason",
+        "changed_by_user_id",
+        "created_at"
+      ],
+      "rows_count": 3488
+    },
+    "user_consents": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "user_id",
+        "client_identifier",
+        "consent_type",
+        "policy_version",
+        "status",
+        "client_ip",
+        "user_agent",
+        "metadata",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 6870
+    },
+    "user_onboarding_profiles": {
+      "columns_count": 8,
+      "columns": [
+        "id",
+        "user_id",
+        "persona_type",
+        "primary_crops",
+        "farming_region",
+        "farming_scale",
+        "onboarding_completed",
+        "created_at"
+      ],
+      "rows_count": 1
+    },
+    "user_quotas": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "client_identifier",
+        "user_id",
+        "quota_limit",
+        "used_count",
+        "cycle_start",
+        "cycle_end",
+        "last_used_at",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 236
+    },
+    "user_risk_acknowledgments": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "alert_id",
+        "user_id",
+        "farm_id",
+        "plot_id",
+        "status",
+        "user_observation",
+        "severity_observed",
+        "acknowledged_at",
+        "resolved_at"
+      ],
+      "rows_count": 5
+    },
+    "user_sessions": {
+      "columns_count": 6,
+      "columns": [
+        "token",
+        "user_id",
+        "expires_at",
+        "ip_address",
+        "user_agent",
+        "created_at"
+      ],
+      "rows_count": 4105
+    },
+    "user_subscriptions": {
+      "columns_count": 10,
+      "columns": [
+        "id",
+        "user_id",
+        "plan_id",
+        "status",
+        "billing_interval",
+        "start_date",
+        "end_date",
+        "notes",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 3436
+    },
+    "users": {
+      "columns_count": 23,
+      "columns": [
+        "id",
+        "email",
+        "name",
+        "phone",
+        "location",
+        "created_at",
+        "updated_at",
+        "full_name",
+        "password_hash",
+        "account_type",
+        "is_admin",
+        "is_host_admin",
+        "is_active",
+        "moderation_status",
+        "feature_restrictions",
+        "moderation_reason",
+        "moderation_updated_at",
+        "firebase_uid",
+        "is_expert",
+        "province",
+        "address",
+        "avatar_url",
+        "bio"
+      ],
+      "rows_count": 3611
+    },
+    "voucher_audit_log": {
+      "columns_count": 7,
+      "columns": [
+        "id",
+        "voucher_id",
+        "actor_user_id",
+        "action",
+        "details_json",
+        "ip_address",
+        "created_at"
+      ],
+      "rows_count": 318
+    },
+    "voucher_redemptions": {
+      "columns_count": 11,
+      "columns": [
+        "id",
+        "voucher_id",
+        "user_id",
+        "plan_id",
+        "duration_days",
+        "granted_period_start",
+        "granted_period_end",
+        "subscription_id",
+        "ip_address",
+        "user_agent",
+        "redeemed_at"
+      ],
+      "rows_count": 76
+    },
+    "vouchers": {
+      "columns_count": 16,
+      "columns": [
+        "id",
+        "code_hash",
+        "code_preview",
+        "plan_id",
+        "duration_days",
+        "max_redemptions",
+        "redemption_count",
+        "status",
+        "restricted_to_email",
+        "expires_at",
+        "created_by_user_id",
+        "revoked_at",
+        "revoked_by_user_id",
+        "revoke_reason",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 200
+    },
+    "weather_cache": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "cache_key",
+        "latitude",
+        "longitude",
+        "provider",
+        "timezone",
+        "weather_data",
+        "fetched_at",
+        "expires_at"
+      ],
+      "rows_count": 10
+    }
+  },
+  "neon_status": "connected",
+  "neon_tables": {
+    "security_events": {
+      "columns_count": 7,
+      "columns": [
+        "id",
+        "event_type",
+        "user_id",
+        "ip_address",
+        "user_agent",
+        "created_at",
+        "sanitized_metadata"
+      ],
+      "rows_count": 44
+    },
+    "sessions": {
+      "columns_count": 7,
+      "columns": [
+        "id",
+        "user_id",
+        "token_hash",
+        "expires_at",
+        "created_at",
+        "last_seen_at",
+        "revoked_at"
+      ],
+      "rows_count": 32
+    },
+    "users": {
+      "columns_count": 9,
+      "columns": [
+        "id",
+        "email",
+        "password_hash",
+        "full_name",
+        "account_type",
+        "is_active",
+        "is_verified",
+        "created_at",
+        "updated_at"
+      ],
+      "rows_count": 9
+    }
+  },
+  "models_count": 58,
+  "models_inventory": [
+    {
+      "name": ".cache",
+      "type": "directory",
+      "file_count": 1
+    },
+    {
+      "name": ".gitattributes",
+      "type": "file",
+      "size_mb": 0.0
+    },
+    {
+      "name": "Apple",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Apricot",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Banana",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Betel",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Bitter_gourd",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Black_Pepper",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Bottle_gourd",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Brinjal",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Cashew",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Cassava",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Cherry",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Chrysanthemum",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Citrus",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Coconut",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Coffee",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Crop",
+      "type": "directory",
+      "file_count": 6
+    },
+    {
+      "name": "Cucumber",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Cucurbit",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Custard_apple",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "detectors",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "disease_database.json",
+      "type": "file",
+      "size_mb": 0.02
+    },
+    {
+      "name": "disease_info.json",
+      "type": "file",
+      "size_mb": 0.0
+    },
+    {
+      "name": "Fig",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Grape",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Guava",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "index.json",
+      "type": "file",
+      "size_mb": 0.01
+    },
+    {
+      "name": "kaggle_simple",
+      "type": "directory",
+      "file_count": 1
+    },
+    {
+      "name": "kaggle_trained",
+      "type": "directory",
+      "file_count": 4
+    },
+    {
+      "name": "Loquat",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Maize",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Mango",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Model tong",
+      "type": "directory",
+      "file_count": 6
+    },
+    {
+      "name": "Model tong 2 (vip)",
+      "type": "directory",
+      "file_count": 5
+    },
+    {
+      "name": "model tong 3",
+      "type": "directory",
+      "file_count": 24
+    },
+    {
+      "name": "model tong 4 (vip)",
+      "type": "directory",
+      "file_count": 6
+    },
+    {
+      "name": "Model tong 5",
+      "type": "directory",
+      "file_count": 6
+    },
+    {
+      "name": "Mulberry",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "okra",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Papaya",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Peach",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Pear",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "pomrgranet",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Potato",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "size_mb": 0.01
+    },
+    {
+      "name": "Rice",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Ridge_gourd",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Rose",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Snake_gourd",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Soybean",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Strawberry",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Sugarcane",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Tea",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Thư mục mới",
+      "type": "directory",
+      "file_count": 0
+    },
+    {
+      "name": "Tomato",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Walnut",
+      "type": "directory",
+      "file_count": 2
+    },
+    {
+      "name": "Watermelon",
+      "type": "directory",
+      "file_count": 2
+    }
+  ],
+  "configured_env_var_names": [
+    "DATABASE_URL",
+    "DATABASE_URL_UNPOOLED",
+    "NEON_BRANCH",
+    "NEON_BRANCH_ID",
+    "NEON_FUNCTION_HOST_SUFFIX",
+    "VERCEL_BACKEND_API_URL",
+    "VERCEL_OIDC_TOKEN"
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "test_id": "CT-01",
+    "image": "field_1793374087037_1a78f2_coffee.jpg",
+    "ground_truth": "Coffea canephora/arabica (Coffee leaf)",
+    "declared_crop": "tomato",
+    "model_invoked": "Tomato",
+    "raw_logits": [
+      -0.2037,
+      2.5485,
+      -0.0685,
+      -0.3125,
+      0.2204,
+      -0.3093,
+      -0.5633,
+      -0.447,
+      3.8035,
+      -1.1217,
+      -1.2088,
+      -1.8338,
+      -0.8488
+    ],
+    "classes": [
+      "Bacterial_spot",
+      "Early_blight",
+      "Fusarium_wilt",
+      "Healthy",
+      "Late_blight",
+      "Leaf_miner",
+      "Leaf_mold",
+      "Mosaic_virus",
+      "Septoria_leaf_spot",
+      "Spider_mites",
+      "Target_spot",
+      "Verticillium_wilt",
+      "Yellow_leaf_curl_virus"
+    ],
+    "predicted_class": "Septoria_leaf_spot",
+    "top_logit": 3.8035,
+    "softmax_confidence": 69.52,
+    "energy_score": -4.1671,
+    "engine_result": {
+      "success": true,
+      "status": "OK",
+      "validation_state": "DIAGNOSIS_AVAILABLE",
+      "quota_deducted": true,
+      "disease_id": "Septoria_leaf_spot",
+      "confidence": 0.6952
+    },
+    "api_result": {
+      "http_status": 200,
+      "success": true,
+      "status": "OK",
+      "validation_state": "DIAGNOSIS_AVAILABLE",
+      "diagnosis_status": "diagnosed",
+      "quota_deducted": true
+    },
+    "quota_before": 0,
+    "quota_after": 0
+  },
+  {
+    "test_id": "CT-04",
+    "image": "tomato_early_blight.jpg",
+    "ground_truth": "Solanum lycopersicum (Tomato leaf with Early Blight)",
+    "declared_crop": "black_pepper",
+    "model_invoked": "Black_Pepper",
+    "raw_logits": [
+      -1.0645,
+      -0.3666,
+      0.9231
+    ],
+    "classes": [
+      "Healthy",
+      "leaf_blight",
+      "yellow_mottle_virus"
+    ],
+    "predicted_class": "yellow_mottle_virus",
+    "top_logit": 0.9231,
+    "softmax_confidence": 70.8,
+    "energy_score": -1.2684,
+    "engine_result": {
+      "success": true,
+      "status": "OK",
+      "validation_state": "DIAGNOSIS_AVAILABLE",
+      "quota_deducted": true,
+      "disease_id": "yellow_mottle_virus",
+      "confidence": 0.708
+    },
+    "api_result": {
+      "http_status": 200,
+      "success": true,
+      "status": "OK",
+      "validation_state": "DIAGNOSIS_AVAILABLE",
+      "diagnosis_status": "diagnosed",
+      "quota_deducted": true
+    },
+    "quota_before": 0,
+    "quota_after": 0
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "case": "1A. Square Frame (512x512)",
+    "dimensions": [
+      512,
+      512
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "1B. Landscape Frame (800x400)",
+    "dimensions": [
+      800,
+      400
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "2. Rotation 0 deg",
+    "dimensions": [
+      256,
+      256
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "2. Rotation 45 deg",
+    "dimensions": [
+      364,
+      364
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": true,
+        "coverage": 0.497,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "2. Rotation 90 deg",
+    "dimensions": [
+      256,
+      256
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "3. Cropped Leaf (Close-up center)",
+    "dimensions": [
+      150,
+      150
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "4. Multiple Leaves",
+    "dimensions": [
+      512,
+      256
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": true,
+        "coverage": 0.524,
+        "aspect_ratio": 2.35
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "5. Partial Occlusion (Top half blacked out)",
+    "dimensions": [
+      256,
+      256
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": true,
+        "coverage": 0.5,
+        "aspect_ratio": 2.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "6. Resolution 256x256",
+    "dimensions": [
+      256,
+      256
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "6. Resolution 512x512",
+    "dimensions": [
+      512,
+      512
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "6. Resolution 1024x1024",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": false,
+        "reason": "CLOSE_UP_MACRO_FRAME",
+        "coverage": 1.0,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  },
+  {
+    "case": "7. Isolated Broad Circular Leaf Silhouette",
+    "dimensions": [
+      512,
+      512
+    ],
+    "result": {
+      "is_match": null,
+      "verification_status": "CROP_MISMATCH_UNVERIFIED",
+      "confidence": 0.0,
+      "ground_truth_status": "UNVERIFIED",
+      "message": "Ch\u01b0a c\u00f3 b\u1ed9 ph\u00e2n lo\u1ea1i lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 x\u00e1c minh lo\u00e0i 'L\u00faa' (Ground truth: UNVERIFIED).",
+      "reason": "H\u1ec7 th\u1ed1ng thi\u1ebfu b\u1ed9 ki\u1ec3m \u0111\u1ecbnh lo\u00e0i th\u1ef1c v\u1eadt \u0111\u1ed9c l\u1eadp \u0111\u1ec3 ch\u1ee9ng th\u1ef1c \u1ea3nh ch\u1ee5p \u0111\u00fang lo\u00e0i c\u00e2y \u0111\u00e3 ch\u1ecdn.",
+      "geometry": {
+        "is_reliable": true,
+        "coverage": 0.235,
+        "aspect_ratio": 1.0
+      }
+    },
+    "is_rejected": false
+  }
+]

@@ -1,0 +1,2702 @@
+{
+  "auth_server_routes_count": 1,
+  "auth_server_routes": [
+    {
+      "error": "No module named 'flask'"
+    }
+  ],
+  "main_api_server_routes_count": 385,
+  "main_api_server_routes": [
+    {
+      "path": "/openapi.json",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "openapi"
+    },
+    {
+      "path": "/docs",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "swagger_ui_html"
+    },
+    {
+      "path": "/docs/oauth2-redirect",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "swagger_ui_redirect"
+    },
+    {
+      "path": "/redoc",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "redoc_html"
+    },
+    {
+      "path": "/static/frontend2",
+      "methods": [],
+      "name": "frontend2_static"
+    },
+    {
+      "path": "/frontend2",
+      "methods": [],
+      "name": "frontend2"
+    },
+    {
+      "path": "/uploads",
+      "methods": [],
+      "name": "uploads"
+    },
+    {
+      "path": "/api/uploads",
+      "methods": [],
+      "name": "api_uploads"
+    },
+    {
+      "path": "/",
+      "methods": [
+        "GET"
+      ],
+      "name": "root"
+    },
+    {
+      "path": "/predict",
+      "methods": [
+        "GET"
+      ],
+      "name": "predict_page"
+    },
+    {
+      "path": "/dashboard",
+      "methods": [
+        "GET"
+      ],
+      "name": "dashboard_page"
+    },
+    {
+      "path": "/login",
+      "methods": [
+        "GET"
+      ],
+      "name": "login_page"
+    },
+    {
+      "path": "/register",
+      "methods": [
+        "GET"
+      ],
+      "name": "register_page"
+    },
+    {
+      "path": "/forgot-password",
+      "methods": [
+        "GET"
+      ],
+      "name": "forgot_password_page"
+    },
+    {
+      "path": "/onboarding",
+      "methods": [
+        "GET"
+      ],
+      "name": "onboarding_page"
+    },
+    {
+      "path": "/organization",
+      "methods": [
+        "GET"
+      ],
+      "name": "organization_page"
+    },
+    {
+      "path": "/farms",
+      "methods": [
+        "GET"
+      ],
+      "name": "farms_page"
+    },
+    {
+      "path": "/crops",
+      "methods": [
+        "GET"
+      ],
+      "name": "crops_page"
+    },
+    {
+      "path": "/calendar",
+      "methods": [
+        "GET"
+      ],
+      "name": "calendar_page"
+    },
+    {
+      "path": "/disease",
+      "methods": [
+        "GET"
+      ],
+      "name": "disease_page"
+    },
+    {
+      "path": "/reports",
+      "methods": [
+        "GET"
+      ],
+      "name": "reports_page"
+    },
+    {
+      "path": "/risk",
+      "methods": [
+        "GET"
+      ],
+      "name": "risk_page"
+    },
+    {
+      "path": "/pricing",
+      "methods": [
+        "GET"
+      ],
+      "name": "pricing_page"
+    },
+    {
+      "path": "/settings",
+      "methods": [
+        "GET"
+      ],
+      "name": "settings_page"
+    },
+    {
+      "path": "/community",
+      "methods": [
+        "GET"
+      ],
+      "name": "community_page"
+    },
+    {
+      "path": "/support",
+      "methods": [
+        "GET"
+      ],
+      "name": "support_page"
+    },
+    {
+      "path": "/host",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_console_page"
+    },
+    {
+      "path": "/host-login",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_login_page"
+    },
+    {
+      "path": "/admin",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_page"
+    },
+    {
+      "path": "/landing",
+      "methods": [
+        "GET"
+      ],
+      "name": "landing_page"
+    },
+    {
+      "path": "/test-upload",
+      "methods": [
+        "GET"
+      ],
+      "name": "test_upload_redirect"
+    },
+    {
+      "path": "/frontend/{subpath:path}",
+      "methods": [
+        "GET"
+      ],
+      "name": "redirect_legacy_frontend"
+    },
+    {
+      "path": "/static/frontend/{subpath:path}",
+      "methods": [
+        "GET"
+      ],
+      "name": "redirect_legacy_static_frontend"
+    },
+    {
+      "path": "/style.css",
+      "methods": [
+        "GET"
+      ],
+      "name": "css"
+    },
+    {
+      "path": "/main.js",
+      "methods": [
+        "GET"
+      ],
+      "name": "js"
+    },
+    {
+      "path": "/app.js",
+      "methods": [
+        "GET"
+      ],
+      "name": "app_js"
+    },
+    {
+      "path": "/features.js",
+      "methods": [
+        "GET"
+      ],
+      "name": "features_js"
+    },
+    {
+      "path": "/api/features",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_system_features"
+    },
+    {
+      "path": "/health",
+      "methods": [
+        "GET"
+      ],
+      "name": "health"
+    },
+    {
+      "path": "/api/health",
+      "methods": [
+        "GET"
+      ],
+      "name": "health"
+    },
+    {
+      "path": "/ready",
+      "methods": [
+        "GET"
+      ],
+      "name": "readiness"
+    },
+    {
+      "path": "/api/ready",
+      "methods": [
+        "GET"
+      ],
+      "name": "readiness"
+    },
+    {
+      "path": "/api/auth/register",
+      "methods": [
+        "POST"
+      ],
+      "name": "register"
+    },
+    {
+      "path": "/api/auth/provider-lookup",
+      "methods": [
+        "POST"
+      ],
+      "name": "provider_lookup_endpoint"
+    },
+    {
+      "path": "/api/auth/login",
+      "methods": [
+        "POST"
+      ],
+      "name": "login"
+    },
+    {
+      "path": "/api/auth/logout",
+      "methods": [
+        "POST"
+      ],
+      "name": "logout"
+    },
+    {
+      "path": "/api/auth/me",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_me"
+    },
+    {
+      "path": "/api/auth/supabase-config",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_supabase_client_config"
+    },
+    {
+      "path": "/api/auth/supabase-sync",
+      "methods": [
+        "POST"
+      ],
+      "name": "sync_supabase_user"
+    },
+    {
+      "path": "/api/auth/firebase-config",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_firebase_client_config"
+    },
+    {
+      "path": "/api/auth/firebase-status",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_firebase_status"
+    },
+    {
+      "path": "/api/auth/firebase-login",
+      "methods": [
+        "POST"
+      ],
+      "name": "firebase_login_endpoint"
+    },
+    {
+      "path": "/api/auth/profile",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_user_profile_api"
+    },
+    {
+      "path": "/api/user/profile",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_user_profile_api"
+    },
+    {
+      "path": "/api/user/profile",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_user_profile_api"
+    },
+    {
+      "path": "/api/auth/profile",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_user_profile_api"
+    },
+    {
+      "path": "/api/user/account-type",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_user_account_type_api"
+    },
+    {
+      "path": "/api/user/account-type",
+      "methods": [
+        "POST"
+      ],
+      "name": "set_initial_account_type_api"
+    },
+    {
+      "path": "/api/user/account-type/change",
+      "methods": [
+        "POST"
+      ],
+      "name": "change_user_account_type_api"
+    },
+    {
+      "path": "/api/auth/forgot-password",
+      "methods": [
+        "POST"
+      ],
+      "name": "forgot_password"
+    },
+    {
+      "path": "/api/auth/reset-password",
+      "methods": [
+        "POST"
+      ],
+      "name": "reset_password"
+    },
+    {
+      "path": "/api/dashboard/overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "dashboard_stats"
+    },
+    {
+      "path": "/api/dashboard/stats",
+      "methods": [
+        "GET"
+      ],
+      "name": "dashboard_stats"
+    },
+    {
+      "path": "/api/dashboard/activity",
+      "methods": [
+        "GET"
+      ],
+      "name": "dashboard_activity"
+    },
+    {
+      "path": "/api/dashboard/crop-distribution",
+      "methods": [
+        "GET"
+      ],
+      "name": "dashboard_crop_distribution"
+    },
+    {
+      "path": "/api/dashboard/disease-distribution",
+      "methods": [
+        "GET"
+      ],
+      "name": "dashboard_disease_distribution"
+    },
+    {
+      "path": "/api/farms",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farms"
+    },
+    {
+      "path": "/api/user/diagnosis-contexts",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_user_diagnosis_contexts"
+    },
+    {
+      "path": "/api/farms",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_farm"
+    },
+    {
+      "path": "/api/farms/{farm_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_detail"
+    },
+    {
+      "path": "/api/farms/{farm_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_farm_detail"
+    },
+    {
+      "path": "/api/farms/{farm_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "remove_farm"
+    },
+    {
+      "path": "/api/farms/{farm_id}/archive",
+      "methods": [
+        "POST"
+      ],
+      "name": "archive_farm_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/unarchive",
+      "methods": [
+        "POST"
+      ],
+      "name": "unarchive_farm_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/summary",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_summary_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/season-report",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_season_report_json"
+    },
+    {
+      "path": "/api/farms/{farm_id}/export-season-report",
+      "methods": [
+        "GET"
+      ],
+      "name": "export_farm_season_report_html"
+    },
+    {
+      "path": "/api/farms/{farm_id}/zones",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_zones_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/zones",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_farm_zone_api"
+    },
+    {
+      "path": "/api/zones/{zone_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_zone_api"
+    },
+    {
+      "path": "/api/zones/{zone_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_zone_api"
+    },
+    {
+      "path": "/api/zones/{zone_id}/archive",
+      "methods": [
+        "POST"
+      ],
+      "name": "archive_zone_api"
+    },
+    {
+      "path": "/api/zones/{zone_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "delete_zone_api"
+    },
+    {
+      "path": "/api/plots",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_plots_api"
+    },
+    {
+      "path": "/api/plots",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_plot_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/plots",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_plots"
+    },
+    {
+      "path": "/api/farms/{farm_id}/plots",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_farm_plot"
+    },
+    {
+      "path": "/api/plots/{plot_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_detail_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_plot_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_plot_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/archive",
+      "methods": [
+        "POST"
+      ],
+      "name": "archive_plot_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "remove_plot"
+    },
+    {
+      "path": "/api/plots/{plot_id}/summary",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_summary_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/cycles",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_cycles_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/cycles",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_crop_cycle_api"
+    },
+    {
+      "path": "/api/cycles/{cycle_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_cycle_detail_api"
+    },
+    {
+      "path": "/api/cycles/{cycle_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_cycle_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/plants",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_plants_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/plants",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_plot_plant_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/plants/batch",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_plot_plants_batch_api"
+    },
+    {
+      "path": "/api/plants/{plant_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plant_detail_api"
+    },
+    {
+      "path": "/api/plants/{plant_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_plant_api"
+    },
+    {
+      "path": "/api/plants/{plant_id}/archive",
+      "methods": [
+        "POST"
+      ],
+      "name": "archive_plant_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/activities",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_plot_activity_api"
+    },
+    {
+      "path": "/api/diagnoses/{diagnosis_id}/link",
+      "methods": [
+        "POST"
+      ],
+      "name": "link_diagnosis_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/timeline",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_timeline_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/timeline",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_plot_timeline_event_api"
+    },
+    {
+      "path": "/api/notifications",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_notifications"
+    },
+    {
+      "path": "/api/notifications/{notif_id}/read",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "mark_read"
+    },
+    {
+      "path": "/api/notifications/mark-all-read",
+      "methods": [
+        "POST"
+      ],
+      "name": "mark_all_notifications_read_api"
+    },
+    {
+      "path": "/api/diagnoses",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_diagnoses"
+    },
+    {
+      "path": "/api/diagnoses",
+      "methods": [
+        "POST"
+      ],
+      "name": "save_diagnosis_record"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_diagnosis_detail"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}/follow-up",
+      "methods": [
+        "POST"
+      ],
+      "name": "update_diagnosis_followup_endpoint"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}/follow-up",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_diagnosis_followup_endpoint"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "delete_diagnosis_api"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}/feedback",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_diagnosis_feedback_api"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}/feedback",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_diagnosis_feedback_api"
+    },
+    {
+      "path": "/api/diagnoses/{diag_id}/feedback/{feedback_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "delete_diagnosis_feedback_api"
+    },
+    {
+      "path": "/api/metrics/startup",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_startup_metrics_api"
+    },
+    {
+      "path": "/api/admin/startup-metrics",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_startup_metrics_api"
+    },
+    {
+      "path": "/api/knowledge/crops",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_knowledge_crops"
+    },
+    {
+      "path": "/api/knowledge/diseases",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_knowledge_diseases"
+    },
+    {
+      "path": "/api/knowledge/diseases/{crop_id}/{class_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_disease_knowledge_detail"
+    },
+    {
+      "path": "/api/risk/monitoring",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_risk_monitoring"
+    },
+    {
+      "path": "/api/risk/alerts/{alert_id}/acknowledge",
+      "methods": [
+        "POST"
+      ],
+      "name": "acknowledge_alert_api"
+    },
+    {
+      "path": "/api/risk/acknowledgments",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_risk_acknowledgments_api"
+    },
+    {
+      "path": "/api/calendar/tasks",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_calendar_tasks"
+    },
+    {
+      "path": "/api/calendar/tasks",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_calendar_task"
+    },
+    {
+      "path": "/api/calendar/tasks/from-diagnosis",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_task_from_leaf_diagnosis"
+    },
+    {
+      "path": "/api/calendar/tasks/{task_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_calendar_task_detail"
+    },
+    {
+      "path": "/api/calendar/tasks/{task_id}/activities",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_calendar_task_activities"
+    },
+    {
+      "path": "/api/calendar/tasks/{task_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_calendar_task"
+    },
+    {
+      "path": "/api/calendar/tasks/{task_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_calendar_task"
+    },
+    {
+      "path": "/api/calendar/tasks/{task_id}/complete",
+      "methods": [
+        "POST"
+      ],
+      "name": "complete_calendar_task"
+    },
+    {
+      "path": "/api/calendar/tasks/{task_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "delete_calendar_task"
+    },
+    {
+      "path": "/api/calendar/tasks/reminders/process",
+      "methods": [
+        "POST"
+      ],
+      "name": "process_calendar_task_reminders"
+    },
+    {
+      "path": "/api/calendar/recommendations",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_calendar_recommendations"
+    },
+    {
+      "path": "/api/calendar/locations/provinces",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_calendar_provinces"
+    },
+    {
+      "path": "/api/calendar/crops",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_calendar_crops"
+    },
+    {
+      "path": "/api/calendar/farms/{farm_id}/schedule",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_calendar_schedule"
+    },
+    {
+      "path": "/api/calendar/farms/{farm_id}/generate-schedule",
+      "methods": [
+        "POST"
+      ],
+      "name": "generate_farm_calendar_schedule"
+    },
+    {
+      "path": "/api/copilot/context",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_copilot_user_context"
+    },
+    {
+      "path": "/api/copilot/chat",
+      "methods": [
+        "POST"
+      ],
+      "name": "copilot_chat_message"
+    },
+    {
+      "path": "/api/copilot/tasks/confirm-draft",
+      "methods": [
+        "POST"
+      ],
+      "name": "copilot_confirm_draft_task"
+    },
+    {
+      "path": "/api/assistant/status",
+      "methods": [
+        "GET"
+      ],
+      "name": "assistant_get_status"
+    },
+    {
+      "path": "/api/assistant/chat",
+      "methods": [
+        "POST"
+      ],
+      "name": "assistant_chat_message"
+    },
+    {
+      "path": "/api/assistant/history/{diagnosis_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "assistant_get_history"
+    },
+    {
+      "path": "/api/assistant/action/confirm",
+      "methods": [
+        "POST"
+      ],
+      "name": "assistant_confirm_action"
+    },
+    {
+      "path": "/api/expert/cases",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_expert_cases"
+    },
+    {
+      "path": "/api/expert/cases",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_expert_case"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_expert_case_detail_api"
+    },
+    {
+      "path": "/api/expert/cases/from-diagnosis",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_expert_case_from_diagnosis_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_case_status"
+    },
+    {
+      "path": "/api/expert/dashboard",
+      "methods": [
+        "GET"
+      ],
+      "name": "expert_dashboard_stats"
+    },
+    {
+      "path": "/api/cooperative/summary",
+      "methods": [
+        "GET"
+      ],
+      "name": "cooperative_summary_api"
+    },
+    {
+      "path": "/api/plans",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plans_api"
+    },
+    {
+      "path": "/api/user/onboarding",
+      "methods": [
+        "POST"
+      ],
+      "name": "save_onboarding_api"
+    },
+    {
+      "path": "/api/user/onboarding",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_onboarding_api"
+    },
+    {
+      "path": "/api/admin/overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_overview_api"
+    },
+    {
+      "path": "/api/admin/metrics",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_metrics_api"
+    },
+    {
+      "path": "/api/admin/plans/assign",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_assign_plan_api"
+    },
+    {
+      "path": "/api/admin/audit-logs",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_audit_logs_api"
+    },
+    {
+      "path": "/api/pilot/requests",
+      "methods": [
+        "POST"
+      ],
+      "name": "submit_pilot_request_api"
+    },
+    {
+      "path": "/api/admin/pilot/requests",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_pilot_requests_api"
+    },
+    {
+      "path": "/api/admin/pilot/requests/export",
+      "methods": [
+        "GET"
+      ],
+      "name": "export_admin_pilot_requests_csv"
+    },
+    {
+      "path": "/api/admin/pilot/requests/{req_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_pilot_request_detail_api"
+    },
+    {
+      "path": "/api/admin/pilot/requests/{req_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_admin_pilot_request_api"
+    },
+    {
+      "path": "/api/admin/feedback",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_feedbacks_api"
+    },
+    {
+      "path": "/api/admin/feedback/{feedback_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_admin_feedback_api"
+    },
+    {
+      "path": "/api/admin/pilot/metrics",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_admin_pilot_metrics_api"
+    },
+    {
+      "path": "/api/organizations",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_user_organizations_api"
+    },
+    {
+      "path": "/api/organizations",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_organization_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_detail_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/members",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_members_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/members",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_organization_member_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/members/{target_user_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_member_role_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/members/{target_user_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "remove_organization_member_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/transfer-owner",
+      "methods": [
+        "POST"
+      ],
+      "name": "transfer_organization_ownership_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/api-keys",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_api_keys_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/api-keys",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_organization_api_key_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/api-keys/{key_id}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke_organization_api_key_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/usage",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_usage_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/usage-summary",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_usage_summary_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/profile",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_organization_profile_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/status",
+      "methods": [
+        "POST"
+      ],
+      "name": "change_organization_status_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/archive",
+      "methods": [
+        "POST"
+      ],
+      "name": "archive_organization_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/restore",
+      "methods": [
+        "POST"
+      ],
+      "name": "restore_organization_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/audit",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_audit_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/invitations",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_organization_invitations_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/invitations",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_organization_invitation_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/invitations/{invitation_id}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke_organization_invitation_api"
+    },
+    {
+      "path": "/api/invitations/pending",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_pending_invitations_api"
+    },
+    {
+      "path": "/api/invitations/accept",
+      "methods": [
+        "POST"
+      ],
+      "name": "accept_invitation_api"
+    },
+    {
+      "path": "/api/invitations/decline",
+      "methods": [
+        "POST"
+      ],
+      "name": "decline_invitation_api"
+    },
+    {
+      "path": "/api/invitations/{token}/decline",
+      "methods": [
+        "POST"
+      ],
+      "name": "decline_invitation_token_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/leave",
+      "methods": [
+        "POST"
+      ],
+      "name": "leave_organization_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/transfer-ownership",
+      "methods": [
+        "POST"
+      ],
+      "name": "transfer_organization_ownership_alias_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/assignments",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_member_scopes_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/assignments",
+      "methods": [
+        "POST"
+      ],
+      "name": "assign_member_scope_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/assignments/{assignment_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "remove_member_scope_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/onboarding",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_onboarding_api"
+    },
+    {
+      "path": "/api/organizations/{org_id}/onboarding",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_organization_onboarding_api"
+    },
+    {
+      "path": "/api/privacy/consent",
+      "methods": [
+        "POST"
+      ],
+      "name": "record_user_consent"
+    },
+    {
+      "path": "/api/privacy/my-consents",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_my_consents"
+    },
+    {
+      "path": "/api/privacy/consent/withdraw",
+      "methods": [
+        "POST"
+      ],
+      "name": "withdraw_user_consent"
+    },
+    {
+      "path": "/api/user/data-export",
+      "methods": [
+        "GET"
+      ],
+      "name": "export_user_personal_data"
+    },
+    {
+      "path": "/api/user/data-delete-request",
+      "methods": [
+        "POST"
+      ],
+      "name": "request_data_deletion"
+    },
+    {
+      "path": "/api/user/data-requests",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_user_data_requests"
+    },
+    {
+      "path": "/api/v1/diagnose",
+      "methods": [
+        "POST"
+      ],
+      "name": "api_v1_diagnose"
+    },
+    {
+      "path": "/api/models",
+      "methods": [
+        "GET"
+      ],
+      "name": "models"
+    },
+    {
+      "path": "/api/models/quality-metrics",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_model_quality_metrics"
+    },
+    {
+      "path": "/api/user/quota",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_user_quota_api"
+    },
+    {
+      "path": "/api/models/{crop_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "model_detail"
+    },
+    {
+      "path": "/api/models/{crop_id}/load",
+      "methods": [
+        "POST"
+      ],
+      "name": "model_load"
+    },
+    {
+      "path": "/api/models/{crop_id}/unload",
+      "methods": [
+        "POST"
+      ],
+      "name": "model_unload"
+    },
+    {
+      "path": "/api/admin/models/lifecycle",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_model_lifecycle_status"
+    },
+    {
+      "path": "/api/validate-image",
+      "methods": [
+        "POST"
+      ],
+      "name": "plant_identify_api"
+    },
+    {
+      "path": "/api/detect-crop",
+      "methods": [
+        "POST"
+      ],
+      "name": "plant_identify_api"
+    },
+    {
+      "path": "/api/crop/detect",
+      "methods": [
+        "POST"
+      ],
+      "name": "plant_identify_api"
+    },
+    {
+      "path": "/api/plant/identify",
+      "methods": [
+        "POST"
+      ],
+      "name": "plant_identify_api"
+    },
+    {
+      "path": "/api/plant/analyze-regions",
+      "methods": [
+        "POST"
+      ],
+      "name": "analyze_regions_api"
+    },
+    {
+      "path": "/api/plant/supported-crops",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_supported_crops_api"
+    },
+    {
+      "path": "/api/plant/diseases",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plant_diseases_api"
+    },
+    {
+      "path": "/predict",
+      "methods": [
+        "POST"
+      ],
+      "name": "predict"
+    },
+    {
+      "path": "/api/predict",
+      "methods": [
+        "POST"
+      ],
+      "name": "predict"
+    },
+    {
+      "path": "/api/plant/diagnose",
+      "methods": [
+        "POST"
+      ],
+      "name": "predict"
+    },
+    {
+      "path": "/api/contact",
+      "methods": [
+        "POST"
+      ],
+      "name": "contact"
+    },
+    {
+      "path": "/api/field/inventory",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_field_inventory"
+    },
+    {
+      "path": "/api/field/records",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_field_records"
+    },
+    {
+      "path": "/api/field/records/{record_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_field_record"
+    },
+    {
+      "path": "/api/field/image/{filename}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_field_image"
+    },
+    {
+      "path": "/api/field/upload",
+      "methods": [
+        "POST"
+      ],
+      "name": "upload_field_image"
+    },
+    {
+      "path": "/api/field/review/{record_id}",
+      "methods": [
+        "POST"
+      ],
+      "name": "review_field_record"
+    },
+    {
+      "path": "/api/field/annotate/{record_id}",
+      "methods": [
+        "POST"
+      ],
+      "name": "annotate_field_localization"
+    },
+    {
+      "path": "/api/field/export",
+      "methods": [
+        "GET"
+      ],
+      "name": "export_field_dataset"
+    },
+    {
+      "path": "/api/billing/subscription",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_customer_subscription_api"
+    },
+    {
+      "path": "/api/billing/invoices",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_customer_invoices_api"
+    },
+    {
+      "path": "/api/billing/cancel",
+      "methods": [
+        "POST"
+      ],
+      "name": "cancel_customer_subscription_api"
+    },
+    {
+      "path": "/api/billing/reactivate",
+      "methods": [
+        "POST"
+      ],
+      "name": "reactivate_customer_subscription_api"
+    },
+    {
+      "path": "/api/billing/payment-config",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_payment_gateway_config"
+    },
+    {
+      "path": "/api/billing/checkout",
+      "methods": [
+        "POST"
+      ],
+      "name": "checkout_payment_api"
+    },
+    {
+      "path": "/api/billing/orders/{order_code}/transferred",
+      "methods": [
+        "POST"
+      ],
+      "name": "report_order_transferred_api"
+    },
+    {
+      "path": "/api/admin/billing/orders",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_admin_payment_orders_api"
+    },
+    {
+      "path": "/api/admin/billing/orders/{order_code}/confirm",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_confirm_payment_order_api"
+    },
+    {
+      "path": "/api/admin/billing/orders/{order_code}/reject",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_reject_payment_order_api"
+    },
+    {
+      "path": "/api/billing/orders/{order_code}/status",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_order_status_api"
+    },
+    {
+      "path": "/api/billing/usage",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_customer_usage_summary_api"
+    },
+    {
+      "path": "/api/admin/subscriptions",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_list_subscriptions_api"
+    },
+    {
+      "path": "/api/admin/subscriptions",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_assign_subscription_api"
+    },
+    {
+      "path": "/api/admin/subscriptions/{subscription_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "admin_update_subscription_api"
+    },
+    {
+      "path": "/api/admin/invoices",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_list_invoices_api"
+    },
+    {
+      "path": "/api/admin/invoices",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_create_invoice_api"
+    },
+    {
+      "path": "/api/admin/payments",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_list_payments_api"
+    },
+    {
+      "path": "/api/admin/payments/record",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_record_payment_api"
+    },
+    {
+      "path": "/api/admin/revenue/overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_revenue_overview_api"
+    },
+    {
+      "path": "/api/vouchers/redeem",
+      "methods": [
+        "POST"
+      ],
+      "name": "redeem_voucher_api"
+    },
+    {
+      "path": "/api/vouchers/my-redemptions",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_my_voucher_redemptions_api"
+    },
+    {
+      "path": "/api/admin/vouchers",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_create_voucher_api"
+    },
+    {
+      "path": "/api/admin/vouchers",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_list_vouchers_api"
+    },
+    {
+      "path": "/api/admin/vouchers/{voucher_id}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "admin_revoke_voucher_api"
+    },
+    {
+      "path": "/api/admin/vouchers/audit",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_list_voucher_audit_api"
+    },
+    {
+      "path": "/api/admin/vouchers/{voucher_id}/redemptions",
+      "methods": [
+        "GET"
+      ],
+      "name": "admin_list_voucher_redemptions_api"
+    },
+    {
+      "path": "/api/auth/host-login",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_login_api"
+    },
+    {
+      "path": "/api/host/me",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_me_api"
+    },
+    {
+      "path": "/api/host/overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_overview_api"
+    },
+    {
+      "path": "/api/host/users",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_list_users_api"
+    },
+    {
+      "path": "/api/host/users/{user_id}/status",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "host_update_user_status_api"
+    },
+    {
+      "path": "/api/host/users/{user_id}/account-type",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "host_update_account_type_api"
+    },
+    {
+      "path": "/api/host/users/{user_id}/vip",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_update_user_vip_api"
+    },
+    {
+      "path": "/api/host/vouchers",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_list_vouchers_api"
+    },
+    {
+      "path": "/api/host/vouchers",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_create_voucher_api"
+    },
+    {
+      "path": "/api/host/vouchers/{voucher_id}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_revoke_voucher_api"
+    },
+    {
+      "path": "/api/host/api-controls",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_api_controls_api"
+    },
+    {
+      "path": "/api/host/api-controls",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "host_update_api_controls_api"
+    },
+    {
+      "path": "/api/host/audit-logs",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_audit_logs_api"
+    },
+    {
+      "path": "/api/host/models",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_models_api"
+    },
+    {
+      "path": "/api/host/organizations",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_organizations_api"
+    },
+    {
+      "path": "/api/host/organizations/{org_id}/members",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_org_members_api"
+    },
+    {
+      "path": "/api/host/organizations/{org_id}/status",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "host_update_org_status_api"
+    },
+    {
+      "path": "/api/host/organizations/{org_id}/plan",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "host_update_org_plan_api"
+    },
+    {
+      "path": "/api/host/payments",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_payments_api"
+    },
+    {
+      "path": "/api/host/moderation/stats",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_moderation_stats_api"
+    },
+    {
+      "path": "/api/host/moderation/cases",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_list_moderation_cases_api"
+    },
+    {
+      "path": "/api/host/moderation/cases/{case_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_moderation_case_api"
+    },
+    {
+      "path": "/api/host/moderation/cases/{case_id}/action",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_apply_moderation_action_api"
+    },
+    {
+      "path": "/api/host/moderation/appeals",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_list_appeals_api"
+    },
+    {
+      "path": "/api/host/moderation/appeals/{appeal_id}/review",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_review_appeal_api"
+    },
+    {
+      "path": "/api/host/moderation/audit-logs",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_moderation_audit_logs_api"
+    },
+    {
+      "path": "/api/moderation/appeals",
+      "methods": [
+        "POST"
+      ],
+      "name": "user_submit_appeal_api"
+    },
+    {
+      "path": "/api/host/experts/applications",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_list_expert_applications_api"
+    },
+    {
+      "path": "/api/host/experts/applications/{app_id}/review",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_review_expert_application_api"
+    },
+    {
+      "path": "/api/host/experts",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_list_expert_profiles_api"
+    },
+    {
+      "path": "/api/host/experts/{expert_id}/status",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "host_update_expert_status_api"
+    },
+    {
+      "path": "/api/host/subscriptions/overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_subscriptions_overview_api"
+    },
+    {
+      "path": "/api/host/ai/test",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_ai_test_api"
+    },
+    {
+      "path": "/api/expert/apply",
+      "methods": [
+        "POST"
+      ],
+      "name": "apply_expert_api"
+    },
+    {
+      "path": "/api/expert/my-profile",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_my_expert_profile_api"
+    },
+    {
+      "path": "/api/expert/portal/cases",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_expert_portal_cases_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/claim",
+      "methods": [
+        "POST"
+      ],
+      "name": "claim_expert_case_api"
+    },
+    {
+      "path": "/api/expert/portal/cases/{case_id}/claim",
+      "methods": [
+        "POST"
+      ],
+      "name": "claim_expert_case_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/messages",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_case_messages_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/messages",
+      "methods": [
+        "POST"
+      ],
+      "name": "post_case_message_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/resolve",
+      "methods": [
+        "POST"
+      ],
+      "name": "resolve_expert_case_api"
+    },
+    {
+      "path": "/api/expert/portal/cases/{case_id}/resolve",
+      "methods": [
+        "POST"
+      ],
+      "name": "resolve_expert_case_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/request-info",
+      "methods": [
+        "POST"
+      ],
+      "name": "expert_request_info_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/provide-info",
+      "methods": [
+        "POST"
+      ],
+      "name": "user_provide_info_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/close",
+      "methods": [
+        "POST"
+      ],
+      "name": "user_close_case_api"
+    },
+    {
+      "path": "/api/expert/cases/{case_id}/activities",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_case_activities_api"
+    },
+    {
+      "path": "/api/notifications",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_my_notifications_api"
+    },
+    {
+      "path": "/api/notifications/{notification_id}/read",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "mark_notification_read_api"
+    },
+    {
+      "path": "/api/notifications/read-all",
+      "methods": [
+        "POST"
+      ],
+      "name": "mark_all_notifications_read_api"
+    },
+    {
+      "path": "/api/host/assistant/config",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_assistant_config"
+    },
+    {
+      "path": "/api/host/assistant/config",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_update_assistant_config"
+    },
+    {
+      "path": "/api/host/assistant/test",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_test_assistant_provider"
+    },
+    {
+      "path": "/api/assistant/expert/escalate",
+      "methods": [
+        "POST"
+      ],
+      "name": "assistant_escalate_to_expert"
+    },
+    {
+      "path": "/api/community/posts",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_community_post_api"
+    },
+    {
+      "path": "/api/community/posts",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_community_posts_api"
+    },
+    {
+      "path": "/api/community/posts/{post_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_community_post_api"
+    },
+    {
+      "path": "/api/community/posts/{post_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "delete_community_post_api"
+    },
+    {
+      "path": "/api/community/posts/{post_id}/like",
+      "methods": [
+        "POST"
+      ],
+      "name": "toggle_post_like_api"
+    },
+    {
+      "path": "/api/community/posts/{post_id}/comments",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_community_comment_api"
+    },
+    {
+      "path": "/api/community/posts/{post_id}/comments",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_community_comments_api"
+    },
+    {
+      "path": "/api/community/comments/{comment_id}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "delete_community_comment_api"
+    },
+    {
+      "path": "/api/community/comments/{comment_id}/like",
+      "methods": [
+        "POST"
+      ],
+      "name": "toggle_comment_like_api"
+    },
+    {
+      "path": "/api/community/reports",
+      "methods": [
+        "POST"
+      ],
+      "name": "report_community_content_api"
+    },
+    {
+      "path": "/api/host/community/reports",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_host_community_reports_api"
+    },
+    {
+      "path": "/api/host/community/reports/{report_id}/review",
+      "methods": [
+        "POST"
+      ],
+      "name": "review_host_community_report_api"
+    },
+    {
+      "path": "/api/knowledge/articles",
+      "methods": [
+        "GET"
+      ],
+      "name": "search_knowledge_articles_api"
+    },
+    {
+      "path": "/api/knowledge/articles/{id_or_slug}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_knowledge_article_api"
+    },
+    {
+      "path": "/api/knowledge/articles",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_or_update_knowledge_article_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/map",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_map_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/location",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_farm_location_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/geometry",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_plot_geometry_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/map-detail",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_map_detail_api"
+    },
+    {
+      "path": "/api/farms/map-overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farms_map_overview_api"
+    },
+    {
+      "path": "/api/farms/{farm_id}/scene-3d",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_3d_scene_api"
+    },
+    {
+      "path": "/api/plots/{plot_id}/scene-3d",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_3d_detail_api"
+    },
+    {
+      "path": "/api/subscriptions/plans",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_subscription_plans_api"
+    },
+    {
+      "path": "/api/subscriptions/current",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_current_subscription_api"
+    },
+    {
+      "path": "/api/subscriptions/usage",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_subscription_usage_api"
+    },
+    {
+      "path": "/api/subscriptions/checkout",
+      "methods": [
+        "POST"
+      ],
+      "name": "checkout_subscription_api"
+    },
+    {
+      "path": "/api/subscriptions/cancel",
+      "methods": [
+        "POST"
+      ],
+      "name": "cancel_subscription_api"
+    },
+    {
+      "path": "/api/subscriptions/reactivate",
+      "methods": [
+        "POST"
+      ],
+      "name": "reactivate_subscription_api"
+    },
+    {
+      "path": "/api/billing/webhook/{provider}",
+      "methods": [
+        "POST"
+      ],
+      "name": "billing_webhook_api"
+    },
+    {
+      "path": "/api/admin/subscriptions/plans/{plan_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "admin_update_plan_api"
+    },
+    {
+      "path": "/api/host/users/{user_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_user_details_api"
+    },
+    {
+      "path": "/api/host/users/{user_id}/reset-password",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_admin_reset_user_password_api"
+    },
+    {
+      "path": "/api/host/organizations/{org_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_org_details_api"
+    },
+    {
+      "path": "/api/host/experts/applications/{app_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_expert_app_details_api"
+    },
+    {
+      "path": "/api/host/subscriptions/plans",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_subscription_plans_api"
+    },
+    {
+      "path": "/api/host/subscriptions/plans/{plan_id}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "host_update_subscription_plan_api"
+    },
+    {
+      "path": "/api/host/ai/config",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_ai_config_api"
+    },
+    {
+      "path": "/api/host/ai/config",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_update_ai_config_api"
+    },
+    {
+      "path": "/api/host/ai/provider-test",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_test_ai_provider_api"
+    },
+    {
+      "path": "/api/host/models/benchmark",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_benchmark_models_api"
+    },
+    {
+      "path": "/api/host/usage/monitoring",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_usage_summary_api"
+    },
+    {
+      "path": "/api/host/usage/summary",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_usage_summary_api"
+    },
+    {
+      "path": "/api/host/system/health",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_system_health_api"
+    },
+    {
+      "path": "/api/host/system/errors",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_system_errors_api"
+    },
+    {
+      "path": "/api/host/system/errors/clear",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_clear_system_errors_api"
+    },
+    {
+      "path": "/api/host/moderation/queue",
+      "methods": [
+        "GET"
+      ],
+      "name": "host_get_moderation_queue_api"
+    },
+    {
+      "path": "/api/host/moderation/resolve",
+      "methods": [
+        "POST"
+      ],
+      "name": "host_resolve_moderation_item_api"
+    },
+    {
+      "path": "/api/gis/farms/{farm_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_gis_api"
+    },
+    {
+      "path": "/api/gis/zones/{zone_id}/geometry",
+      "methods": [
+        "PUT"
+      ],
+      "name": "update_zone_geometry_api"
+    },
+    {
+      "path": "/api/gis/search",
+      "methods": [
+        "GET"
+      ],
+      "name": "search_gis_api"
+    },
+    {
+      "path": "/api/weather/farms/{farm_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_weather_api"
+    },
+    {
+      "path": "/api/weather/coordinates",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_coordinates_weather_api"
+    },
+    {
+      "path": "/api/satellite/farms/{farm_id}/scenes",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_satellite_scenes_api"
+    },
+    {
+      "path": "/api/satellite/plots/{plot_id}/indices",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_plot_satellite_indices_api"
+    },
+    {
+      "path": "/api/risk/plots/{plot_id}/evaluate",
+      "methods": [
+        "GET"
+      ],
+      "name": "evaluate_plot_risks_api"
+    },
+    {
+      "path": "/api/digital-twin/farms/{farm_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_digital_twin_api"
+    },
+    {
+      "path": "/api/alerts",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_smart_alert_api"
+    },
+    {
+      "path": "/api/alerts",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_smart_alerts_api"
+    },
+    {
+      "path": "/api/alerts/{alert_id}/status",
+      "methods": [
+        "PATCH"
+      ],
+      "name": "update_alert_status_api"
+    },
+    {
+      "path": "/api/alerts/{alert_id}/assign",
+      "methods": [
+        "POST"
+      ],
+      "name": "assign_alert_api"
+    },
+    {
+      "path": "/api/reports/farm-health",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_farm_health_report_api"
+    },
+    {
+      "path": "/api/reports/agricultural-risk",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_agricultural_risk_report_api"
+    },
+    {
+      "path": "/api/reports/organization-overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_organization_overview_report_api"
+    },
+    {
+      "path": "/api/agents",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_registered_agents_api"
+    },
+    {
+      "path": "/api/agents/{agent_id}/run",
+      "methods": [
+        "POST"
+      ],
+      "name": "run_agent_task_api"
+    },
+    {
+      "path": "/api/agents/executions",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_agent_executions_api"
+    },
+    {
+      "path": "/api/agents/executions/{execution_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_agent_execution_api"
+    },
+    {
+      "path": "/api/agents/approvals",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_agent_approvals_api"
+    },
+    {
+      "path": "/api/agents/approvals/{approval_id}/resolve",
+      "methods": [
+        "POST"
+      ],
+      "name": "resolve_agent_approval_api"
+    }
+  ]
+}

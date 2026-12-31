@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-11-19 14:32:50",
+  "epoch": 1795073570.3535628,
+  "worker": {
+    "status": "ONLINE",
+    "http_code": 200,
+    "latency_ms": 138.04,
+    "service": "Gari AI Lab AgriTech Platform",
+    "version": "2.6.0",
+    "environment": "production",
+    "services": {
+      "backend_runtime": "healthy",
+      "database": "connected",
+      "firebase_admin": "dev_mode",
+      "authentication": "available",
+      "ai_inference": "healthy"
+    }
+  },
+  "tunnel": {
+    "status": "CONNECTED",
+    "url": "https://rap-assess-tours-emails.trycloudflare.com",
+    "http_code": 200,
+    "latency_ms": 1508.22,
+    "healthy": true
+  },
+  "api_metrics": {
+    "total_recorded_diagnoses": 660,
+    "status_breakdown": {
+      "diagnosed": 596,
+      "needs_review": 14,
+      "unknown_or_unsupported": 50
+    },
+    "completed_count": 0,
+    "estimated_success_rate": 0.0
+  },
+  "model_runtime": {
+    "total_registered": 51,
+    "active_loaded_count": 2,
+    "loaded_models": [
+      "Model tong",
+      "Tomato"
+    ],
+    "device": "cpu",
+    "cuda_available": false
+  },
+  "last_diagnosis": {
+    "id": 711,
+    "crop_id": "tomato",
+    "crop_name": "Cà chua",
+    "predicted_disease": "Bệnh đốm vi khuẩn",
+    "confidence_percent": 94.99,
+    "created_at": "2026-11-19 07:32:18",
+    "diagnosis_status": "diagnosed"
+  },
+  "host_resources": {
+    "cpu_percent": 13.3,
+    "cpu_count": 12,
+    "ram_total_gb": 15.71,
+    "ram_used_gb": 12.85,
+    "ram_available_gb": 2.86,
+    "ram_percent": 81.8,
+    "disk_total_gb": 195.31,
+    "disk_free_gb": 114.04,
+    "disk_percent": 41.6
+  }
+}

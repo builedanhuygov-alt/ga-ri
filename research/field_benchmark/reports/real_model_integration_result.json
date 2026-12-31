@@ -1,0 +1,58 @@
+{
+  "crop": "Tomato",
+  "checkpoint_file": "models\\Tomato\\model.safetensors",
+  "checkpoint_sha256": "0549a2270fcb4de69aac2c249ac905f8cde4dbc514cab807626b1826ecb63b4f",
+  "checkpoint_unmodified": true,
+  "fixture_file": "test_leaf.jpg",
+  "fixture_sha256": "3320c46706d434c028aa93fde868140c48604a328844f2b1c553d020bdc9db06",
+  "latency_seconds": 1.3187305999999808,
+  "top1_prediction": "Bacterial_spot",
+  "top1_prediction_label_vi": "Bệnh đốm vi khuẩn",
+  "confidence": 0.9532,
+  "all_predictions": [
+    {
+      "class_id": "Bacterial_spot",
+      "label": "Bệnh đốm vi khuẩn",
+      "name": "Bệnh đốm vi khuẩn",
+      "name_vi": "Bệnh đốm vi khuẩn",
+      "confidence": 0.9532,
+      "confidence_percent": 95.32
+    },
+    {
+      "class_id": "Late_blight",
+      "label": "Bệnh mốc sương (Đốm muộn)",
+      "name": "Bệnh mốc sương (Đốm muộn)",
+      "name_vi": "Bệnh mốc sương (Đốm muộn)",
+      "confidence": 0.0068,
+      "confidence_percent": 0.68
+    },
+    {
+      "class_id": "Early_blight",
+      "label": "Bệnh cháy lá sớm (Đốm vòng)",
+      "name": "Bệnh cháy lá sớm (Đốm vòng)",
+      "name_vi": "Bệnh cháy lá sớm (Đốm vòng)",
+      "confidence": 0.006,
+      "confidence_percent": 0.6
+    },
+    {
+      "class_id": "Verticillium_wilt",
+      "label": "Bệnh Verticillium wilt",
+      "name": "Bệnh Verticillium wilt",
+      "name_vi": "Bệnh Verticillium wilt",
+      "confidence": 0.0055,
+      "confidence_percent": 0.55
+    },
+    {
+      "class_id": "Target_spot",
+      "label": "Bệnh Target spot",
+      "name": "Bệnh Target spot",
+      "name_vi": "Bệnh Target spot",
+      "confidence": 0.0054,
+      "confidence_percent": 0.54
+    }
+  ],
+  "sama_cache_before": 0,
+  "sama_cache_during": 1,
+  "sama_cache_after": 0,
+  "benchmark_engine_verified": true
+}

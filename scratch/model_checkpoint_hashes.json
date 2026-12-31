@@ -1,0 +1,345 @@
+{
+  "Apple": {
+    "rel_path": "Apple",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "e2c51897e84e3c0619983f19c8a5c87390fa7bf32465263752053ef62914f5a8"
+  },
+  "Apricot": {
+    "rel_path": "Apricot",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98947806,
+    "size_mb": 94.36,
+    "sha256": "425e43c20eaf7f2d1e76bfa6b7889b77a6c51836dc94ff0f5c4b2fbba084c33a"
+  },
+  "Banana": {
+    "rel_path": "Banana",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98958588,
+    "size_mb": 94.37,
+    "sha256": "b3c0962fb23180e85a24b7d39065175cbbeac11e522ba04cf9dfc15ee80d4855"
+  },
+  "Betel": {
+    "rel_path": "Betel",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "0c84a30ccc6d4a8ca6fd1b5df786a1ef96721eb27a3831d5094c4670eaf901e3"
+  },
+  "Bitter_gourd": {
+    "rel_path": "Bitter_gourd",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98950890,
+    "size_mb": 94.37,
+    "sha256": "de62b426a6ce6b049caa9cbeeb17942a40c628326405483dfdcf718678bb39eb"
+  },
+  "Black_Pepper": {
+    "rel_path": "Black_Pepper",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98947806,
+    "size_mb": 94.36,
+    "sha256": "450288df98f6ba18374414bffa3be19bf7e9f6e72e8ba2221c7fd692617573b8"
+  },
+  "Bottle_gourd": {
+    "rel_path": "Bottle_gourd",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98952428,
+    "size_mb": 94.37,
+    "sha256": "2783c11dbb4dc05ef16c7b93ef5bfa0f60bcfa507b152a02e00c272b54546e7e"
+  },
+  "Brinjal": {
+    "rel_path": "Brinjal",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "146ad423d59580607cc8b158d3b605311faf3bcc23779eb9bd0c296610d2ef9a"
+  },
+  "Cashew": {
+    "rel_path": "Cashew",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98950890,
+    "size_mb": 94.37,
+    "sha256": "ac538558128fe0029643fc86022c6e7c1cda950bc887202fcac71326832aaa0e"
+  },
+  "Cassava": {
+    "rel_path": "Cassava",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98950890,
+    "size_mb": 94.37,
+    "sha256": "f12fbd218741232f080b669e451cd259fdcb7e8c2a2a3077e4c2c0e36ba58e65"
+  },
+  "Cherry": {
+    "rel_path": "Cherry",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98952428,
+    "size_mb": 94.37,
+    "sha256": "abf5372d44e443a118cc7b7207636a83ab917b0b964306a3452a9b0212b3f973"
+  },
+  "Chrysanthemum": {
+    "rel_path": "Chrysanthemum",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98947806,
+    "size_mb": 94.36,
+    "sha256": "9631bff2d4c2c1e2c90466c2c2264a01e6b2294b1a605926817fd40a7f39e853"
+  },
+  "Citrus": {
+    "rel_path": "Citrus",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "9282dcce1d5023fb7cf2821c819e1ae24a1ee66122f8fddcd7b03a52d33e1809"
+  },
+  "Coconut": {
+    "rel_path": "Coconut",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98960126,
+    "size_mb": 94.38,
+    "sha256": "679a973c9109fa4a3f9a07ba13ea2bf7ab869c5b4ad8ccf3065866a29f542a3d"
+  },
+  "Coffee": {
+    "rel_path": "Coffee",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98953966,
+    "size_mb": 94.37,
+    "sha256": "f92992f81a166b6565fdae01195505f96e8653af9f76fc848f49bf53003af3a7"
+  },
+  "Cucumber": {
+    "rel_path": "Cucumber",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "3a16fe9326cd7e469cf27b9f42eb35e678e61b110b0d6e5f352a0fb3026c0786"
+  },
+  "Cucurbit": {
+    "rel_path": "Cucurbit",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "77c3a2883be7c0b96bc464cb7966e410952f8dc3b97593691be8b64aaf5fe937"
+  },
+  "Custard_apple": {
+    "rel_path": "Custard_apple",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "b6dbeadf33545d6aba525290458536ea7364f5ce8b19cc959d3a41a55da9a06b"
+  },
+  "detectors/new": {
+    "rel_path": "detectors/new",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98998576,
+    "size_mb": 94.41,
+    "sha256": "e965bdffd5052a3a33aba781968dd4c6fc263a4b6ba04fef18ff2a63dc49413a"
+  },
+  "detectors/original": {
+    "rel_path": "detectors/original",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98967816,
+    "size_mb": 94.38,
+    "sha256": "95b3838e5fcbd9fd186f987cc9408f5bf859c526243293273e99efddbb8585a4"
+  },
+  "Fig": {
+    "rel_path": "Fig",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "2366cce487355f78cc0980587fac36aebb6353368642da86f8cfe386cf4ec096"
+  },
+  "Grape": {
+    "rel_path": "Grape",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98960126,
+    "size_mb": 94.38,
+    "sha256": "44bf3ac2a58252c17dff6b2bb91bbbcc497b7287c68733cfa09e44c5039544a3"
+  },
+  "Guava": {
+    "rel_path": "Guava",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98952428,
+    "size_mb": 94.37,
+    "sha256": "6d74484761de150854ff4622d391c8f1b666fae6712beef0230d6f2498b05049"
+  },
+  "Loquat": {
+    "rel_path": "Loquat",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98946268,
+    "size_mb": 94.36,
+    "sha256": "4c77e23162c75514f5b95b9993c712d65ed6c7243bb4a332a4d7d29dee1b2e19"
+  },
+  "Maize": {
+    "rel_path": "Maize",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98960126,
+    "size_mb": 94.38,
+    "sha256": "187fd18c77b47627213639401be404e824ea044a552d6d906195da45de661a45"
+  },
+  "Mango": {
+    "rel_path": "Mango",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "2db555adb43587dcf9e9bfc1dd8a3c5f665ad18817901a6edbfd1b2857987b3a"
+  },
+  "Model tong": {
+    "rel_path": "Model tong",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 343334720,
+    "size_mb": 327.43,
+    "sha256": "bd8a34297aeb14dbc558e02474d8a4648cbb605cd6d3e9c61c49db5ed37c89f0"
+  },
+  "Model tong 2 (vip)": {
+    "rel_path": "Model tong 2 (vip)",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 388831924,
+    "size_mb": 370.82,
+    "sha256": "d02b1982e5082f268bef1843a1799d8abaea588627ef50c9e2afe0ef55173244"
+  },
+  "model tong 3": {
+    "rel_path": "model tong 3",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 80632432,
+    "size_mb": 76.9,
+    "sha256": "dc6635f7d2a2d1f174158ad7023af0bcf127f14815e149e918692f16830511d0"
+  },
+  "model tong 4 (vip)": {
+    "rel_path": "model tong 4 (vip)",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 88368584,
+    "size_mb": 84.27,
+    "sha256": "faf2ac7e365aabcbfaf5cb31abf8c18b6f7f36355fc03edd6edee2c0a3afd6a4"
+  },
+  "Model tong 5": {
+    "rel_path": "Model tong 5",
+    "weight_filename": "best.pt",
+    "size_bytes": 22520120,
+    "size_mb": 21.48,
+    "sha256": "eaedbb5c34b0c772c608dca209c511d15b1fa42eb05914e2346214f984a1d290"
+  },
+  "Mulberry": {
+    "rel_path": "Mulberry",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98958588,
+    "size_mb": 94.37,
+    "sha256": "f3bbba9bf2ca6877599aef1da1f209696537160b20354f65d13dc57706101043"
+  },
+  "okra": {
+    "rel_path": "okra",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98952428,
+    "size_mb": 94.37,
+    "sha256": "a81c66a01466364d80e5aaa1e601414b801de95f908b538380b1b151e086371f"
+  },
+  "Papaya": {
+    "rel_path": "Papaya",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "ec1eb372eb91ac96ad3ed63adb54839c0988f470fdc87d46cd5e8c74c5b9c32b"
+  },
+  "Peach": {
+    "rel_path": "Peach",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "e4fec94997d3f1df3f05ceaea20b9e13515981207ba0547f5c7a4df14cc64ce0"
+  },
+  "Pear": {
+    "rel_path": "Pear",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98950890,
+    "size_mb": 94.37,
+    "sha256": "71fb2d1131ce48bba12d60d5f964fbbc130acad3b0d39a65aa809f2d733db782"
+  },
+  "pomrgranet": {
+    "rel_path": "pomrgranet",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98950890,
+    "size_mb": 94.37,
+    "sha256": "88a4142f322be722e8fc29946b9cb91525db42ce4a5d6566452ad42098c528cb"
+  },
+  "Potato": {
+    "rel_path": "Potato",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98947806,
+    "size_mb": 94.36,
+    "sha256": "6b41c5f7d58120c7f8025f804a23699fdc8dbe2e2fcc9538dbc71664c0fab063"
+  },
+  "Rice": {
+    "rel_path": "Rice",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98964740,
+    "size_mb": 94.38,
+    "sha256": "017f74960f4253b4457eb455c535fb5a72866774c4d4ae1dd730455fdae172de"
+  },
+  "Ridge_gourd": {
+    "rel_path": "Ridge_gourd",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "b869601d7878d14a018a7a1da05449b21de431898d0243e4ceb8a719ee06f6f5"
+  },
+  "Rose": {
+    "rel_path": "Rose",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98955504,
+    "size_mb": 94.37,
+    "sha256": "4d3c55b142c22144d21adbe710fc5609eab1f763988f2d86407cd84f42761ef3"
+  },
+  "Snake_gourd": {
+    "rel_path": "Snake_gourd",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "3ee16cae0a6f197c231d8aa447837f1c4c8a7106d82c0a17a1fea7264383b6d4"
+  },
+  "Soybean": {
+    "rel_path": "Soybean",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98952428,
+    "size_mb": 94.37,
+    "sha256": "41f79f767719150bfe8e4574fd4c299fdbcfaa7a924923cb630ad055a57a6f0f"
+  },
+  "Strawberry": {
+    "rel_path": "Strawberry",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98947806,
+    "size_mb": 94.36,
+    "sha256": "cdba81a5206ac756d0d26958d961db5269e195efb3d6e0cecfb2d47db1b6d1e4"
+  },
+  "Sugarcane": {
+    "rel_path": "Sugarcane",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98960126,
+    "size_mb": 94.38,
+    "sha256": "d1a79fb8d84f4e079d428040abf7ef184ef91d88f9c1f8d87b564045bba2a7fc"
+  },
+  "Tea": {
+    "rel_path": "Tea",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "3acf955eb93985623356f357bb4ffef02d5d147570b01660ff57bde77eef3f36"
+  },
+  "Tomato": {
+    "rel_path": "Tomato",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98963202,
+    "size_mb": 94.38,
+    "sha256": "0549a2270fcb4de69aac2c249ac905f8cde4dbc514cab807626b1826ecb63b4f"
+  },
+  "Walnut": {
+    "rel_path": "Walnut",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98950890,
+    "size_mb": 94.37,
+    "sha256": "63c04a1ef491b2b0389e004410a33b5750fa5cac1133364df8b9015d4c1618af"
+  },
+  "Watermelon": {
+    "rel_path": "Watermelon",
+    "weight_filename": "model.safetensors",
+    "size_bytes": 98949344,
+    "size_mb": 94.37,
+    "sha256": "96fa076242255945253dbf6aec02bc4c54ee7f0b56ab5e09d5500e0b3d0bd1f8"
+  }
+}

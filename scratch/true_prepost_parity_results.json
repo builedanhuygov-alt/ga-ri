@@ -1,0 +1,294 @@
+[
+  {
+    "fixture": "tests/fixtures/test_leaf.jpg",
+    "crop": "Tomato",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.49168798327445984,
+    "top1_post_conf": 0.49168798327445984,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "Yellow_leaf_curl_virus",
+      "Fusarium_wilt",
+      "Mosaic_virus",
+      "Spider_mites"
+    ],
+    "top5_post": [
+      "Healthy",
+      "Yellow_leaf_curl_virus",
+      "Fusarium_wilt",
+      "Mosaic_virus",
+      "Spider_mites"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "tests/fixtures/test_leaf.jpg",
+    "crop": "Coffee",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.6308133602142334,
+    "top1_post_conf": 0.6308133602142334,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "Rust",
+      "Phoma",
+      "Berry_blotch",
+      "Red_spider_mite"
+    ],
+    "top5_post": [
+      "Healthy",
+      "Rust",
+      "Phoma",
+      "Berry_blotch",
+      "Red_spider_mite"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "tests/fixtures/test_leaf.jpg",
+    "crop": "Black_Pepper",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.8216513395309448,
+    "top1_post_conf": 0.8216513395309448,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "yellow_mottle_virus",
+      "leaf_blight"
+    ],
+    "top5_post": [
+      "Healthy",
+      "yellow_mottle_virus",
+      "leaf_blight"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "tests/fixtures/test_leaf.jpg",
+    "crop": "Rice",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.70491623878479,
+    "top1_post_conf": 0.70491623878479,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "Hispa",
+      "Blast",
+      "Brown_spot",
+      "Sheath_blight"
+    ],
+    "top5_post": [
+      "Healthy",
+      "Hispa",
+      "Blast",
+      "Brown_spot",
+      "Sheath_blight"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "tests/fixtures/test_leaf.jpg",
+    "crop": "Maize",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.32961413264274597,
+    "top1_post_conf": 0.32961413264274597,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "Leaf_beetle",
+      "Common_rust",
+      "Gray_leaf_spot",
+      "Fall_armyworm"
+    ],
+    "top5_post": [
+      "Healthy",
+      "Leaf_beetle",
+      "Common_rust",
+      "Gray_leaf_spot",
+      "Fall_armyworm"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "test_leaf.jpg",
+    "crop": "Tomato",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Bacterial_spot",
+    "top1_post_class": "Bacterial_spot",
+    "top1_pre_conf": 0.9532063603401184,
+    "top1_post_conf": 0.9532063603401184,
+    "top1_match": true,
+    "top5_pre": [
+      "Bacterial_spot",
+      "Late_blight",
+      "Early_blight",
+      "Verticillium_wilt",
+      "Target_spot"
+    ],
+    "top5_post": [
+      "Bacterial_spot",
+      "Late_blight",
+      "Early_blight",
+      "Verticillium_wilt",
+      "Target_spot"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "test_leaf.jpg",
+    "crop": "Coffee",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.7136555314064026,
+    "top1_post_conf": 0.7136555314064026,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "Berry_blotch",
+      "Red_spider_mite",
+      "Phoma",
+      "Leaf_miner"
+    ],
+    "top5_post": [
+      "Healthy",
+      "Berry_blotch",
+      "Red_spider_mite",
+      "Phoma",
+      "Leaf_miner"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "test_leaf.jpg",
+    "crop": "Black_Pepper",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Healthy",
+    "top1_post_class": "Healthy",
+    "top1_pre_conf": 0.7622007727622986,
+    "top1_post_conf": 0.7622007727622986,
+    "top1_match": true,
+    "top5_pre": [
+      "Healthy",
+      "yellow_mottle_virus",
+      "leaf_blight"
+    ],
+    "top5_post": [
+      "Healthy",
+      "yellow_mottle_virus",
+      "leaf_blight"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "test_leaf.jpg",
+    "crop": "Rice",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Brown_spot",
+    "top1_post_class": "Brown_spot",
+    "top1_pre_conf": 0.2717481851577759,
+    "top1_post_conf": 0.2717481851577759,
+    "top1_match": true,
+    "top5_pre": [
+      "Brown_spot",
+      "Blast",
+      "Healthy",
+      "Hispa",
+      "Bacterial_panicle_blight"
+    ],
+    "top5_post": [
+      "Brown_spot",
+      "Blast",
+      "Healthy",
+      "Hispa",
+      "Bacterial_panicle_blight"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  },
+  {
+    "fixture": "test_leaf.jpg",
+    "crop": "Maize",
+    "arch": "convnext_small",
+    "max_delta_logit": 0.0,
+    "mean_delta_logit": 0.0,
+    "max_delta_prob": 0.0,
+    "mean_delta_prob": 0.0,
+    "top1_pre_class": "Holcus_leaf_spot",
+    "top1_post_class": "Holcus_leaf_spot",
+    "top1_pre_conf": 0.4910961091518402,
+    "top1_post_conf": 0.4910961091518402,
+    "top1_match": true,
+    "top5_pre": [
+      "Holcus_leaf_spot",
+      "Healthy",
+      "Gray_leaf_spot",
+      "Leaf_beetle",
+      "Common_rust"
+    ],
+    "top5_post": [
+      "Holcus_leaf_spot",
+      "Healthy",
+      "Gray_leaf_spot",
+      "Leaf_beetle",
+      "Common_rust"
+    ],
+    "top5_match": true,
+    "exact_bit_parity": true
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "summary": {
+    "total_files_audited": 43770,
+    "unique_sha256_valid_images": 20632,
+    "excess_duplicate_copies": 23137,
+    "corrupt_files_count": 1,
+    "unsupported_format_count": 0,
+    "exact_arithmetic_reconciliation": "20,632 (valid unique) + 23,137 (excess duplicate copies) + 1 (corrupt file) = 43,770 (total audited)",
+    "reconciliation_formula": "unique_sha256_valid_images (20632) + excess_duplicate_copies (23137) + corrupt_files_count (1) == total_files_audited (43770)",
+    "reconciliation_verified": true,
+    "exact_duplicate_groups": 20627,
+    "unique_dhash_count": 20630,
+    "perceptual_dhash_groups": 20625,
+    "distinct_sha256_sharing_dhash_groups": 2,
+    "execution_seconds": 88.78,
+    "scan_scope": {
+      "included_directories": [
+        "data/organized (PlantVillage, Tomato, Pepper, Potato)",
+        "test_fixtures_colab (11 fixture images)",
+        "data/field_dataset (1 verified clinical coffee leaf)",
+        "data/test_samples_17 (7 adversarial quality samples)"
+      ],
+      "excluded_directories": [
+        "database/uploads (runtime inference overlays & attention maps)",
+        "models (model safetensors & thumbnail previews)",
+        "mobile (Flutter app icons, drawables, assets)",
+        "frontend2 (static web UI assets)",
+        "tests/screenshots (test screenshot outputs)",
+        "_archive (legacy frontend code)",
+        "scratch (temporary experiment scripts)",
+        "external drives / non-workspace directories"
+      ]
+    },
+    "triplication_breakdown": {
+      "plantvillage_total": 20638,
+      "tomato_folder_total": 16011,
+      "pepper_folder_total": 4950,
+      "potato_folder_total": 2152
+    }
+  },
+  "species_status": {
+    "tomato": {
+      "crop_name": "Tomato",
+      "crop_name_vi": "Cà chua",
+      "scientific_name": "Solanum lycopersicum",
+      "total_images": 32023,
+      "unique_sha256_images": 15997,
+      "duplicate_copies": 16026,
+      "classes_detected_local": 11,
+      "expected_specialist_classes": 13,
+      "safetensors_head_dimension": 13,
+      "ground_truth_source": "PlantVillage (Laboratory backdrop)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "AVAILABLE_LAB_ONLY",
+      "classes": {
+        "Bacterial_spot": 4254,
+        "Early_blight": 2000,
+        "healthy": 3182,
+        "Late_blight": 3818,
+        "Leaf_Mold": 1904,
+        "Septoria_leaf_spot": 3542,
+        "Spider_mites_Two_spotted_spider_mite": 3352,
+        "_Target_Spot": 2808,
+        "_mosaic_virus": 746,
+        "_YellowLeaf__Curl_Virus": 6416,
+        "tomato_early_blight": 1
+      }
+    },
+    "bell_pepper": {
+      "crop_name": "Bell Pepper",
+      "crop_name_vi": "Ớt chuông",
+      "scientific_name": "Capsicum annuum",
+      "total_images": 7429,
+      "unique_sha256_images": 2475,
+      "duplicate_copies": 4954,
+      "classes_detected_local": 8,
+      "expected_specialist_classes": 2,
+      "safetensors_head_dimension": 38,
+      "ground_truth_source": "PlantVillage (Laboratory backdrop)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "AVAILABLE_LAB_ONLY",
+      "classes": {
+        "Bacterial_Spot": 997,
+        "Healthy": 1478,
+        "Bacterial_spot": 1994,
+        "healthy": 2956,
+        "pepper_bacterial_spot": 1,
+        "pepper_healthy": 1,
+        "bell_pepper_bacterial_spot": 1,
+        "bell_pepper_healthy": 1
+      }
+    },
+    "potato": {
+      "crop_name": "Potato",
+      "crop_name_vi": "Khoai tây",
+      "scientific_name": "Solanum tuberosum",
+      "total_images": 4305,
+      "unique_sha256_images": 2152,
+      "duplicate_copies": 2153,
+      "classes_detected_local": 4,
+      "expected_specialist_classes": 3,
+      "safetensors_head_dimension": 38,
+      "ground_truth_source": "PlantVillage (Laboratory backdrop)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "AVAILABLE_LAB_ONLY",
+      "classes": {
+        "Early_blight": 2000,
+        "healthy": 304,
+        "Late_blight": 2000,
+        "potato_late_blight": 1
+      }
+    },
+    "coffee": {
+      "crop_name": "Coffee",
+      "crop_name_vi": "Cà phê",
+      "scientific_name": "Coffea canephora / arabica",
+      "total_images": 1,
+      "unique_sha256_images": 1,
+      "duplicate_copies": 0,
+      "classes_detected_local": 1,
+      "expected_specialist_classes": 7,
+      "safetensors_head_dimension": 7,
+      "ground_truth_source": "Vietnam Field Collection (Cư M'gar, Đắk Lắk)",
+      "field_images_count": 1,
+      "usable_independent_test": 1,
+      "status": "INSUFFICIENT_VALIDATION_DATA",
+      "classes": {
+        "Hemileia_vastatrix_Rust": 1
+      }
+    },
+    "black_pepper": {
+      "crop_name": "Black Pepper",
+      "crop_name_vi": "Hồ tiêu",
+      "scientific_name": "Piper nigrum",
+      "total_images": 0,
+      "unique_sha256_images": 0,
+      "duplicate_copies": 0,
+      "classes_detected_local": 0,
+      "expected_specialist_classes": 3,
+      "safetensors_head_dimension": 3,
+      "ground_truth_source": "None on disk (LeafNet benchmark cited)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "BLOCKED_NO_DATA",
+      "classes": {}
+    },
+    "rice": {
+      "crop_name": "Rice",
+      "crop_name_vi": "Lúa",
+      "scientific_name": "Oryza sativa",
+      "total_images": 0,
+      "unique_sha256_images": 0,
+      "duplicate_copies": 0,
+      "classes_detected_local": 0,
+      "expected_specialist_classes": 14,
+      "safetensors_head_dimension": 14,
+      "ground_truth_source": "None on disk (LeafNet benchmark cited)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "BLOCKED_NO_DATA",
+      "classes": {}
+    },
+    "maize": {
+      "crop_name": "Maize",
+      "crop_name_vi": "Ngô",
+      "scientific_name": "Zea mays",
+      "total_images": 0,
+      "unique_sha256_images": 0,
+      "duplicate_copies": 0,
+      "classes_detected_local": 0,
+      "expected_specialist_classes": 11,
+      "safetensors_head_dimension": 11,
+      "ground_truth_source": "None on disk (LeafNet benchmark cited)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "BLOCKED_NO_DATA",
+      "classes": {}
+    },
+    "durian": {
+      "crop_name": "Durian",
+      "crop_name_vi": "Sầu riêng",
+      "scientific_name": "Durio zibethinus",
+      "total_images": 0,
+      "unique_sha256_images": 0,
+      "duplicate_copies": 0,
+      "classes_detected_local": 0,
+      "expected_specialist_classes": 0,
+      "safetensors_head_dimension": null,
+      "ground_truth_source": "None (Unsupported Crop)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "BLOCKED_NO_DATA",
+      "classes": {}
+    },
+    "chili": {
+      "crop_name": "Chili",
+      "crop_name_vi": "Ớt cay / ớt chỉ thiên",
+      "scientific_name": "Capsicum frutescens / annuum",
+      "total_images": 0,
+      "unique_sha256_images": 0,
+      "duplicate_copies": 0,
+      "classes_detected_local": 0,
+      "expected_specialist_classes": 0,
+      "safetensors_head_dimension": null,
+      "ground_truth_source": "None (Unsupported Crop)",
+      "field_images_count": 0,
+      "usable_independent_test": 0,
+      "status": "BLOCKED_NO_DATA",
+      "classes": {}
+    }
+  },
+  "corrupt_records": [
+    {
+      "rel_path": "test_fixtures_colab/corrupted_sample.jpg",
+      "abs_path": "D:\\leaf-diseases-detector-main\\test_fixtures_colab\\corrupted_sample.jpg",
+      "file_size": 42,
+      "sha256": "6a13e338d46890c363dcac5a612038151cdcba03a19d2bf17fe57e48dee68d43",
+      "dhash": null,
+      "is_corrupt": true,
+      "error": "Image corrupt: cannot identify image file 'D:\\\\leaf-diseases-detector-main\\\\test_fixtures_colab\\\\corrupted_sample.jpg'",
+      "width": 0,
+      "height": 0,
+      "format": null,
+      "inferred_crop": "non_leaf_or_corrupt",
+      "inferred_class": "corrupted_sample",
+      "source": "Colab_Fixture_Adversarial"
+    }
+  ],
+  "exact_duplicates_sample": [
+    {
+      "sha256": "a3ff41a119c785e4e37683880c47456ae2a4c27f37538072a08f2103dde2108d",
+      "count": 5,
+      "paths": [
+        "data/organized/Pepper/Bell_Bacterial_Spot/0022d6b7-d47c-4ee2-ae9a-392a53f48647___JR_B.Spot 8964.JPG",
+        "data/organized/Pepper/Pepper__bell___Bacterial_spot/0022d6b7-d47c-4ee2-ae9a-392a53f48647___JR_B.Spot 8964.JPG",
+        "data/organized/PlantVillage/Pepper__bell___Bacterial_spot/0022d6b7-d47c-4ee2-ae9a-392a53f48647___JR_B.Spot 8964.JPG",
+        "test_fixtures_colab/pepper_bacterial_spot.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+2026-11-20 00:49:56,337 [INFO] Initialized ModelLifecycleManager: max_cached=1, idle_timeout=120.0s, max_rss=2800.0MB, auto_unload=True, preload=False
+2026-11-20 00:49:56,337 [INFO] Model lifecycle cleanup loop started (interval: 10.0s)
+2026-11-20 00:49:56,358 [WARNING] Ignoring unconfigured model directory: D:\leaf-diseases-detector-main\models\Crop
+2026-11-20 00:49:56,390 [INFO] Discovered 51 valid models in D:\leaf-diseases-detector-main\models (Device: cpu)
+2026-11-20 00:49:56,903 [WARNING] Firebase service credentials not configured. Firebase Auth running in development-compatible mode. Set FIREBASE_CREDENTIALS_PATH to enable production ID token verification.
+2026-11-20 00:49:56,930 [INFO] Gari AI Lab configuration validated successfully: env=development, debug=False, dev_bypass=False
+test_corrupted_image_returns_400 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_corrupted_image_returns_400)
+Corrupted image bytes must return HTTP 400. ... 2026-11-20 00:49:57,403 [INFO] [DIAGNOSE_REQ] req_id=b16fdbd6515b file_size_kb=0.0 user_type=guest endpoint=/api/predict
+<frozen importlib._bootstrap_external>:784: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42B2FAC50>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+D:\leaf-diseases-detector-main\.venv\Lib\site-packages\fastapi\routing.py:372: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+  return await dependant.call(**values)
+2026-11-20 00:49:57,529 [INFO] [b16fdbd6515b] POST /api/predict -> HTTP 400 (136.75ms)
+2026-11-20 00:49:57,530 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 400 Bad Request"
+ok
+test_empty_image_payload_returns_400 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_empty_image_payload_returns_400)
+Missing or empty image file must return HTTP 400. ... 2026-11-20 00:49:57,539 [INFO] [52089a0c443d] POST /api/predict -> HTTP 400 (2.39ms)
+2026-11-20 00:49:57,540 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 400 Bad Request"
+ok
+test_health_check_returns_200 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_health_check_returns_200)
+Health check returns 200 with operational metrics. ... 2026-11-20 00:49:57,633 [INFO] [367723bcdb0f] GET /api/health -> HTTP 200 (86.71ms)
+2026-11-20 00:49:57,634 [INFO] HTTP Request: GET http://testserver/api/health "HTTP/1.1 200 OK"
+ok
+test_idempotency_conflict_returns_409 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_idempotency_conflict_returns_409)
+Concurrent in-progress request with identical key returns HTTP 409. ... 2026-11-20 00:49:57,653 [INFO] [DIAGNOSE_REQ] req_id=d1c16d5e824a file_size_kb=0.1 user_type=guest endpoint=/api/predict
+2026-11-20 00:49:57,654 [INFO] [d1c16d5e824a] POST /api/predict -> HTTP 409 (5.52ms)
+2026-11-20 00:49:57,655 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 409 Conflict"
+ok
+test_idempotency_payload_mismatch_returns_422 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_idempotency_payload_mismatch_returns_422)
+Reusing Idempotency-Key with different payload returns HTTP 422. ... 2026-11-20 00:49:57,664 [INFO] [DIAGNOSE_REQ] req_id=8307176c74c3 file_size_kb=0.1 user_type=guest endpoint=/api/predict
+2026-11-20 00:49:57,665 [INFO] [8307176c74c3] POST /api/predict -> HTTP 422 (2.48ms)
+2026-11-20 00:49:57,666 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 422 Unprocessable Content"
+C:\Program Files\Python313\Lib\asyncio\locks.py:168: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42B3FB5B0>
+  self._waiters = collections.deque()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Program Files\Python313\Lib\asyncio\locks.py:168: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42C4D5E40>
+  self._waiters = collections.deque()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_memory_saturation_returns_503 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_memory_saturation_returns_503)
+Simulated memory pressure > 2,600 MB must return HTTP 503. ... 2026-11-20 00:49:57,702 [INFO] [DIAGNOSE_REQ] req_id=40e1607a4b61 file_size_kb=0.1 user_type=guest endpoint=/api/predict
+2026-11-20 00:49:57,709 [WARNING] [ADMISSION_CONTROL] Elevated process RSS (2700.0 MB > 2600.0 MB). Attempting idle eviction...
+D:\leaf-diseases-detector-main\api_server.py:4940: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D40263C310>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+2026-11-20 00:49:57,889 [INFO] [40e1607a4b61] POST /api/predict -> HTTP 503 (188.64ms)
+2026-11-20 00:49:57,889 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 503 Service Unavailable"
+ok
+test_oversized_image_handling_returns_413 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_oversized_image_handling_returns_413)
+Oversized images (>15MB) must return HTTP 413 (Payload Too Large) per RFC 9110 ... 2026-11-20 00:49:57,946 [INFO] [DIAGNOSE_REQ] req_id=1151b9bb1e06 file_size_kb=16384.0 user_type=guest endpoint=/api/predict
+2026-11-20 00:49:57,946 [INFO] [1151b9bb1e06] POST /api/predict -> HTTP 413 (46.45ms)
+2026-11-20 00:49:57,947 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 413 Content Too Large"
+ok
+test_queue_saturation_returns_503 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_queue_saturation_returns_503)
+When inference queue depth exceeds limit, must return HTTP 503. ... 2026-11-20 00:49:57,957 [INFO] [DIAGNOSE_REQ] req_id=66506bbb5368 file_size_kb=0.1 user_type=guest endpoint=/api/predict
+2026-11-20 00:49:57,963 [WARNING] [QUEUE_SATURATED] Rejecting request: queue depth 0 >= 0
+2026-11-20 00:49:57,964 [INFO] [66506bbb5368] POST /api/predict -> HTTP 503 (8.24ms)
+2026-11-20 00:49:57,964 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 503 Service Unavailable"
+ok
+test_quota_exhausted_returns_429 (research.field_benchmark.tests.test_api_contract_regression.TestAPIContractRegression.test_quota_exhausted_returns_429)
+Exhausted user or guest diagnostic quota returns HTTP 429. ... 2026-11-20 00:49:57,972 [INFO] [DIAGNOSE_REQ] req_id=ccd5c472434d file_size_kb=0.1 user_type=guest endpoint=/api/predict
+2026-11-20 00:49:58,007 [INFO] [ccd5c472434d] POST /api/predict -> HTTP 429 (37.54ms)
+2026-11-20 00:49:58,009 [INFO] HTTP Request: POST http://testserver/api/predict "HTTP/1.1 429 Too Many Requests"
+ok
+test_filter_isolates_blind_test_set (research.field_benchmark.tests.test_blind_test_isolation.TestBlindTestIsolation.test_filter_isolates_blind_test_set) ... ok
+test_confusion_matrix_dimensions_and_counts (research.field_benchmark.tests.test_confusion_matrix.TestConfusionMatrix.test_confusion_matrix_dimensions_and_counts) ... ok
+test_clean_split_no_leakage (research.field_benchmark.tests.test_data_leakage.TestDataLeakage.test_clean_split_no_leakage) ... ok
+test_session_leakage_detected (research.field_benchmark.tests.test_data_leakage.TestDataLeakage.test_session_leakage_detected) ... ok
+test_specimen_leakage_detected (research.field_benchmark.tests.test_data_leakage.TestDataLeakage.test_specimen_leakage_detected) ... ok
+test_invalid_date_format (research.field_benchmark.tests.test_dataset_schema.TestDatasetSchema.test_invalid_date_format) ... ok
+test_invalid_image_id (research.field_benchmark.tests.test_dataset_schema.TestDatasetSchema.test_invalid_image_id) ... ok
+test_level_a_requires_verified_status (research.field_benchmark.tests.test_dataset_schema.TestDatasetSchema.test_level_a_requires_verified_status) ... ok
+test_serialization_roundtrip (research.field_benchmark.tests.test_dataset_schema.TestDatasetSchema.test_serialization_roundtrip) ... ok
+test_valid_metadata_passes (research.field_benchmark.tests.test_dataset_schema.TestDatasetSchema.test_valid_metadata_passes) ... ok
+test_duplicate_hashes_detected (research.field_benchmark.tests.test_duplicate_detection.TestDuplicateDetection.test_duplicate_hashes_detected) ... ok
+test_duplicate_image_ids_detected (research.field_benchmark.tests.test_duplicate_detection.TestDuplicateDetection.test_duplicate_image_ids_detected) ... ok
+test_empty_dataset_handling (research.field_benchmark.tests.test_duplicate_detection.TestDuplicateDetection.test_empty_dataset_handling) ... ok
+test_missing_metadata_tracking (research.field_benchmark.tests.test_duplicate_detection.TestDuplicateDetection.test_missing_metadata_tracking) ... ok
+test_perceptual_duplicate_candidate_screening (research.field_benchmark.tests.test_duplicate_detection.TestDuplicateDetection.test_perceptual_duplicate_candidate_screening) ... D:\leaf-diseases-detector-main\research\field_benchmark\analysis\leakage_detector.py:23: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  pixels = list(img.getdata())
+ok
+test_nonexistent_image_path (research.field_benchmark.tests.test_invalid_images.TestInvalidImages.test_nonexistent_image_path) ... ok
+test_zero_byte_empty_file (research.field_benchmark.tests.test_invalid_images.TestInvalidImages.test_zero_byte_empty_file) ... ok
+test_calibration_ece_and_brier (research.field_benchmark.tests.test_metric_calculation.TestMetricCalculation.test_calibration_ece_and_brier) ... <frozen importlib._bootstrap_external>:784: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42B2F9210>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen importlib._bootstrap_external>:784: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42B3FBA60>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen importlib._bootstrap_external>:784: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42B3FB6A0>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<frozen importlib._bootstrap_external>:784: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000001D42B3FBB50>
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_known_classification_metrics (research.field_benchmark.tests.test_metric_calculation.TestMetricCalculation.test_known_classification_metrics) ... ok
+test_perfect_classification_metrics (research.field_benchmark.tests.test_metric_calculation.TestMetricCalculation.test_perfect_classification_metrics) ... ok
+test_selective_risk_curve (research.field_benchmark.tests.test_metric_calculation.TestMetricCalculation.test_selective_risk_curve) ... ok
+test_empty_crop_species_rejected (research.field_benchmark.tests.test_missing_labels.TestMissingLabels.test_empty_crop_species_rejected) ... ok
+test_empty_disease_label_rejected (research.field_benchmark.tests.test_missing_labels.TestMissingLabels.test_empty_disease_label_rejected) ... ok
+test_unknown_condition_cannot_be_level_a (research.field_benchmark.tests.test_missing_labels.TestMissingLabels.test_unknown_condition_cannot_be_level_a) ... ok
+test_runner_produces_csv_and_jsonl_with_required_fields (research.field_benchmark.tests.test_prediction_logging.TestPredictionLogging.test_runner_produces_csv_and_jsonl_with_required_fields) ... 2026-11-20 00:49:58,077 [INFO] Initialized ModelLifecycleManager: max_cached=1, idle_timeout=120.0s, max_rss=2800.0MB, auto_unload=True, preload=False
+2026-11-20 00:49:58,078 [INFO] Model lifecycle cleanup loop started (interval: 10.0s)
+2026-11-20 00:49:58,095 [WARNING] Ignoring unconfigured model directory: D:\leaf-diseases-detector-main\models\Crop
+2026-11-20 00:49:58,132 [INFO] Discovered 51 valid models in D:\leaf-diseases-detector-main\models (Device: cpu)
+2026-11-20 00:49:58,146 [INFO] [INFERENCE_START] mode=manual crop_hint=Tomato input_dims=(224, 224)
+2026-11-20 00:49:58,148 [INFO] [LEAF_GATE] input_shape=(224, 224) | mean_lum=130.0 lap_var=0.0 color_std=56.1 | decision=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=130.0, lap=0.0, std=56.1)
+2026-11-20 00:49:58,149 [INFO] [INFERENCE_GATE_STOP] gate_status=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=130.0, lap=0.0, std=56.1) elapsed_ms=2.87
+2026-11-20 00:49:58,261 [INFO] [INFERENCE_START] mode=manual crop_hint=Tomato input_dims=(224, 224)
+2026-11-20 00:49:58,263 [INFO] [LEAF_GATE] input_shape=(224, 224) | mean_lum=140.0 lap_var=0.0 color_std=56.1 | decision=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=140.0, lap=0.0, std=56.1)
+2026-11-20 00:49:58,263 [INFO] [INFERENCE_GATE_STOP] gate_status=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=140.0, lap=0.0, std=56.1) elapsed_ms=2.13
+ok
+test_consecutive_runs_yield_identical_metrics (research.field_benchmark.tests.test_reproducibility.TestReproducibility.test_consecutive_runs_yield_identical_metrics) ... 2026-11-20 00:49:58,405 [INFO] Initialized ModelLifecycleManager: max_cached=1, idle_timeout=120.0s, max_rss=2800.0MB, auto_unload=True, preload=False
+2026-11-20 00:49:58,406 [INFO] Model lifecycle cleanup loop started (interval: 10.0s)
+2026-11-20 00:49:58,426 [WARNING] Ignoring unconfigured model directory: D:\leaf-diseases-detector-main\models\Crop
+2026-11-20 00:49:58,458 [INFO] Discovered 51 valid models in D:\leaf-diseases-detector-main\models (Device: cpu)
+2026-11-20 00:49:58,478 [INFO] [INFERENCE_START] mode=manual crop_hint=Tomato input_dims=(224, 224)
+2026-11-20 00:49:58,479 [INFO] [LEAF_GATE] input_shape=(224, 224) | mean_lum=130.0 lap_var=0.0 color_std=56.1 | decision=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=130.0, lap=0.0, std=56.1)
+2026-11-20 00:49:58,479 [INFO] [INFERENCE_GATE_STOP] gate_status=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=130.0, lap=0.0, std=56.1) elapsed_ms=2.16
+2026-11-20 00:49:58,583 [INFO] [INFERENCE_START] mode=manual crop_hint=Tomato input_dims=(224, 224)
+2026-11-20 00:49:58,584 [INFO] [LEAF_GATE] input_shape=(224, 224) | mean_lum=140.0 lap_var=0.0 color_std=56.1 | decision=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=140.0, lap=0.0, std=56.1)
+2026-11-20 00:49:58,584 [INFO] [INFERENCE_GATE_STOP] gate_status=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=140.0, lap=0.0, std=56.1) elapsed_ms=2.20
+2026-11-20 00:49:58,697 [INFO] [INFERENCE_START] mode=manual crop_hint=Tomato input_dims=(224, 224)
+2026-11-20 00:49:58,698 [INFO] [LEAF_GATE] input_shape=(224, 224) | mean_lum=130.0 lap_var=0.0 color_std=56.1 | decision=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=130.0, lap=0.0, std=56.1)
+2026-11-20 00:49:58,698 [INFO] [INFERENCE_GATE_STOP] gate_status=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=130.0, lap=0.0, std=56.1) elapsed_ms=2.10
+2026-11-20 00:49:58,807 [INFO] [INFERENCE_START] mode=manual crop_hint=Tomato input_dims=(224, 224)
+2026-11-20 00:49:58,809 [INFO] [LEAF_GATE] input_shape=(224, 224) | mean_lum=140.0 lap_var=0.0 color_std=56.1 | decision=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=140.0, lap=0.0, std=56.1)
+2026-11-20 00:49:58,809 [INFO] [INFERENCE_GATE_STOP] gate_status=IMAGE_QUALITY_LOW score=0.000 rule=optical_quality_low (lum=140.0, lap=0.0, std=56.1) elapsed_ms=2.53
+ok
+test_supported_crop_case_insensitive (research.field_benchmark.tests.test_unsupported_crop.TestUnsupportedCrop.test_supported_crop_case_insensitive) ... ok
+test_unsupported_crop_rejected_early (research.field_benchmark.tests.test_unsupported_crop.TestUnsupportedCrop.test_unsupported_crop_rejected_early) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 1.553s
+
+OK

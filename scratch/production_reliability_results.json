@@ -1,0 +1,214 @@
+{
+  "timestamp": "2026-11-19 14:32:18",
+  "target": "https://gari-team.vercel.app",
+  "test_1_malformed": [
+    {
+      "name": "Empty Image Payload",
+      "status": 400,
+      "passed": true,
+      "body": "{\"detail\":\"Vui lòng tải lên file hình ảnh (field: 'image' hoặc 'file').\"}"
+    },
+    {
+      "name": "Corrupt Binary File",
+      "status": 400,
+      "passed": true,
+      "body": "{\"detail\":\"Định dạng hình ảnh không hợp lệ. Vui lòng tải lên file JPEG, PNG hoặc WEBP.\"}"
+    },
+    {
+      "name": "Plain Text pretending to be JPEG",
+      "status": 400,
+      "passed": true,
+      "body": "{\"detail\":\"Định dạng hình ảnh không hợp lệ. Vui lòng tải lên file JPEG, PNG hoặc WEBP.\"}"
+    }
+  ],
+  "test_2_non_leaf_gate": {
+    "passed": true,
+    "status_code": 200,
+    "data": {
+      "success": false,
+      "status": "not_a_leaf",
+      "diagnosis_status": "rejected_invalid_image",
+      "validation": {
+        "status": "NOT_A_LEAF",
+        "score": 0.02,
+        "message_vi": "Ảnh này không có lá cây phù hợp để chẩn đoán. Hãy tải ảnh chụp một chiếc lá."
+      },
+      "action_guidance": {
+        "status": "invalid_image",
+        "is_verified": false,
+        "status_label_vi": "Ảnh không hợp lệ",
+        "guidance_notice": "Ảnh chưa đạt tiêu chuẩn để đưa ra hướng dẫn hành động cụ thể.",
+        "retake_instructions": [
+          "Chụp lại ảnh một chiếc lá cây rõ nét, đủ ánh sáng tự nhiên.",
+          "Đặt lá phẳng trong khung hình, tránh rung tay hoặc chụp quá xa (cách 15-30cm).",
+          "Tránh chụp bóng râm tối hoặc ánh sáng chói lóa trực tiếp."
+        ],
+        "immediate_actions": [
+          "Không can thiệp thuốc bảo vệ thực vật khi chưa có kết quả kiểm tra hợp lệ."
+        ],
+        "observation_signs": [],
+        "expert_consultation_triggers": [
+          "Tham khảo cán bộ khuyến nông địa phương nếu toàn ruộng xuất hiện triệu chứng bất thường."
+        ],
+        "chemical_advisory": "Không áp dụng hóa chất khi chưa có kết quả kiểm tra hợp lệ.",
+        "source_references": null,
+        "retake_tips": [
+          "Chụp lại ảnh một chiếc lá cây rõ nét, đủ ánh sáng tự nhiên.",
+          "Đặt lá phẳng trong khung hình, tránh rung tay hoặc chụp quá xa (cách 15-30cm).",
+          "Tránh chụp bóng râm tối hoặc ánh sáng chói lóa trực tiếp."
+        ],
+        "immediate_low_risk_actions": [
+          "Không can thiệp thuốc bảo vệ thực vật khi chưa có kết quả kiểm tra hợp lệ."
+        ],
+        "when_to_ask_expert": [
+          "Tham khảo cán bộ khuyến nông địa phương nếu toàn ruộng xuất hiện triệu chứng bất thường."
+        ],
+        "sources": [],
+        "verified": false,
+        "notice": "Ảnh chưa đạt tiêu chuẩn để đưa ra hướng dẫn hành động cụ thể."
+      },
+      "quota": {
+        "is_vip": false,
+        "is_unlimited": false,
+        "plan_id": "guest",
+        "plan_name": "Dùng Thử Nhanh (Guest Trial)",
+        "quota_limit": 5,
+        "quota_limit_display": "5",
+        "used_count": 1,
+        "remaining": 4,
+        "remaining_display": "4",
+        "cycle_end": "2026-11-20 07:31:03",
+        "cycle_end_formatted": "14:31 ngày 20/11/2026",
+        "resets_in_human": "23 giờ 59 phút",
+        "message_vi": "Bạn còn 4/5 lượt phân loại miễn phí. Làm mới sau 23 giờ 59 phút (14:31 ngày 20/11/2026).",
+        "exhausted_message_vi": null,
+        "can_classify": true,
+        "entitlement": {
+          "source": "guest_tier",
+          "allowed_models": [
+            "standard_global",
+            "crop_specific"
+          ],
+          "has_vip_models": false,
+          "has_api_access": false,
+          "subscription_status": "trial"
+        },
+        "config": {
+          "free_tier_quota": 5,
+          "refresh_period_hours": 24
+        }
+      },
+      "quota_deducted": false,
+      "quota_notice": "Lượt phân loại của bạn được giữ nguyên (không bị trừ).",
+      "mode": "auto_standard",
+      "crop_id": null,
+      "crop_name_vi": null,
+      "disease_id": null,
+      "disease_name_vi": null,
+      "model_id": null,
+      "confidence": 0.0,
+      "confidence_percent": 0.0,
+      "image_url": null,
+      "inference_time_ms": 11.44,
+      "warning": "Ảnh này không có lá cây phù hợp để chẩn đoán. Hãy tải ảnh chụp một chiếc lá.",
+      "message": "Ảnh này không có lá cây phù hợp để chẩn đoán. Hãy tải ảnh chụp một chiếc lá.",
+      "quality_metrics": {
+        "width": 300.0,
+        "height": 300.0,
+        "mean_lum": 104.34,
+        "color_std": 73.01,
+        "lap_var": 757.1,
+        "green_ratio": 0.0,
+        "yellow_ratio": 0.0,
+        "brown_ratio": 0.0,
+        "botanical_ratio": 0.0,
+        "skin_ratio": 0.0,
+        "blue_ratio": 0.5511,
+        "mean_exg": -144.26,
+        "botanical_tissue_ratio": 0.0,
+        "blue_dominance_ratio": 0.5511,
+        "skin_like_ratio": 0.0
+      },
+      "idempotent_replay": true,
+      "idempotency_key": "guest_13.214.131.111:auto:auto:c3d3e6808ddc1836",
+      "fencing_token": 1
+    }
+  },
+  "test_3_unsupported_crop": {
+    "passed": true,
+    "status_code": 503,
+    "body": "{\"detail\":\"Mô hình AI chẩn đoán cho cây trồng 'dragonfruit_unsupported' hiện không khả dụng trên máy chủ.\"}"
+  },
+  "test_4_concurrency": {
+    "passed": true,
+    "total_time_ms": 3731.16,
+    "avg_latency_ms": 3063.408,
+    "results": [
+      {
+        "idx": 1,
+        "status": 200,
+        "duration_ms": 2649.43,
+        "crop": {
+          "id": "tomato",
+          "name_vi": "Cà chua",
+          "full_name": ""
+        },
+        "disease": "Bệnh đốm vi khuẩn",
+        "confidence": 94.58
+      },
+      {
+        "idx": 2,
+        "status": 200,
+        "duration_ms": 3730.39,
+        "crop": {
+          "id": "tomato",
+          "name_vi": "Cà chua",
+          "full_name": ""
+        },
+        "disease": "Bệnh đốm vi khuẩn",
+        "confidence": 94.99
+      },
+      {
+        "idx": 3,
+        "status": 200,
+        "duration_ms": 3111.68,
+        "crop": {
+          "id": "tomato",
+          "name_vi": "Cà chua",
+          "full_name": ""
+        },
+        "disease": "Bệnh đốm vi khuẩn",
+        "confidence": 95.26
+      },
+      {
+        "idx": 4,
+        "status": 200,
+        "duration_ms": 2961.19,
+        "crop": {
+          "id": "tomato",
+          "name_vi": "Cà chua",
+          "full_name": ""
+        },
+        "disease": "Bệnh đốm vi khuẩn",
+        "confidence": 95.44
+      },
+      {
+        "idx": 5,
+        "status": 200,
+        "duration_ms": 2864.35,
+        "crop": {
+          "id": "tomato",
+          "name_vi": "Cà chua",
+          "full_name": ""
+        },
+        "disease": "Bệnh đốm vi khuẩn",
+        "confidence": 94.88
+      }
+    ]
+  },
+  "test_5_vip_protection": {
+    "passed": false,
+    "status_code": 429,
+    "detail": "{\"success\":false,\"status\":\"quota_exhausted\",\"quota\":{\"is_vip\":false,\"is_unlimited\":false,\"plan_id\":\"guest\",\"plan_name\":\""
+  }
+}

@@ -1,0 +1,591 @@
+[
+  {
+    "name": ".cache",
+    "size_mb": 0.01,
+    "arch": "unknown",
+    "safetensors": 0,
+    "pth": 0,
+    "onnx": 0,
+    "configs": []
+  },
+  {
+    "name": "Apple",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Apricot",
+    "size_mb": 94.36,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Banana",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Betel",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Bitter_gourd",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Black_Pepper",
+    "size_mb": 94.36,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Bottle_gourd",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Brinjal",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Cashew",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Cassava",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Cherry",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Chrysanthemum",
+    "size_mb": 94.36,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Citrus",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Coconut",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Coffee",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Crop",
+    "size_mb": 21.21,
+    "arch": "ViTForImageClassification",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json",
+      "preprocessor_config.json"
+    ]
+  },
+  {
+    "name": "Cucumber",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Cucurbit",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Custard_apple",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "detectors",
+    "size_mb": 188.8,
+    "arch": "unknown",
+    "safetensors": 2,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json",
+      "config.json"
+    ]
+  },
+  {
+    "name": "Fig",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Grape",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Guava",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "kaggle_simple",
+    "size_mb": 0.15,
+    "arch": "unknown",
+    "safetensors": 0,
+    "pth": 0,
+    "onnx": 0,
+    "configs": []
+  },
+  {
+    "name": "kaggle_trained",
+    "size_mb": 0.0,
+    "arch": "unknown",
+    "safetensors": 0,
+    "pth": 0,
+    "onnx": 0,
+    "configs": []
+  },
+  {
+    "name": "Loquat",
+    "size_mb": 94.36,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Maize",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Mango",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Model tong",
+    "size_mb": 327.44,
+    "arch": "ViTForImageClassification",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json",
+      "preprocessor_config.json"
+    ]
+  },
+  {
+    "name": "Model tong 2 (vip)",
+    "size_mb": 371.78,
+    "arch": "ViTForImageClassification",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json",
+      "preprocessor_config.json"
+    ]
+  },
+  {
+    "name": "model tong 3",
+    "size_mb": 77.67,
+    "arch": "RTDetrV2ForObjectDetection",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "baseline_validation_metrics.json",
+      "best_validation_metrics.json",
+      "class_mapping.json",
+      "cleaning_summary.json",
+      "config.json",
+      "inference_config.json",
+      "preprocessor_config.json",
+      "random_test_sample.json",
+      "test_metrics.json",
+      "training_summary.json"
+    ]
+  },
+  {
+    "name": "model tong 4 (vip)",
+    "size_mb": 191.82,
+    "arch": "Dinov2ForImageClassification",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 2,
+    "configs": [
+      "config.json",
+      "preprocessor_config.json"
+    ]
+  },
+  {
+    "name": "Model tong 5",
+    "size_mb": 21.88,
+    "arch": "v8",
+    "safetensors": 0,
+    "pth": 1,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Mulberry",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "okra",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Papaya",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Peach",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Pear",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "pomrgranet",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Potato",
+    "size_mb": 94.36,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Rice",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Ridge_gourd",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Rose",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Snake_gourd",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Soybean",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Strawberry",
+    "size_mb": 94.36,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Sugarcane",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Tea",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Th\u01b0 mu\u0323c m\u01a1\u0301i",
+    "size_mb": 0.0,
+    "arch": "unknown",
+    "safetensors": 0,
+    "pth": 0,
+    "onnx": 0,
+    "configs": []
+  },
+  {
+    "name": "Tomato",
+    "size_mb": 94.38,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Walnut",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  },
+  {
+    "name": "Watermelon",
+    "size_mb": 94.37,
+    "arch": "unknown",
+    "safetensors": 1,
+    "pth": 0,
+    "onnx": 0,
+    "configs": [
+      "config.json"
+    ]
+  }
+]

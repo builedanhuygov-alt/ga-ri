@@ -1,0 +1,40 @@
+{
+  "benchmark_name": "Gari Scientific Field Benchmark",
+  "version": "1.0.0",
+  "evaluation_device": "cpu",
+  "single_active_model": true,
+  "confidence_threshold": 0.5,
+  "high_confidence_error_threshold": 0.85,
+  "ece_bins": 10,
+  "priority_crops": [
+    "Coffee",
+    "Pepper",
+    "Rice",
+    "Durian",
+    "Tomato",
+    "Chili",
+    "Corn"
+  ],
+  "splits": [
+    "Development",
+    "Validation",
+    "Blind_Test"
+  ],
+  "label_quality_levels": [
+    "Level_A",
+    "Level_B",
+    "Level_C"
+  ],
+  "primary_ground_truth_level": "Level_A",
+  "data_leakage_enforcement": {
+    "zero_tolerance_image_duplicates": true,
+    "zero_tolerance_specimen_leakage": true,
+    "zero_tolerance_session_leakage": true,
+    "warning_location_overlap": true
+  },
+  "runtime_limits": {
+    "max_rss_mb": 2600.0,
+    "timeout_seconds": 25.0,
+    "max_payload_mb": 20.0
+  }
+}

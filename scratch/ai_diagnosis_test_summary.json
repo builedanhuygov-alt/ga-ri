@@ -1,0 +1,16 @@
+{
+  "target": "https://gari-team-oyb7usoqr-bui11.vercel.app",
+  "timestamp": 1794763852.075559,
+  "checks": {
+    "gateway_health": "PASSED",
+    "auth_ready": "PASSED",
+    "real_leaf_inference": {
+      "status": "PASSED",
+      "crop": "Cà chua",
+      "disease": "Chưa có bản dịch tiếng Việt cho nhãn này.",
+      "score": "Độ phù hợp lá: 95.0%"
+    },
+    "leaf_gate_safety": "PASSED",
+    "mobile_diagnose": "PASSED"
+  }
+}

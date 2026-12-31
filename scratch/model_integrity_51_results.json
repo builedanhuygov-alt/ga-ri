@@ -1,0 +1,2027 @@
+{
+  "timestamp": "2026-11-19 14:30:22",
+  "total_models": 51,
+  "passed_count": 51,
+  "failed_count": 0,
+  "gradcam_supported_count": 49,
+  "baseline_rss_mb": 348.61,
+  "final_rss_mb": 982.62,
+  "models": [
+    {
+      "index": 1,
+      "crop_id": "Apple",
+      "canonical_name": "Táo tây",
+      "english_name": "Apple",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Apple_Scab_rust",
+        "Apple___gray_spot",
+        "Apple___scab",
+        "Brown_spot",
+        "alternaria_leaf_spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 710.17,
+      "inference_time_ms": 131.05,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 323.75,
+      "memory_delta_mb": 281.15,
+      "top_prediction": "healthy",
+      "top_confidence": 90.16,
+      "error": null
+    },
+    {
+      "index": 2,
+      "crop_id": "Apricot",
+      "canonical_name": "Mơ tây",
+      "english_name": "Apricot",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 3,
+      "classes_sample": [
+        "Blight",
+        "Healthy",
+        "Shot_hole"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.36,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 781.49,
+      "inference_time_ms": 124.38,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 266.04,
+      "memory_delta_mb": 196.23,
+      "top_prediction": "Healthy",
+      "top_confidence": 90.76,
+      "error": null
+    },
+    {
+      "index": 3,
+      "crop_id": "Banana",
+      "canonical_name": "Chuối",
+      "english_name": "Banana",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 10,
+      "classes_sample": [
+        "Augmented Banana Bract Mosaic Virus Disease",
+        "Augmented Banana Healthy Leaf",
+        "Augmented Banana Insect Pest Disease",
+        "Augmented Banana Moko Disease",
+        "Augmented Banana Yellow Sigatoka Disease"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 699.31,
+      "inference_time_ms": 124.62,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 246.74,
+      "memory_delta_mb": 29.0,
+      "top_prediction": "Banana_cordana_spot",
+      "top_confidence": 56.45,
+      "error": null
+    },
+    {
+      "index": 4,
+      "crop_id": "Betel",
+      "canonical_name": "Trầu không",
+      "english_name": "Betel",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Bacterial_leaf_disease",
+        "Dried_leaf",
+        "Fungal_brown_spot",
+        "Healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 690.78,
+      "inference_time_ms": 116.27,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 246.46,
+      "memory_delta_mb": -50.34,
+      "top_prediction": "Dried_leaf",
+      "top_confidence": 92.89,
+      "error": null
+    },
+    {
+      "index": 5,
+      "crop_id": "Bitter_gourd",
+      "canonical_name": "Mướp đắng (Khổ qua)",
+      "english_name": "Bitter_gourd",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 5,
+      "classes_sample": [
+        "Downy_mildew",
+        "Fusarium_wilt",
+        "Healthy",
+        "Mosaic_virus",
+        "Nutrient_deficiency"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 743.91,
+      "inference_time_ms": 141.7,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 244.3,
+      "memory_delta_mb": -69.02,
+      "top_prediction": "Healthy",
+      "top_confidence": 76.29,
+      "error": null
+    },
+    {
+      "index": 6,
+      "crop_id": "Black_Pepper",
+      "canonical_name": "Hồ tiêu",
+      "english_name": "Black_Pepper",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 3,
+      "classes_sample": [
+        "Healthy",
+        "leaf_blight",
+        "yellow_mottle_virus"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.36,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 756.9,
+      "inference_time_ms": 138.96,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 255.83,
+      "memory_delta_mb": -92.43,
+      "top_prediction": "Healthy",
+      "top_confidence": 76.22,
+      "error": null
+    },
+    {
+      "index": 7,
+      "crop_id": "Bottle_gourd",
+      "canonical_name": "Bầu sao (Bầu nậm)",
+      "english_name": "Bottle_gourd",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 6,
+      "classes_sample": [
+        "Alternaria_leaf_blight",
+        "Anthracnose",
+        "Downy_mildew",
+        "Healthy",
+        "Mosaic_virus"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 712.78,
+      "inference_time_ms": 127.45,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 260.4,
+      "memory_delta_mb": 216.7,
+      "top_prediction": "Healthy",
+      "top_confidence": 72.06,
+      "error": null
+    },
+    {
+      "index": 8,
+      "crop_id": "Brinjal",
+      "canonical_name": "Cà tím",
+      "english_name": "Brinjal",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Eggplant begomovirus",
+        "Eggplant verticillium wilt",
+        "Nutrient deficiency",
+        "eggplant__FB",
+        "eggplant__MIT_EB"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 794.45,
+      "inference_time_ms": 122.01,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 254.21,
+      "memory_delta_mb": -59.1,
+      "top_prediction": "eggplant__FB",
+      "top_confidence": 85.72,
+      "error": null
+    },
+    {
+      "index": 9,
+      "crop_id": "Cashew",
+      "canonical_name": "Điều (Đào lộn hột)",
+      "english_name": "Cashew",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 5,
+      "classes_sample": [
+        "Cashew_anthracnose",
+        "Cashew_gumosis",
+        "Cashew_healthy",
+        "Cashew_leaf_miner",
+        "Cashew_red_rust"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 740.01,
+      "inference_time_ms": 118.01,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 252.49,
+      "memory_delta_mb": 27.67,
+      "top_prediction": "Cashew_anthracnose",
+      "top_confidence": 87.87,
+      "error": null
+    },
+    {
+      "index": 10,
+      "crop_id": "Cassava",
+      "canonical_name": "Sắn (Khoai mì)",
+      "english_name": "Cassava",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 5,
+      "classes_sample": [
+        "Healthy",
+        "bacterial_blight",
+        "brown_spot",
+        "green_mite",
+        "mosaic_virus"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 722.36,
+      "inference_time_ms": 131.91,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 250.43,
+      "memory_delta_mb": -145.16,
+      "top_prediction": "Healthy",
+      "top_confidence": 59.97,
+      "error": null
+    },
+    {
+      "index": 11,
+      "crop_id": "Cherry",
+      "canonical_name": "Anh đào (Cherry)",
+      "english_name": "Cherry",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 6,
+      "classes_sample": [
+        "Cherry_Leaf_Scorch",
+        "Cherry___healthy",
+        "Cherry___powdery_mildew",
+        "Cherry_brown_spot",
+        "Cherry_purple_spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 703.11,
+      "inference_time_ms": 135.29,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 263.89,
+      "memory_delta_mb": 169.53,
+      "top_prediction": "Cherry___healthy",
+      "top_confidence": 82.54,
+      "error": null
+    },
+    {
+      "index": 12,
+      "crop_id": "Chrysanthemum",
+      "canonical_name": "Hoa cúc",
+      "english_name": "Chrysanthemum",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 3,
+      "classes_sample": [
+        "Bacterial_leaf_spot",
+        "Healthy",
+        "Septoria_leaf_spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.36,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 666.46,
+      "inference_time_ms": 130.9,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 254.02,
+      "memory_delta_mb": -208.75,
+      "top_prediction": "Bacterial_leaf_spot",
+      "top_confidence": 48.32,
+      "error": null
+    },
+    {
+      "index": 13,
+      "crop_id": "Citrus",
+      "canonical_name": "Cây có múi (Cam, Chanh, Bưởi)",
+      "english_name": "Citrus",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Bacterial_blight",
+        "Black_spot",
+        "Canker",
+        "Dry_leaf",
+        "Healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 737.14,
+      "inference_time_ms": 130.91,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 274.05,
+      "memory_delta_mb": 184.96,
+      "top_prediction": "Healthy",
+      "top_confidence": 70.31,
+      "error": null
+    },
+    {
+      "index": 14,
+      "crop_id": "Coconut",
+      "canonical_name": "Dừa",
+      "english_name": "Coconut",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 11,
+      "classes_sample": [
+        "Bud Root Dropping",
+        "Bud Rot",
+        "CCI_Caterpillars",
+        "CCI_Leaflets",
+        "Gray Leaf Spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 740.24,
+      "inference_time_ms": 151.87,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 239.44,
+      "memory_delta_mb": -173.36,
+      "top_prediction": "Leaf Rot",
+      "top_confidence": 31.98,
+      "error": null
+    },
+    {
+      "index": 15,
+      "crop_id": "Coffee",
+      "canonical_name": "Cà phê",
+      "english_name": "Coffee",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 7,
+      "classes_sample": [
+        "Berry_blotch",
+        "Cercospora_brown_eye_spot",
+        "Healthy",
+        "Leaf_miner",
+        "Phoma"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 733.81,
+      "inference_time_ms": 146.11,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 269.67,
+      "memory_delta_mb": 13.37,
+      "top_prediction": "Healthy",
+      "top_confidence": 71.37,
+      "error": null
+    },
+    {
+      "index": 16,
+      "crop_id": "Cucumber",
+      "canonical_name": "Dưa chuột (Dưa leo)",
+      "english_name": "Cucumber",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Angular_leaf_spot",
+        "Anthracnose",
+        "Bacterial_wilt",
+        "Downy_mildew",
+        "Gummy_stem_blight"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 730.05,
+      "inference_time_ms": 140.32,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 241.37,
+      "memory_delta_mb": -8.5,
+      "top_prediction": "Nutrient_deficiency",
+      "top_confidence": 41.06,
+      "error": null
+    },
+    {
+      "index": 17,
+      "crop_id": "Cucurbit",
+      "canonical_name": "Họ bầu bí (Bí ngô, Dưa)",
+      "english_name": "Cucurbit",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Downy_mildew",
+        "Healthy",
+        "Leaf_curl",
+        "Mosaic_virus"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 710.04,
+      "inference_time_ms": 121.23,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 263.78,
+      "memory_delta_mb": 199.21,
+      "top_prediction": "Downy_mildew",
+      "top_confidence": 81.26,
+      "error": null
+    },
+    {
+      "index": 18,
+      "crop_id": "Custard_apple",
+      "canonical_name": "Mãng cầu ta (Na)",
+      "english_name": "Custard_apple",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Athracnose",
+        "Blank Canker",
+        "Custard_apple Healthy",
+        "Custurd_apple Stressed",
+        "Diplodia Rot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 746.73,
+      "inference_time_ms": 138.25,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 250.75,
+      "memory_delta_mb": -220.2,
+      "top_prediction": "Leaf spot on Leaves",
+      "top_confidence": 82.27,
+      "error": null
+    },
+    {
+      "index": 19,
+      "crop_id": "Fig",
+      "canonical_name": "Quả sung (Vả tây)",
+      "english_name": "Fig",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Blight",
+        "Brown_spot",
+        "Healthy",
+        "Rust"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 702.88,
+      "inference_time_ms": 160.91,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 266.93,
+      "memory_delta_mb": -26.12,
+      "top_prediction": "Healthy",
+      "top_confidence": 82.89,
+      "error": null
+    },
+    {
+      "index": 20,
+      "crop_id": "Grape",
+      "canonical_name": "Nho",
+      "english_name": "Grape",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 11,
+      "classes_sample": [
+        "Anthracnose",
+        "Bacterial_rot",
+        "Black_rot",
+        "Brown_spot",
+        "Downy_mildew"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 727.02,
+      "inference_time_ms": 120.15,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 264.64,
+      "memory_delta_mb": 228.25,
+      "top_prediction": "Healthy",
+      "top_confidence": 38.26,
+      "error": null
+    },
+    {
+      "index": 21,
+      "crop_id": "Guava",
+      "canonical_name": "Ổi",
+      "english_name": "Guava",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 6,
+      "classes_sample": [
+        "Guava Healthy",
+        "Guava_Rust_leaf_spot",
+        "Tea_Mosquito_Bug_Thrips",
+        "anthracnose",
+        "multiple"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 706.5,
+      "inference_time_ms": 122.24,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 297.26,
+      "memory_delta_mb": -44.32,
+      "top_prediction": "Guava Healthy",
+      "top_confidence": 37.14,
+      "error": null
+    },
+    {
+      "index": 22,
+      "crop_id": "Loquat",
+      "canonical_name": "Sơn tra (Tỳ bà)",
+      "english_name": "Loquat",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 2,
+      "classes_sample": [
+        "Healthy",
+        "Leaf_spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.36,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 724.19,
+      "inference_time_ms": 153.71,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 273.75,
+      "memory_delta_mb": 7.92,
+      "top_prediction": "Leaf_spot",
+      "top_confidence": 59.22,
+      "error": null
+    },
+    {
+      "index": 23,
+      "crop_id": "Maize",
+      "canonical_name": "Ngô (Bắp)",
+      "english_name": "Maize",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 11,
+      "classes_sample": [
+        "Common_rust",
+        "Fall_armyworm",
+        "Grasshopper_damage",
+        "Gray_leaf_spot",
+        "Healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 910.52,
+      "inference_time_ms": 163.92,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 283.48,
+      "memory_delta_mb": -2.47,
+      "top_prediction": "Holcus_leaf_spot",
+      "top_confidence": 49.11,
+      "error": null
+    },
+    {
+      "index": 24,
+      "crop_id": "Mango",
+      "canonical_name": "Xoài",
+      "english_name": "Mango",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Anthracnose",
+        "Bacterial Canker",
+        "Cutting Weevil",
+        "Die Back",
+        "Gall Midge"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 821.64,
+      "inference_time_ms": 136.84,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 266.43,
+      "memory_delta_mb": -160.07,
+      "top_prediction": "Bacterial Canker",
+      "top_confidence": 51.2,
+      "error": null
+    },
+    {
+      "index": 25,
+      "crop_id": "Model tong",
+      "canonical_name": "Model tong",
+      "english_name": "Model tong",
+      "architecture": "ViTForImageClassification",
+      "kind": "global",
+      "is_vip": false,
+      "classes_count": 38,
+      "classes_sample": [
+        "Apple___Apple_scab",
+        "Apple___Black_rot",
+        "Apple___Cedar_apple_rust",
+        "Apple___healthy",
+        "Blueberry___healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 327.43,
+      "checkpoint_exists": true,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 2520.01,
+      "inference_time_ms": 171.37,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 0.13,
+      "memory_delta_mb": 272.45,
+      "top_prediction": "Tomato___Bacterial_spot",
+      "top_confidence": 98.82,
+      "error": null
+    },
+    {
+      "index": 26,
+      "crop_id": "Model tong 2",
+      "canonical_name": "Model tong 2 (vip)",
+      "english_name": "Model tong 2 (vip)",
+      "architecture": "ViTForImageClassification",
+      "kind": "pro_global",
+      "is_vip": true,
+      "classes_count": 14829,
+      "classes_sample": [
+        "Abelmoschus esculentus",
+        "Abelmoschus moschatus",
+        "Abies alba",
+        "Abies amabilis",
+        "Abies balsamea"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 370.82,
+      "checkpoint_exists": true,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 627.73,
+      "inference_time_ms": 204.5,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 0.13,
+      "memory_delta_mb": 52.0,
+      "top_prediction": "Mentha arvensis",
+      "top_confidence": 6.68,
+      "error": null
+    },
+    {
+      "index": 27,
+      "crop_id": "Model tong 2 (vip)",
+      "canonical_name": "Model tong 2 (vip)",
+      "english_name": "Model tong 2 (vip)",
+      "architecture": "ViTForImageClassification",
+      "kind": "pro_global",
+      "is_vip": true,
+      "classes_count": 14829,
+      "classes_sample": [
+        "Abelmoschus esculentus",
+        "Abelmoschus moschatus",
+        "Abies alba",
+        "Abies amabilis",
+        "Abies balsamea"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 370.82,
+      "checkpoint_exists": true,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 497.26,
+      "inference_time_ms": 168.62,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 0.14,
+      "memory_delta_mb": 4.87,
+      "top_prediction": "Mentha arvensis",
+      "top_confidence": 6.68,
+      "error": null
+    },
+    {
+      "index": 28,
+      "crop_id": "Model tong 5",
+      "canonical_name": "Model tong 5",
+      "english_name": "Model tong 5",
+      "architecture": "yolov8",
+      "kind": "global_yolo",
+      "is_vip": false,
+      "classes_count": 2,
+      "classes_sample": [
+        "leaf",
+        "disease"
+      ],
+      "weight_file": null,
+      "weight_size_mb": 0.0,
+      "checkpoint_exists": false,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 0.0,
+      "inference_time_ms": 0.0,
+      "gradcam_supported": false,
+      "gradcam_time_ms": 0.0,
+      "memory_delta_mb": 0.0,
+      "top_prediction": null,
+      "top_confidence": 0.0,
+      "error": null
+    },
+    {
+      "index": 29,
+      "crop_id": "Mulberry",
+      "canonical_name": "Dâu tằm",
+      "english_name": "Mulberry",
+      "architecture": "convnext_small",
+      "kind": "variety",
+      "is_vip": false,
+      "classes_count": 10,
+      "classes_sample": [
+        "01 ChiangMai60",
+        "02 RedKing",
+        "03 WhiteKing",
+        "04 BlackOodTurkey",
+        "05 TaiwanStraberry"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 764.92,
+      "inference_time_ms": 142.14,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 269.24,
+      "memory_delta_mb": -272.71,
+      "top_prediction": "08 Kamphaengsaeng42",
+      "top_confidence": 44.07,
+      "error": null
+    },
+    {
+      "index": 30,
+      "crop_id": "Papaya",
+      "canonical_name": "Đu đủ",
+      "english_name": "Papaya",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Anthracnose",
+        "BacterialSpot",
+        "Curl",
+        "Healthy",
+        "Mealybug"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 754.99,
+      "inference_time_ms": 127.04,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 259.71,
+      "memory_delta_mb": 236.86,
+      "top_prediction": "BacterialSpot",
+      "top_confidence": 31.32,
+      "error": null
+    },
+    {
+      "index": 31,
+      "crop_id": "Peach",
+      "canonical_name": "Đào",
+      "english_name": "Peach",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Bacterial_spot",
+        "Brown_rot",
+        "Healthy",
+        "Leaf_curl"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 709.35,
+      "inference_time_ms": 114.37,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 251.49,
+      "memory_delta_mb": -46.71,
+      "top_prediction": "Bacterial_spot",
+      "top_confidence": 64.57,
+      "error": null
+    },
+    {
+      "index": 32,
+      "crop_id": "Pear",
+      "canonical_name": "Lê",
+      "english_name": "Pear",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 5,
+      "classes_sample": [
+        "Black_spot",
+        "Fire_blight",
+        "Healthy",
+        "Leaf_spot",
+        "Pear_slug"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 716.25,
+      "inference_time_ms": 119.62,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 250.57,
+      "memory_delta_mb": 6.09,
+      "top_prediction": "Black_spot",
+      "top_confidence": 70.24,
+      "error": null
+    },
+    {
+      "index": 33,
+      "crop_id": "Potato",
+      "canonical_name": "Khoai tây",
+      "english_name": "Potato",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 3,
+      "classes_sample": [
+        "Early_blight",
+        "Healthy",
+        "Late_blight"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.36,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 701.85,
+      "inference_time_ms": 118.78,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 259.33,
+      "memory_delta_mb": -32.37,
+      "top_prediction": "Late_blight",
+      "top_confidence": 64.51,
+      "error": null
+    },
+    {
+      "index": 34,
+      "crop_id": "Rice",
+      "canonical_name": "Lúa nước",
+      "english_name": "Rice",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 14,
+      "classes_sample": [
+        "Bacterial_blight",
+        "Bacterial_leaf_streak",
+        "Bacterial_panicle_blight",
+        "Blast",
+        "Brown_spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 707.9,
+      "inference_time_ms": 116.88,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 250.39,
+      "memory_delta_mb": -0.72,
+      "top_prediction": "Brown_spot",
+      "top_confidence": 27.17,
+      "error": null
+    },
+    {
+      "index": 35,
+      "crop_id": "Ridge_gourd",
+      "canonical_name": "Mướp khía",
+      "english_name": "Ridge_gourd",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Healthy",
+        "Leaf_miner",
+        "Mosaic_virus",
+        "Nutrient_deficiency"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 714.69,
+      "inference_time_ms": 117.74,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 249.92,
+      "memory_delta_mb": -26.71,
+      "top_prediction": "Leaf_miner",
+      "top_confidence": 50.57,
+      "error": null
+    },
+    {
+      "index": 36,
+      "crop_id": "Rose",
+      "canonical_name": "Hoa hồng",
+      "english_name": "Rose",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 8,
+      "classes_sample": [
+        "Black Spot",
+        "Downy Mildew",
+        "Insect Hole",
+        "Rose___healthy",
+        "Rose___rust"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 692.43,
+      "inference_time_ms": 113.02,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 255.23,
+      "memory_delta_mb": -36.12,
+      "top_prediction": "Rose___healthy",
+      "top_confidence": 87.44,
+      "error": null
+    },
+    {
+      "index": 37,
+      "crop_id": "Snake_gourd",
+      "canonical_name": "Mướp rắn",
+      "english_name": "Snake_gourd",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Anthracnose",
+        "Healthy",
+        "Nutrient_deficiency",
+        "Yellowing"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 750.33,
+      "inference_time_ms": 112.34,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 300.45,
+      "memory_delta_mb": 52.83,
+      "top_prediction": "Nutrient_deficiency",
+      "top_confidence": 82.83,
+      "error": null
+    },
+    {
+      "index": 38,
+      "crop_id": "Soybean",
+      "canonical_name": "Đậu nành (Đậu tương)",
+      "english_name": "Soybean",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 6,
+      "classes_sample": [
+        "Downy_mildew",
+        "Frogeye_leaf_spot",
+        "Healthy",
+        "Mosaic_virus",
+        "Rust"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 714.4,
+      "inference_time_ms": 149.98,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 271.79,
+      "memory_delta_mb": -44.39,
+      "top_prediction": "Healthy",
+      "top_confidence": 88.78,
+      "error": null
+    },
+    {
+      "index": 39,
+      "crop_id": "Strawberry",
+      "canonical_name": "Dâu tây",
+      "english_name": "Strawberry",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 3,
+      "classes_sample": [
+        "Strawberry___healthy",
+        "Strawberry___leaf_scorch",
+        "Strawberry_anthracnose"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.36,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 722.05,
+      "inference_time_ms": 145.65,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 248.65,
+      "memory_delta_mb": -110.6,
+      "top_prediction": "Strawberry___healthy",
+      "top_confidence": 91.08,
+      "error": null
+    },
+    {
+      "index": 40,
+      "crop_id": "Sugarcane",
+      "canonical_name": "Mía",
+      "english_name": "Sugarcane",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 11,
+      "classes_sample": [
+        "Banded_Chlorosis",
+        "Brown_Rust",
+        "Brown_Spot",
+        "Dried_Leaves",
+        "Grassy_shoot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 875.78,
+      "inference_time_ms": 259.39,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 284.12,
+      "memory_delta_mb": -20.23,
+      "top_prediction": "Dried_Leaves",
+      "top_confidence": 70.1,
+      "error": null
+    },
+    {
+      "index": 41,
+      "crop_id": "Tea",
+      "canonical_name": "Chè (Trà)",
+      "english_name": "Tea",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "Healthy",
+        "Red_leaf_spot",
+        "Red_scab",
+        "leaf_blight"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 947.92,
+      "inference_time_ms": 152.16,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 277.89,
+      "memory_delta_mb": 11.1,
+      "top_prediction": "Healthy",
+      "top_confidence": 62.42,
+      "error": null
+    },
+    {
+      "index": 42,
+      "crop_id": "Tomato",
+      "canonical_name": "Cà chua",
+      "english_name": "Tomato",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 13,
+      "classes_sample": [
+        "Bacterial_spot",
+        "Early_blight",
+        "Fusarium_wilt",
+        "Healthy",
+        "Late_blight"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 897.66,
+      "inference_time_ms": 142.34,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 274.69,
+      "memory_delta_mb": 10.04,
+      "top_prediction": "Bacterial_spot",
+      "top_confidence": 95.32,
+      "error": null
+    },
+    {
+      "index": 43,
+      "crop_id": "Walnut",
+      "canonical_name": "Óc chó",
+      "english_name": "Walnut",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 5,
+      "classes_sample": [
+        "Anthracnose",
+        "Blotch",
+        "Gall_mite",
+        "Healthy",
+        "Shot_hole"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 910.71,
+      "inference_time_ms": 145.31,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 281.95,
+      "memory_delta_mb": 192.66,
+      "top_prediction": "Blotch",
+      "top_confidence": 64.48,
+      "error": null
+    },
+    {
+      "index": 44,
+      "crop_id": "Watermelon",
+      "canonical_name": "Dưa hấu",
+      "english_name": "Watermelon",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 4,
+      "classes_sample": [
+        "watermelon___anthracnose",
+        "watermelon___downy_mildew",
+        "watermelon___healthy",
+        "watermelon___mosaic_virus"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 939.81,
+      "inference_time_ms": 171.15,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 377.48,
+      "memory_delta_mb": -62.16,
+      "top_prediction": "watermelon___healthy",
+      "top_confidence": 80.7,
+      "error": null
+    },
+    {
+      "index": 45,
+      "crop_id": "detectors/new",
+      "canonical_name": "detectors/new",
+      "english_name": "detectors/new",
+      "architecture": "convnext_small",
+      "kind": "crop_detector",
+      "is_vip": false,
+      "classes_count": 36,
+      "classes_sample": [
+        "Apple",
+        "Apricot",
+        "Betel",
+        "Bitter_gourd",
+        "Black_Pepper"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.41,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 964.18,
+      "inference_time_ms": 133.81,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 256.22,
+      "memory_delta_mb": -5.05,
+      "top_prediction": "Tomato",
+      "top_confidence": 92.48,
+      "error": null
+    },
+    {
+      "index": 46,
+      "crop_id": "detectors/original",
+      "canonical_name": "detectors/original",
+      "english_name": "detectors/original",
+      "architecture": "convnext_small",
+      "kind": "crop_detector",
+      "is_vip": false,
+      "classes_count": 16,
+      "classes_sample": [
+        "Apple",
+        "Banana",
+        "Brinjal",
+        "Cashew",
+        "Castard_apple"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.38,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 936.91,
+      "inference_time_ms": 131.86,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 277.27,
+      "memory_delta_mb": 18.47,
+      "top_prediction": "Cherry",
+      "top_confidence": 33.85,
+      "error": null
+    },
+    {
+      "index": 47,
+      "crop_id": "model tong 3",
+      "canonical_name": "model tong 3",
+      "english_name": "model tong 3",
+      "architecture": "RTDetrV2ForObjectDetection",
+      "kind": "global_detection",
+      "is_vip": false,
+      "classes_count": 27,
+      "classes_sample": [
+        "Apple Scab Leaf",
+        "Apple leaf",
+        "Apple rust leaf",
+        "Bell_pepper leaf",
+        "Bell_pepper leaf spot"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 76.9,
+      "checkpoint_exists": true,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 0.0,
+      "inference_time_ms": 0.0,
+      "gradcam_supported": false,
+      "gradcam_time_ms": 0.0,
+      "memory_delta_mb": 0.0,
+      "top_prediction": null,
+      "top_confidence": 0.0,
+      "error": null
+    },
+    {
+      "index": 48,
+      "crop_id": "model tong 4",
+      "canonical_name": "model tong 4 (vip)",
+      "english_name": "model tong 4 (vip)",
+      "architecture": "Dinov2ForImageClassification",
+      "kind": "pro_dinov2",
+      "is_vip": true,
+      "classes_count": 38,
+      "classes_sample": [
+        "Apple___Apple_scab",
+        "Apple___Black_rot",
+        "Apple___Cedar_apple_rust",
+        "Apple___healthy",
+        "Blueberry___healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 84.27,
+      "checkpoint_exists": true,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_size": 518,
+      "status": "PASS",
+      "load_time_ms": 289.89,
+      "inference_time_ms": 532.78,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 0.13,
+      "memory_delta_mb": -204.01,
+      "top_prediction": "Tomato___Bacterial_spot",
+      "top_confidence": 85.6,
+      "error": null
+    },
+    {
+      "index": 49,
+      "crop_id": "model tong 4 (vip)",
+      "canonical_name": "model tong 4 (vip)",
+      "english_name": "model tong 4 (vip)",
+      "architecture": "Dinov2ForImageClassification",
+      "kind": "pro_dinov2",
+      "is_vip": true,
+      "classes_count": 38,
+      "classes_sample": [
+        "Apple___Apple_scab",
+        "Apple___Black_rot",
+        "Apple___Cedar_apple_rust",
+        "Apple___healthy",
+        "Blueberry___healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 84.27,
+      "checkpoint_exists": true,
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_size": 518,
+      "status": "PASS",
+      "load_time_ms": 225.17,
+      "inference_time_ms": 545.47,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 0.2,
+      "memory_delta_mb": 11.33,
+      "top_prediction": "Tomato___Bacterial_spot",
+      "top_confidence": 85.6,
+      "error": null
+    },
+    {
+      "index": 50,
+      "crop_id": "okra",
+      "canonical_name": "Đậu bắp",
+      "english_name": "okra",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 6,
+      "classes_sample": [
+        "Alternaria Leaf Spot",
+        "Cercospora Leaf Spot",
+        "Downy Mildew",
+        "Healthy",
+        "Leaf curly virus"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 1331.47,
+      "inference_time_ms": 240.17,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 306.76,
+      "memory_delta_mb": 43.29,
+      "top_prediction": "Leaf curly virus",
+      "top_confidence": 56.38,
+      "error": null
+    },
+    {
+      "index": 51,
+      "crop_id": "pomrgranet",
+      "canonical_name": "Lựu",
+      "english_name": "pomrgranet",
+      "architecture": "convnext_small",
+      "kind": "disease",
+      "is_vip": false,
+      "classes_count": 5,
+      "classes_sample": [
+        "Alternaria",
+        "Anthracnose",
+        "Bacterial_Blight",
+        "Cercospora",
+        "Healthy"
+      ],
+      "weight_file": "model.safetensors",
+      "weight_size_mb": 94.37,
+      "checkpoint_exists": true,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "image_size": 224,
+      "status": "PASS",
+      "load_time_ms": 904.09,
+      "inference_time_ms": 138.97,
+      "gradcam_supported": true,
+      "gradcam_time_ms": 263.56,
+      "memory_delta_mb": 289.7,
+      "top_prediction": "Alternaria",
+      "top_confidence": 73.02,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,4235 @@
+{
+  "scanned_files_count": 657,
+  "total_matches_count": 702,
+  "category_summary": {
+    "runtime_core": 120,
+    "runtime_service": 163,
+    "tests": 181,
+    "scripts_offline": 4,
+    "other": 234
+  },
+  "categories": {
+    "runtime_core": [
+      {
+        "file": "api_server.py",
+        "line": 2791,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 2888,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 2975,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 3255,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 3295,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 4544,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 6991,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7112,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7167,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7287,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7463,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7490,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7549,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7622,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7668,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7706,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7743,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7767,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7887,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 7908,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 8066,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 8171,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "api_server.py",
+        "line": 8505,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 222,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 271,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 305,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 370,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 396,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 493,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 680,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 715,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 724,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 760,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 901,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 918,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 971,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 1027,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 1126,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_auth.py",
+        "line": 1321,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_b2b.py",
+        "line": 385,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_b2b.py",
+        "line": 386,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 39,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_connection(db_path: Optional[Union[str, Path]] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 41,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 47,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 60,
+        "pattern": "sqlite3.Connection",
+        "text": "Uses sqlite3.Connection.backup API rather than unsafe file copies."
+      },
+      {
+        "file": "gari_database.py",
+        "line": 64,
+        "pattern": "get_connection",
+        "text": "with get_connection() as src_conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 65,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(dest_path)) as dest_conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 74,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 549,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 805,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 829,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 864,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 888,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 928,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 953,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1315,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1351,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1382,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1429,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1468,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1496,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1532,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1617,
+        "pattern": "sqlite3.Connection",
+        "text": "conn: Optional[sqlite3.Connection] = None"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1623,
+        "pattern": "get_connection",
+        "text": "active_conn = get_connection()"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1727,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1761,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1804,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1877,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1938,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 1971,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2077,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2088,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2097,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2105,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2122,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2132,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2162,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2183,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2194,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2343,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2371,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2401,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2455,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2500,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2536,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2563,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2609,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2633,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2657,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2836,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2884,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2926,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2971,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 2990,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3014,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3029,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3045,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3127,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3167,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3192,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3211,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3292,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3314,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3333,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3357,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3365,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3399,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3437,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3455,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3492,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3505,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3512,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_database.py",
+        "line": 3520,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_db_config.py",
+        "line": 157,
+        "pattern": "get_connection",
+        "text": "def get_connection("
+      },
+      {
+        "file": "gari_db_config.py",
+        "line": 161,
+        "pattern": "sqlite3.Connection",
+        "text": ") -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_db_config.py",
+        "line": 177,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(target), timeout=timeout)"
+      },
+      {
+        "file": "gari_idempotency.py",
+        "line": 55,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_idempotency.py",
+        "line": 56,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_quota.py",
+        "line": 59,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_quota.py",
+        "line": 60,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      }
+    ],
+    "runtime_service": [
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 167,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 238,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 265,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 389,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 772,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 806,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 844,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 901,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_agent_orchestrator.py",
+        "line": 931,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_assistant.py",
+        "line": 47,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_assistant.py",
+        "line": 601,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_assistant.py",
+        "line": 639,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_billing_adapter.py",
+        "line": 49,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_billing_adapter.py",
+        "line": 50,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 55,
+        "pattern": "sqlite3.Connection",
+        "text": "conn: Optional[sqlite3.Connection] = None"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 69,
+        "pattern": "get_connection",
+        "text": "with get_connection() as c:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 114,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 177,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 251,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 342,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 386,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 422,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 470,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 547,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 590,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 641,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 686,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 745,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 847,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 896,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_community.py",
+        "line": 959,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_copilot.py",
+        "line": 300,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_digital_twin.py",
+        "line": 46,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_entitlements.py",
+        "line": 58,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_entitlements.py",
+        "line": 59,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 38,
+        "pattern": "sqlite3.Connection",
+        "text": "conn: Optional[sqlite3.Connection] = None"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 50,
+        "pattern": "get_connection",
+        "text": "with get_connection() as c:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 64,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 103,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 154,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 257,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 276,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 341,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 404,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 432,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 453,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 510,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 566,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 622,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 703,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_experts.py",
+        "line": 760,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_3d.py",
+        "line": 128,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_3d.py",
+        "line": 364,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 93,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 123,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 180,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn_chk:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 219,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 284,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 345,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 364,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 380,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 391,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 500,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 534,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 565,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 597,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 625,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 663,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 678,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 709,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 724,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 792,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 871,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 886,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 937,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 955,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 982,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1035,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1068,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1087,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1134,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1196,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1259,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1280,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1338,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1366,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1374,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1426,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_management.py",
+        "line": 1462,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_map.py",
+        "line": 148,
+        "pattern": "sqlite3.Connection",
+        "text": "def evaluate_plot_health_status(plot_id: int, conn: sqlite3.Connection) -> Dict[str, Any]:"
+      },
+      {
+        "file": "gari_farm_map.py",
+        "line": 243,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_map.py",
+        "line": 372,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_map.py",
+        "line": 423,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_map.py",
+        "line": 472,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_farm_map.py",
+        "line": 527,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_firebase.py",
+        "line": 135,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "gari_gis_service.py",
+        "line": 34,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_gis_service.py",
+        "line": 57,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_gis_service.py",
+        "line": 105,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_gis_service.py",
+        "line": 227,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 53,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 86,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 138,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 187,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 225,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 328,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 364,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 410,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 500,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 613,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 649,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 692,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 777,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_host_service.py",
+        "line": 858,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_intelligence_reports.py",
+        "line": 45,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_intelligence_reports.py",
+        "line": 129,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_intelligence_reports.py",
+        "line": 188,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 344,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 460,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 480,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 548,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 713,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 776,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_moderation.py",
+        "line": 822,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_payment.py",
+        "line": 147,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_payment.py",
+        "line": 149,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_plans.py",
+        "line": 243,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_plans.py",
+        "line": 244,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_privacy.py",
+        "line": 40,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_privacy.py",
+        "line": 41,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_revenue.py",
+        "line": 118,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_revenue.py",
+        "line": 119,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_risk_engine.py",
+        "line": 68,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_risk_engine.py",
+        "line": 96,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_risk_engine.py",
+        "line": 124,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_satellite_service.py",
+        "line": 141,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_satellite_service.py",
+        "line": 173,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_satellite_service.py",
+        "line": 239,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_satellite_service.py",
+        "line": 305,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_smart_alerts.py",
+        "line": 59,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_smart_alerts.py",
+        "line": 126,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_smart_alerts.py",
+        "line": 219,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_smart_alerts.py",
+        "line": 268,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_smart_calendar.py",
+        "line": 866,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 41,
+        "pattern": "sqlite3.Connection",
+        "text": "conn: Optional[sqlite3.Connection] = None"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 53,
+        "pattern": "get_connection",
+        "text": "with get_connection() as c:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 67,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 85,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 217,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 311,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 353,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 480,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 512,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 580,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 606,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 640,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_tasks.py",
+        "line": 797,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_vouchers.py",
+        "line": 85,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "gari_vouchers.py",
+        "line": 86,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)"
+      },
+      {
+        "file": "gari_weather_service.py",
+        "line": 64,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_weather_service.py",
+        "line": 84,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_weather_service.py",
+        "line": 214,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "gari_weather_service.py",
+        "line": 267,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      }
+    ],
+    "tests": [
+      {
+        "file": "auth-server/tests/test_backup_restore.py",
+        "line": 20,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(source_db))"
+      },
+      {
+        "file": "auth-server/tests/test_backup_restore.py",
+        "line": 40,
+        "pattern": "sqlite3.connect",
+        "text": "res_conn = sqlite3.connect(str(restored_db))"
+      },
+      {
+        "file": "auth-server/tests/test_backup_restore.py",
+        "line": 58,
+        "pattern": "sqlite3.connect",
+        "text": "conn1 = sqlite3.connect(str(db_path))"
+      },
+      {
+        "file": "auth-server/tests/test_backup_restore.py",
+        "line": 67,
+        "pattern": "sqlite3.connect",
+        "text": "conn2 = sqlite3.connect(str(db_path))"
+      },
+      {
+        "file": "scratch/test_assistant_and_unified_predict.py",
+        "line": 52,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_assistant_and_unified_predict.py",
+        "line": 92,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_assistant_and_unified_predict.py",
+        "line": 145,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_diagnose_output.py",
+        "line": 10,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_e2e_platform_expansion.py",
+        "line": 25,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_fixed_staging.py",
+        "line": 8,
+        "pattern": "sqlite3.connect",
+        "text": "src = sqlite3.connect(BACKUP_DB)"
+      },
+      {
+        "file": "scratch/test_fixed_staging.py",
+        "line": 9,
+        "pattern": "sqlite3.connect",
+        "text": "dst = sqlite3.connect(STAGING_DB)"
+      },
+      {
+        "file": "scratch/test_fixed_staging.py",
+        "line": 18,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(STAGING_DB)"
+      },
+      {
+        "file": "scratch/test_fk.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(':memory:')"
+      },
+      {
+        "file": "scratch/test_full_init.py",
+        "line": 17,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(test_db))"
+      },
+      {
+        "file": "scratch/test_full_init.py",
+        "line": 26,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(test_db))"
+      },
+      {
+        "file": "scratch/test_local_diagnose.py",
+        "line": 11,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/test_phase3_1_verification.py",
+        "line": 188,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_phase3_2_verification.py",
+        "line": 212,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_phase3_3_1_verification.py",
+        "line": 89,
+        "pattern": "sqlite3.connect",
+        "text": "conn_init = sqlite3.connect(DB_FILE)"
+      },
+      {
+        "file": "scratch/test_phase3_3_1_verification.py",
+        "line": 114,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path, timeout=5)"
+      },
+      {
+        "file": "scratch/test_phase3_3_1_verification.py",
+        "line": 230,
+        "pattern": "sqlite3.connect",
+        "text": "conn_raw = sqlite3.connect(DB_FILE)"
+      },
+      {
+        "file": "scratch/test_phase3_3_1_verification.py",
+        "line": 244,
+        "pattern": "sqlite3.connect",
+        "text": "conn_chk = sqlite3.connect(DB_FILE)"
+      },
+      {
+        "file": "scratch/test_phase3_3_2_audit.py",
+        "line": 43,
+        "pattern": "sqlite3.connect",
+        "text": "conn_mem = sqlite3.connect(\":memory:\")"
+      },
+      {
+        "file": "scratch/test_phase3_3_2_audit.py",
+        "line": 138,
+        "pattern": "sqlite3.connect",
+        "text": "conn_db = sqlite3.connect(DB_FILE)"
+      },
+      {
+        "file": "scratch/test_phase3_3_2_audit.py",
+        "line": 161,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path, timeout=5)"
+      },
+      {
+        "file": "scratch/test_phase3_3_d1_verification.py",
+        "line": 78,
+        "pattern": "sqlite3.connect",
+        "text": "conn_init = sqlite3.connect(DB_FILE)"
+      },
+      {
+        "file": "scratch/test_phase3_3_d1_verification.py",
+        "line": 125,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path, timeout=5)"
+      },
+      {
+        "file": "scratch/test_phase3_3_d1_verification.py",
+        "line": 264,
+        "pattern": "sqlite3.connect",
+        "text": "conn_chk = sqlite3.connect(DB_FILE)"
+      },
+      {
+        "file": "scratch/test_phase3_4_readiness_audit.py",
+        "line": 47,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\":memory:\")"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_2_matrix.py",
+        "line": 320,
+        "pattern": "sqlite3.connect",
+        "text": "fresh_conn = sqlite3.connect(str(gari_config.DATABASE_PATH))"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 46,
+        "pattern": "sqlite3.connect",
+        "text": "active_conn = sqlite3.connect(ACTIVE_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 50,
+        "pattern": "sqlite3.connect",
+        "text": "test_conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 91,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 156,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 215,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 242,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 253,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 296,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 334,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(TEST_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_2_acceptance.py",
+        "line": 387,
+        "pattern": "sqlite3.connect",
+        "text": "conn_active = sqlite3.connect(ACTIVE_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_acceptance.py",
+        "line": 84,
+        "pattern": "sqlite3.connect",
+        "text": "conn_active = sqlite3.connect(str(ACTIVE_DB_PATH))"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_acceptance.py",
+        "line": 578,
+        "pattern": "sqlite3.connect",
+        "text": "fresh_conn = sqlite3.connect(str(TEST_DB_PATH))"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_acceptance.py",
+        "line": 590,
+        "pattern": "sqlite3.connect",
+        "text": "conn_active_post = sqlite3.connect(str(ACTIVE_DB_PATH))"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_acceptance.py",
+        "line": 603,
+        "pattern": "sqlite3.connect",
+        "text": "conn_t = sqlite3.connect(str(TEST_DB_PATH))"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_3_acceptance.py",
+        "line": 607,
+        "pattern": "sqlite3.connect",
+        "text": "conn_a = sqlite3.connect(str(ACTIVE_DB_PATH))"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 44,
+        "pattern": "sqlite3.connect",
+        "text": "active_conn = sqlite3.connect(ACTIVE_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 48,
+        "pattern": "sqlite3.connect",
+        "text": "test_conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 141,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 164,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 187,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 209,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 234,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 270,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 287,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 301,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(r'{AUDIT_TEST_DB}', timeout=10.0)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 315,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 338,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 353,
+        "pattern": "sqlite3.connect",
+        "text": "conn_act = sqlite3.connect(ACTIVE_DB_PATH)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 364,
+        "pattern": "sqlite3.connect",
+        "text": "conn_test = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 375,
+        "pattern": "sqlite3.connect",
+        "text": "conn_b = sqlite3.connect(backup_path)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 393,
+        "pattern": "sqlite3.connect",
+        "text": "conn_sb = sqlite3.connect(sandbox_db_path)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 406,
+        "pattern": "sqlite3.connect",
+        "text": "conn_wal = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 416,
+        "pattern": "sqlite3.connect",
+        "text": "conn_fk = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_phase_3_5h_4_audit.py",
+        "line": 430,
+        "pattern": "sqlite3.connect",
+        "text": "conn_uq = sqlite3.connect(AUDIT_TEST_DB)"
+      },
+      {
+        "file": "scratch/test_pipeline_suite.py",
+        "line": 25,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_platform_expansion_suite.py",
+        "line": 89,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_platform_expansion_suite.py",
+        "line": 115,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_platform_expansion_suite.py",
+        "line": 167,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_predict_browser_e2e.py",
+        "line": 34,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_quota_active_states.py",
+        "line": 21,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\"database/disease_detector.db\")"
+      },
+      {
+        "file": "scratch/test_schema_exec.py",
+        "line": 8,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(db_test))"
+      },
+      {
+        "file": "scratch/test_sprint2_organization.py",
+        "line": 78,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(TEST_DB), timeout=10.0)"
+      },
+      {
+        "file": "scratch/test_sprint2_organization.py",
+        "line": 87,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(TEST_DB), timeout=10.0)"
+      },
+      {
+        "file": "scratch/test_sprint2_organization.py",
+        "line": 96,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(TEST_DB), timeout=10.0)"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 100,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 152,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 159,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 251,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 335,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 402,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 409,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 438,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 447,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/test_sprint3_revenue.py",
+        "line": 464,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_account_type_selection.py",
+        "line": 74,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_account_type_selection.py",
+        "line": 173,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_account_type_selection.py",
+        "line": 198,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_account_type_selection.py",
+        "line": 224,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_account_type_selection.py",
+        "line": 237,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_consolidation_and_rbac.py",
+        "line": 50,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_consolidation_and_rbac.py",
+        "line": 320,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_cross_module_integration_audit.py",
+        "line": 77,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_cross_module_integration_audit.py",
+        "line": 384,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_farm_org_selector.py",
+        "line": 48,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_farm_org_selector.py",
+        "line": 155,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_host_admin_console.py",
+        "line": 45,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_host_admin_console.py",
+        "line": 88,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_host_admin_console.py",
+        "line": 350,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_moderation_system.py",
+        "line": 49,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_moderation_system.py",
+        "line": 115,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_moderation_system.py",
+        "line": 379,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_moderation_system.py",
+        "line": 392,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_01_auth_rbac.py",
+        "line": 72,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_01_auth_rbac.py",
+        "line": 307,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_01_auth_rbac.py",
+        "line": 334,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_01_auth_rbac.py",
+        "line": 360,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_01_auth_rbac.py",
+        "line": 548,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_01_auth_rbac.py",
+        "line": 571,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_03_contextual_assistant.py",
+        "line": 66,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_03_contextual_assistant.py",
+        "line": 75,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_03_contextual_assistant.py",
+        "line": 374,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_03_contextual_assistant.py",
+        "line": 389,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_05_organization_team.py",
+        "line": 48,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_06_tasks_calendar.py",
+        "line": 91,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_06_tasks_calendar.py",
+        "line": 198,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_06_tasks_calendar.py",
+        "line": 269,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_06_tasks_calendar.py",
+        "line": 386,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 56,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 65,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 111,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 146,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 170,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 184,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 201,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 215,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_07_expert_network.py",
+        "line": 399,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_08_community_knowledge.py",
+        "line": 54,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_08_community_knowledge.py",
+        "line": 63,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_08_community_knowledge.py",
+        "line": 307,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_09_farm_map.py",
+        "line": 183,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_09_farm_map.py",
+        "line": 272,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_09_farm_map.py",
+        "line": 290,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_09_farm_map.py",
+        "line": 307,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_10_farm_3d.py",
+        "line": 179,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_10_farm_3d.py",
+        "line": 212,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_11_subscription_usage.py",
+        "line": 40,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "tests/test_module_12_host_console.py",
+        "line": 63,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_12_host_console.py",
+        "line": 194,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_module_12_host_console.py",
+        "line": 347,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_oracle_staging.py",
+        "line": 125,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_oracle_staging.py",
+        "line": 196,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path)"
+      },
+      {
+        "file": "tests/test_oracle_staging.py",
+        "line": 205,
+        "pattern": "sqlite3.connect",
+        "text": "bck_conn = sqlite3.connect(backup_path)"
+      },
+      {
+        "file": "tests/test_p3_geospatial_environmental.py",
+        "line": 91,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_p4_agent_ecosystem.py",
+        "line": 79,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase5_7_security_audit.py",
+        "line": 152,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase5_7_security_audit.py",
+        "line": 186,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase5_8_remediation.py",
+        "line": 32,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase5_8_remediation.py",
+        "line": 137,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase5_staging.py",
+        "line": 203,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(db_path))"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 136,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 148,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 154,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(gari_db_config.PROD_DB_PATH)) as pconn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 174,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 189,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 196,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(gari_db_config.PROD_DB_PATH)) as pconn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 217,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 241,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_phase_3_5h_7_isolation.py",
+        "line": 248,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(gari_db_config.PROD_DB_PATH)) as pconn:"
+      },
+      {
+        "file": "tests/test_predict_pipeline_playwright.py",
+        "line": 50,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 52,
+        "pattern": "sqlite3.connect",
+        "text": "src = sqlite3.connect(BACKUP_DB)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 53,
+        "pattern": "sqlite3.connect",
+        "text": "dst = sqlite3.connect(STAGING_DB)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 62,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_staging_conn(self) -> sqlite3.Connection:"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 63,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(STAGING_DB, timeout=10.0)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 68,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_valid_diagnosis_and_user(self, conn: sqlite3.Connection):"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 331,
+        "pattern": "sqlite3.connect",
+        "text": "w_conn = sqlite3.connect(STAGING_DB, timeout=10.0)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 406,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(clone_db)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 471,
+        "pattern": "sqlite3.connect",
+        "text": "src = sqlite3.connect(BACKUP_DB)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 472,
+        "pattern": "sqlite3.connect",
+        "text": "dst = sqlite3.connect(RECOVERY_TEST_DB)"
+      },
+      {
+        "file": "tests/test_sprint6_2_staging_migration.py",
+        "line": 477,
+        "pattern": "sqlite3.connect",
+        "text": "rec_conn = sqlite3.connect(RECOVERY_TEST_DB)"
+      },
+      {
+        "file": "tests/test_supabase_auth_suite.py",
+        "line": 57,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_supabase_auth_suite.py",
+        "line": 175,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_supabase_auth_suite.py",
+        "line": 201,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_supabase_foundation.py",
+        "line": 160,
+        "pattern": "sqlite3.connect",
+        "text": "self.conn = sqlite3.connect(\":memory:\")"
+      },
+      {
+        "file": "tests/test_supabase_postgres_integration.py",
+        "line": 104,
+        "pattern": "sqlite3.connect",
+        "text": "self.conn = sqlite3.connect(\":memory:\")"
+      },
+      {
+        "file": "tests/test_supabase_postgres_integration.py",
+        "line": 262,
+        "pattern": "sqlite3.connect",
+        "text": "self.conn = sqlite3.connect(\":memory:\")"
+      },
+      {
+        "file": "tests/test_windows_self_hosted_setup.py",
+        "line": 226,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "tests/test_zero_cost_deployment.py",
+        "line": 81,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_zero_cost_deployment.py",
+        "line": 89,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn2:"
+      },
+      {
+        "file": "tests/test_zero_cost_deployment.py",
+        "line": 98,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "tests/test_zero_cost_operations.py",
+        "line": 148,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(db_path))"
+      },
+      {
+        "file": "tests/verify_production_cutover.py",
+        "line": 256,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(ROOT_DIR / \"database\" / \"disease_detector.db\")) as db_conn:"
+      }
+    ],
+    "scripts_offline": [
+      {
+        "file": "scripts/init_preview_db.py",
+        "line": 46,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "scripts/init_preview_db.py",
+        "line": 90,
+        "pattern": "get_connection",
+        "text": "with gari_db_config.get_connection() as conn:"
+      },
+      {
+        "file": "scripts/run_restore_drill.py",
+        "line": 44,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(f\"file:{db_path}?mode=ro\", uri=True)"
+      },
+      {
+        "file": "scripts/run_restore_drill.py",
+        "line": 61,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(f\"file:{db_path}?mode=ro\", uri=True)"
+      }
+    ],
+    "other": [
+      {
+        "file": "auth-server/app/database.py",
+        "line": 50,
+        "pattern": "sqlite3.Connection",
+        "text": "if isinstance(dbapi_connection, sqlite3.Connection):"
+      },
+      {
+        "file": "auth-server/scripts/backup_db.py",
+        "line": 26,
+        "pattern": "sqlite3.connect",
+        "text": "src_conn = sqlite3.connect(str(source_path))"
+      },
+      {
+        "file": "auth-server/scripts/backup_db.py",
+        "line": 27,
+        "pattern": "sqlite3.connect",
+        "text": "dest_conn = sqlite3.connect(str(raw_backup_path))"
+      },
+      {
+        "file": "auth-server/scripts/backup_db.py",
+        "line": 36,
+        "pattern": "sqlite3.connect",
+        "text": "check_conn = sqlite3.connect(str(raw_backup_path))"
+      },
+      {
+        "file": "auth-server/scripts/restore_db.py",
+        "line": 30,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(temp_restored))"
+      },
+      {
+        "file": "bootstrap_host.py",
+        "line": 61,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/clean_demo_data.py",
+        "line": 38,
+        "pattern": "sqlite3.Connection",
+        "text": "def identify_cleanup_targets(conn: sqlite3.Connection):"
+      },
+      {
+        "file": "database/clean_demo_data.py",
+        "line": 149,
+        "pattern": "sqlite3.Connection",
+        "text": "def execute_cleanup(conn: sqlite3.Connection, manifest: dict):"
+      },
+      {
+        "file": "database/clean_demo_data.py",
+        "line": 242,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as conn:"
+      },
+      {
+        "file": "database/clean_demo_data.py",
+        "line": 252,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as conn:"
+      },
+      {
+        "file": "database/clean_demo_data.py",
+        "line": 256,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as conn:"
+      },
+      {
+        "file": "database/create_pre_cutover_backup.py",
+        "line": 39,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as conn:"
+      },
+      {
+        "file": "database/migrations/migration_v2026_02_sprint6_2.py",
+        "line": 177,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path, timeout=5.0)"
+      },
+      {
+        "file": "database/migrations/migration_v2026_02_sprint6_2.py",
+        "line": 223,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path, timeout=5.0)"
+      },
+      {
+        "file": "database/migrations/migration_v2026_02_sprint6_2.py",
+        "line": 267,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path, timeout=5.0)"
+      },
+      {
+        "file": "database/migrations_account_types.py",
+        "line": 61,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as src:"
+      },
+      {
+        "file": "database/migrations_account_types.py",
+        "line": 62,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as dst:"
+      },
+      {
+        "file": "database/migrations_account_types.py",
+        "line": 72,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_bank_qr.py",
+        "line": 40,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as src:"
+      },
+      {
+        "file": "database/migrations_bank_qr.py",
+        "line": 41,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as dst:"
+      },
+      {
+        "file": "database/migrations_bank_qr.py",
+        "line": 51,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_calendar_geospatial.py",
+        "line": 16,
+        "pattern": "sqlite3.connect",
+        "text": "conn_sqlite = sqlite3.connect(str(SQLITE_PATH))"
+      },
+      {
+        "file": "database/migrations_cultivation_and_risk.py",
+        "line": 14,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_expert_network.py",
+        "line": 7,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path)"
+      },
+      {
+        "file": "database/migrations_farm_org_isolation.py",
+        "line": 34,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_firebase.py",
+        "line": 25,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as conn:"
+      },
+      {
+        "file": "database/migrations_host_admin.py",
+        "line": 38,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as src:"
+      },
+      {
+        "file": "database/migrations_host_admin.py",
+        "line": 39,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as dst:"
+      },
+      {
+        "file": "database/migrations_host_admin.py",
+        "line": 49,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_moderation.py",
+        "line": 36,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as src:"
+      },
+      {
+        "file": "database/migrations_moderation.py",
+        "line": 37,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as dst:"
+      },
+      {
+        "file": "database/migrations_moderation.py",
+        "line": 47,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_module_04_farm_hierarchy.py",
+        "line": 41,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_module_05_organization_team.py",
+        "line": 19,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_module_06_tasks_calendar.py",
+        "line": 17,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_module_07_expert_network.py",
+        "line": 16,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_module_08_community_knowledge.py",
+        "line": 170,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_module_09_farm_map.py",
+        "line": 16,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_payments.py",
+        "line": 37,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as src:"
+      },
+      {
+        "file": "database/migrations_payments.py",
+        "line": 38,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as dst:"
+      },
+      {
+        "file": "database/migrations_payments.py",
+        "line": 48,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_sprint2.py",
+        "line": 96,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(db_path), timeout=30.0)"
+      },
+      {
+        "file": "database/migrations_supabase_bridge.py",
+        "line": 13,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "database/migrations_v2.py",
+        "line": 41,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/migrations_vouchers.py",
+        "line": 40,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(DB_PATH)) as src:"
+      },
+      {
+        "file": "database/migrations_vouchers.py",
+        "line": 41,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(str(backup_file)) as dst:"
+      },
+      {
+        "file": "database/migrations_vouchers.py",
+        "line": 51,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "database/seed_dev.py",
+        "line": 34,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "database/seed_dev.py",
+        "line": 54,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "database/seed_plots_and_timeline.py",
+        "line": 9,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "deploy/oracle/backup_sqlite.py",
+        "line": 7,
+        "pattern": "sqlite3.Connection",
+        "text": "- Online WAL-safe snapshot using Python sqlite3.Connection.backup() API"
+      },
+      {
+        "file": "deploy/oracle/backup_sqlite.py",
+        "line": 47,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(f\"file:{db_path}?mode=ro\", uri=True)"
+      },
+      {
+        "file": "deploy/oracle/backup_sqlite.py",
+        "line": 71,
+        "pattern": "sqlite3.connect",
+        "text": "src_conn = sqlite3.connect(f\"file:{src_db}?mode=ro\", uri=True, timeout=10.0)"
+      },
+      {
+        "file": "deploy/oracle/backup_sqlite.py",
+        "line": 72,
+        "pattern": "sqlite3.connect",
+        "text": "dest_conn = sqlite3.connect(str(dest_path))"
+      },
+      {
+        "file": "deploy/oracle/restore_sqlite.py",
+        "line": 33,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(f\"file:{db_path}?mode=ro\", uri=True)"
+      },
+      {
+        "file": "init_db.py",
+        "line": 26,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "migrations_module_11_subscriptions.py",
+        "line": 26,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(path), timeout=20.0)"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 14,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 54,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 76,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 95,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 176,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 198,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 217,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 241,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 275,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 313,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 331,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 368,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 381,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 388,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/append_expert_db_helpers.py",
+        "line": 396,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 42,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 43,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 77,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_connection(db_path: Optional[Union[str, Path]] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 79,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 88,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 89,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 108,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 109,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 129,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[str] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 131,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(target_path, timeout=20.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 161,
+        "pattern": "sqlite3.Connection",
+        "text": "def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 162,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 176,
+        "pattern": "sqlite3.Connection",
+        "text": "s_b2b_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 177,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 181,
+        "pattern": "sqlite3.Connection",
+        "text": "r_b2b_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 182,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 197,
+        "pattern": "sqlite3.Connection",
+        "text": "s_bill_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 198,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=20.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 202,
+        "pattern": "sqlite3.Connection",
+        "text": "r_bill_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 203,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 218,
+        "pattern": "sqlite3.Connection",
+        "text": "s_ent_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 219,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=20.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 223,
+        "pattern": "sqlite3.Connection",
+        "text": "r_ent_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 224,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 239,
+        "pattern": "sqlite3.connect",
+        "text": "s_fb_conn = \"with sqlite3.connect(str(DB_PATH), timeout=20.0) as conn:\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 240,
+        "pattern": "get_connection",
+        "text": "r_fb_conn = \"with gari_db_config.get_connection() as conn:\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 255,
+        "pattern": "sqlite3.Connection",
+        "text": "s_pay_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 259,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=20.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 263,
+        "pattern": "sqlite3.Connection",
+        "text": "r_pay_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 267,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 282,
+        "pattern": "sqlite3.Connection",
+        "text": "s_plan_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 283,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 287,
+        "pattern": "sqlite3.Connection",
+        "text": "r_plan_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 288,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 303,
+        "pattern": "sqlite3.Connection",
+        "text": "s_priv_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 304,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 308,
+        "pattern": "sqlite3.Connection",
+        "text": "r_priv_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 309,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 324,
+        "pattern": "sqlite3.Connection",
+        "text": "s_rev_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 325,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 329,
+        "pattern": "sqlite3.Connection",
+        "text": "r_rev_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 330,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 345,
+        "pattern": "sqlite3.Connection",
+        "text": "s_vouch_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 347,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=20.0)"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 351,
+        "pattern": "sqlite3.Connection",
+        "text": "r_vouch_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/apply_isolation_patches.py",
+        "line": 352,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/apply_phase_3_5h_3_2_patches.py",
+        "line": 10,
+        "pattern": "get_connection",
+        "text": "old_save_def = 'def save_diagnosis(data: Dict[str, Any], user_id: Optional[int] = None) -> Dict[str, Any]:\\n    with get_connection() as conn:\\n        cursor = conn.cursor()'"
+      },
+      {
+        "file": "scratch/apply_phase_3_5h_3_2_patches.py",
+        "line": 15,
+        "pattern": "sqlite3.Connection",
+        "text": "conn: Optional[sqlite3.Connection] = None"
+      },
+      {
+        "file": "scratch/apply_phase_3_5h_3_2_patches.py",
+        "line": 21,
+        "pattern": "get_connection",
+        "text": "active_conn = get_connection()"
+      },
+      {
+        "file": "scratch/audit_database_state.py",
+        "line": 6,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/audit_db_schema.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/audit_db_tables.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/audit_e00_baseline.py",
+        "line": 49,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(sqlite_path))"
+      },
+      {
+        "file": "scratch/audit_legacy_reconciliation_data.py",
+        "line": 29,
+        "pattern": "sqlite3.connect",
+        "text": "conn_sqlite = sqlite3.connect(f\"file:{os.path.abspath(sqlite_path)}?mode=ro\", uri=True)"
+      },
+      {
+        "file": "scratch/audit_phase_a.py",
+        "line": 25,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(p))"
+      },
+      {
+        "file": "scratch/audit_preview_db.py",
+        "line": 7,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(f\"file:{prev_db.as_posix()}?mode=ro\", uri=True)"
+      },
+      {
+        "file": "scratch/audit_prod_db_forensic.py",
+        "line": 49,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(uri, uri=True)"
+      },
+      {
+        "file": "scratch/capture_full_product_showcase.py",
+        "line": 32,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/check_abc.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect(\"database/disease_detector.db\") as conn:"
+      },
+      {
+        "file": "scratch/check_admins.py",
+        "line": 18,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\"leaf_diseases.db\")"
+      },
+      {
+        "file": "scratch/check_cur_hash.py",
+        "line": 8,
+        "pattern": "sqlite3.connect",
+        "text": "with sqlite3.connect('database/disease_detector.db') as conn:"
+      },
+      {
+        "file": "scratch/check_current_farms_tasks.py",
+        "line": 5,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/check_db.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\"database/disease_detector.db\")"
+      },
+      {
+        "file": "scratch/check_db_phase_3_5h_7.py",
+        "line": 14,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path)"
+      },
+      {
+        "file": "scratch/check_db_tables.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/check_farm_columns.py",
+        "line": 5,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/check_payment_tables.py",
+        "line": 7,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/check_plots_data.py",
+        "line": 7,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "scratch/check_records.py",
+        "line": 6,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\"database/disease_detector.db\")"
+      },
+      {
+        "file": "scratch/check_sqlite_baseline.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path)"
+      },
+      {
+        "file": "scratch/check_task_columns.py",
+        "line": 5,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/debug_playwright_predict.py",
+        "line": 27,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/debug_staging_triage.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\"database/staging_disease_detector.db\")"
+      },
+      {
+        "file": "scratch/execute_pre_migration_backup.py",
+        "line": 32,
+        "pattern": "sqlite3.connect",
+        "text": "src_conn = sqlite3.connect(PROD_DB)"
+      },
+      {
+        "file": "scratch/execute_pre_migration_backup.py",
+        "line": 51,
+        "pattern": "sqlite3.connect",
+        "text": "dst_conn = sqlite3.connect(BACKUP_DB)"
+      },
+      {
+        "file": "scratch/execute_pre_migration_backup.py",
+        "line": 65,
+        "pattern": "sqlite3.connect",
+        "text": "bak_conn = sqlite3.connect(BACKUP_DB)"
+      },
+      {
+        "file": "scratch/execute_pre_migration_backup.py",
+        "line": 114,
+        "pattern": "sqlite3.connect",
+        "text": "b_conn = sqlite3.connect(BACKUP_DB)"
+      },
+      {
+        "file": "scratch/execute_pre_migration_backup.py",
+        "line": 115,
+        "pattern": "sqlite3.connect",
+        "text": "stg_conn = sqlite3.connect(STAGING_DB)"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 29,
+        "pattern": "sqlite3.Connection",
+        "text": "s_pay_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 31,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=20.0)"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 36,
+        "pattern": "sqlite3.Connection",
+        "text": "r_pay_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 38,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 52,
+        "pattern": "sqlite3.Connection",
+        "text": "s_plan_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 53,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 57,
+        "pattern": "sqlite3.Connection",
+        "text": "r_plan_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 58,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 73,
+        "pattern": "sqlite3.Connection",
+        "text": "s_priv_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 74,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 78,
+        "pattern": "sqlite3.Connection",
+        "text": "r_priv_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 79,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 94,
+        "pattern": "sqlite3.Connection",
+        "text": "s_rev_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 95,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=15.0)"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 99,
+        "pattern": "sqlite3.Connection",
+        "text": "r_rev_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 100,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 115,
+        "pattern": "sqlite3.Connection",
+        "text": "s_vouch_conn = \"\"\"def get_db_connection() -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 117,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(DB_PATH), timeout=20.0)"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 121,
+        "pattern": "sqlite3.Connection",
+        "text": "r_vouch_conn = \"\"\"def get_db_connection(db_path: Optional[Any] = None) -> sqlite3.Connection:"
+      },
+      {
+        "file": "scratch/finish_isolation_patches.py",
+        "line": 122,
+        "pattern": "get_connection",
+        "text": "return gari_db_config.get_connection(db_path=db_path)\"\"\""
+      },
+      {
+        "file": "scratch/fix_assistant_chat_fallback.py",
+        "line": 10,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/fix_case_workflow.py",
+        "line": 7,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/full_product_ux_audit.py",
+        "line": 36,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/inspect_account_compat.py",
+        "line": 4,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/inspect_boxes.py",
+        "line": 9,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/inspect_card_details.py",
+        "line": 9,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/inspect_current_data_architecture.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/inspect_expert_tables.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/inspect_host_me.py",
+        "line": 11,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/inspect_page_structures.py",
+        "line": 22,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/inspect_risk_page.py",
+        "line": 12,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/list_tables_prod.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(\"database/disease_detector.db\")"
+      },
+      {
+        "file": "scratch/migrate_users.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(db_path))"
+      },
+      {
+        "file": "scratch/patch_api_server_expansion.py",
+        "line": 111,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_api_server_expansion.py",
+        "line": 139,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_api_server_expansion.py",
+        "line": 241,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_calendar_endpoints.py",
+        "line": 44,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_calendar_endpoints.py",
+        "line": 141,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_module_03_api.py",
+        "line": 110,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_schema_bootstrap.py",
+        "line": 12,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_schema_bootstrap.py",
+        "line": 19,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_user_seeding.py",
+        "line": 9,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/patch_user_seeding.py",
+        "line": 16,
+        "pattern": "get_connection",
+        "text": "with get_connection() as conn:"
+      },
+      {
+        "file": "scratch/promote_admin.py",
+        "line": 25,
+        "pattern": "sqlite3.connect",
+        "text": "conn_sql = sqlite3.connect(\"leaf_diseases.db\")"
+      },
+      {
+        "file": "scratch/read_only_db_check.py",
+        "line": 5,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(uri, uri=True)"
+      },
+      {
+        "file": "scratch/run_full_sqlite_scan.py",
+        "line": 12,
+        "pattern": "sqlite3.Connection",
+        "text": "'sqlite3.Connection': re.compile(r'sqlite3\\.Connection'),"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 37,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 90,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 116,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 130,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 149,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 157,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 187,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 215,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 239,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 262,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 299,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 437,
+        "pattern": "sqlite3.connect",
+        "text": "conn_active = sqlite3.connect(os.path.join(ROOT_DIR, \"database\", \"disease_detector.db\"))"
+      },
+      {
+        "file": "scratch/run_phase_3_5h_3_1_audit.py",
+        "line": 450,
+        "pattern": "sqlite3.connect",
+        "text": "conn_audit = sqlite3.connect(AUDIT_DB_PATH)"
+      },
+      {
+        "file": "scratch/subproc_kill_probe.py",
+        "line": 2,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(r'D:\\leaf-diseases-detector-main\\database\\disease_detector_phase4_audit.db', timeout=10.0)"
+      },
+      {
+        "file": "scratch/verify_3_tables.py",
+        "line": 3,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/verify_all_6_viewports.py",
+        "line": 34,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/verify_inventory_reconciliation.py",
+        "line": 15,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "scratch/verify_risk_optimization.py",
+        "line": 11,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "scratch/verify_sqlite_evidence.py",
+        "line": 20,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(f\"file:{os.path.abspath(db_path)}?mode=ro\", uri=True)"
+      },
+      {
+        "file": "tools/audit_p3_baseline.py",
+        "line": 6,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "tools/audit_sqlite_schema.py",
+        "line": 4,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect('database/disease_detector.db')"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 4,
+        "pattern": "sqlite3.Connection",
+        "text": "- Consistent online SQLite backup via sqlite3.Connection.backup (zero locks/corruption)"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 61,
+        "pattern": "sqlite3.connect",
+        "text": "src = sqlite3.connect(str(DB_PATH))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 62,
+        "pattern": "sqlite3.connect",
+        "text": "dest = sqlite3.connect(str(backup_db_path))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 74,
+        "pattern": "sqlite3.connect",
+        "text": "verify_conn = sqlite3.connect(str(backup_db_path))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 145,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(str(backup_path))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 175,
+        "pattern": "sqlite3.connect",
+        "text": "src_safe = sqlite3.connect(str(target_path))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 176,
+        "pattern": "sqlite3.connect",
+        "text": "dest_safe = sqlite3.connect(str(pre_restore_safety))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 185,
+        "pattern": "sqlite3.connect",
+        "text": "src_res = sqlite3.connect(str(backup_path))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 186,
+        "pattern": "sqlite3.connect",
+        "text": "dest_res = sqlite3.connect(str(target_path))"
+      },
+      {
+        "file": "tools/backup_restore.py",
+        "line": 194,
+        "pattern": "sqlite3.connect",
+        "text": "target_conn = sqlite3.connect(str(target_path))"
+      },
+      {
+        "file": "tools/create_host_admin.py",
+        "line": 36,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tools/create_host_admin.py",
+        "line": 72,
+        "pattern": "get_connection",
+        "text": "with gari_database.get_connection() as conn:"
+      },
+      {
+        "file": "tools/migrate_p3_tables.py",
+        "line": 20,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "tools/migrate_p4_tables.py",
+        "line": 18,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(DB_PATH)"
+      },
+      {
+        "file": "tools/migrate_sqlite_to_postgres.py",
+        "line": 49,
+        "pattern": "sqlite3.Connection",
+        "text": "def extract_sqlite_schema(sqlite_conn: sqlite3.Connection) -> List[Dict[str, Any]]:"
+      },
+      {
+        "file": "tools/migrate_sqlite_to_postgres.py",
+        "line": 130,
+        "pattern": "sqlite3.connect",
+        "text": "sqlite_conn = sqlite3.connect(SQLITE_DB_PATH)"
+      },
+      {
+        "file": "tools/run_p3_9_system_audit.py",
+        "line": 28,
+        "pattern": "sqlite3.connect",
+        "text": "conn = sqlite3.connect(db_path)"
+      }
+    ]
+  }
+}
